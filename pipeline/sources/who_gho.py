@@ -11,8 +11,8 @@ SEX_MAP = {"SEX_BTSX": "both", "BTSX": "both", "SEX_FMLE": "female", "FMLE": "fe
 def fetch(code, iso3s):
     """Country rows for one GHO indicator code (raw OData records)."""
     url = f"{BASE}/{code}"
-    countries = " or ".join(f"SpatialDim eq '{c}'" for c in iso3s)
-    params = {"$filter": f"SpatialDimType eq 'COUNTRY' and ({countries})"}
+    # The API rejects long OR filters, so fetch all countries and filter in to_tidy.
+    params = {"$filter": "SpatialDimType eq 'COUNTRY'"}
     rows = []
     while url:
         data = get_json(url, params)
