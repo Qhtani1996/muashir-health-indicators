@@ -1,5 +1,4 @@
 # One entry per site indicator. Each lists the source codes that measure it.
-# Phase 0 ships life_expectancy only; the rest are switched on in phase 1.
 indicators:
   life_expectancy:
     name: Life expectancy at birth
@@ -7,23 +6,60 @@ indicators:
     enabled: true
     sources:
       who_gho: WHOSIS_000001
-      world_bank:
-        both: SP.DYN.LE00.IN
-        female: SP.DYN.LE00.FE.IN
-        male: SP.DYN.LE00.MA.IN
+      world_bank: {both: SP.DYN.LE00.IN, female: SP.DYN.LE00.FE.IN, male: SP.DYN.LE00.MA.IN}
+  hale:
+    name: Healthy life expectancy (HALE) at birth
+    unit: years
+    enabled: true
+    sources:
+      who_gho: WHOSIS_000002
+  life_expectancy_60:
+    name: Life expectancy at age 60
+    unit: years
+    enabled: true
+    sources:
+      who_gho: WHOSIS_000015
   under5_mortality:
     name: Under-5 mortality rate
     unit: per 1,000 live births
-    enabled: false
+    enabled: true
     sources:
-      world_bank:
-        both: SH.DYN.MORT
-        female: SH.DYN.MORT.FE
-        male: SH.DYN.MORT.MA
+      world_bank: {both: SH.DYN.MORT, female: SH.DYN.MORT.FE, male: SH.DYN.MORT.MA}
+  infant_mortality:
+    name: Infant mortality rate
+    unit: per 1,000 live births
+    enabled: true
+    sources:
+      world_bank: {both: SP.DYN.IMRT.IN, female: SP.DYN.IMRT.FE.IN, male: SP.DYN.IMRT.MA.IN}
+  neonatal_mortality:
+    name: Neonatal mortality rate
+    unit: per 1,000 live births
+    enabled: true
+    sources:
+      world_bank: {both: SH.DYN.NMRT}
   maternal_mortality:
     name: Maternal mortality ratio
     unit: per 100,000 live births
-    enabled: false
+    enabled: true
     sources:
-      world_bank:
-        both: SH.STA.MMRT
+      world_bank: {both: SH.STA.MMRT}
+  adult_mortality:
+    name: Adult mortality (probability of dying between 15 and 60)
+    unit: per 1,000 adults
+    enabled: true
+    sources:
+      who_gho: WHOSIS_000004
+      world_bank: {female: SP.DYN.AMRT.FE, male: SP.DYN.AMRT.MA}
+  ncd_mortality:
+    name: Probability of dying from the 4 main NCDs between 30 and 70 (SDG 3.4.1)
+    unit: "%"
+    enabled: true
+    sources:
+      who_gho: NCDMORT3070
+      world_bank: {both: SH.DYN.NCOM.ZS, female: SH.DYN.NCOM.FE.ZS, male: SH.DYN.NCOM.MA.ZS}
+  crude_death_rate:
+    name: Crude death rate
+    unit: per 1,000 people
+    enabled: true
+    sources:
+      world_bank: {both: SP.DYN.CDRT.IN}

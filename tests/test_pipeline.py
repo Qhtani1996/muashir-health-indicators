@@ -39,12 +39,14 @@ def test_world_bank_fetch_follows_pages(monkeypatch):
 
 
 def test_end_to_end_build_writes_valid_files(tmp_path, monkeypatch):
-    monkeypatch.setattr(who_gho, "fetch", lambda code: load("who_whosis_000001.json")["value"])
+    # fixtures cover life expectancy only; every other indicator returns no rows
+    monkeypatch.setattr(who_gho, "fetch", lambda code: load("who_whosis_000001.json")["value"]
+                        if code == "WHOSIS_000001" else [])
     wb = load("wb_sp_dyn_le00_in.json")[1]
     agg_row = {**wb[0], "countryiso3code": "", "country": {"id": "XD", "value": "High income"}}
     monkeypatch.setattr(world_bank, "fetch",
-                        lambda code, iso3s: [agg_row] if iso3s == ["HIC"] else
-                        ([] if len(iso3s) == 1 else wb))
+                        lambda code, iso3s: [] if not code.startswith("SP.DYN.LE00") else
+                        [agg_row] if iso3s == ["HIC"] else ([] if len(iso3s) == 1 else wb))
     countries, indicators, iso3s = build.load_config()
     df = build.collect(indicators, iso3s, countries["aggregates"], NOW)
     df = validate(build.fill_country_names(df))

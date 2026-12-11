@@ -39,8 +39,15 @@ tidy_schema = pa.DataFrameSchema(
 # Plausibility ranges per indicator, to catch unit changes or broken parses.
 PLAUSIBLE = {
     "life_expectancy": (20.0, 95.0),
+    "hale": (15.0, 85.0),
+    "life_expectancy_60": (5.0, 40.0),
     "under5_mortality": (0.5, 400.0),
+    "infant_mortality": (0.5, 250.0),
+    "neonatal_mortality": (0.1, 100.0),
     "maternal_mortality": (0.0, 3000.0),
+    "adult_mortality": (10.0, 900.0),
+    "ncd_mortality": (1.0, 70.0),
+    "crude_death_rate": (0.5, 60.0),
 }
 
 
