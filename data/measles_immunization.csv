@@ -1,601 +1,601 @@
 indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2000,both,81.364852248652,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2001,both,80.8821507490481,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2002,both,80.838786314961,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2003,both,81.2016512414633,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2004,both,81.9387609029598,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2005,both,82.1604881189683,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2006,both,81.7553013204612,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2007,both,83.3423476221619,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2008,both,82.9088582101971,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2009,both,85.3055761006891,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2010,both,86.7977101873017,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2011,both,86.8368691604095,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2012,both,84.6483645670739,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2013,both,85.4947341248607,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2014,both,83.9859056377543,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2015,both,83.7727749246918,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2016,both,85.9158887396345,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2017,both,85.1220232991637,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2018,both,83.7870748045169,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2019,both,83.9627185288867,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2020,both,82.9925426666202,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2021,both,81.5697016057951,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2022,both,82.9644076652856,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2023,both,80.1086166670138,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2024,both,78.6072659738433,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2000,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2001,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2002,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2003,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2004,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2005,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2006,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2007,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2008,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2009,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2010,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2011,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2012,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2013,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2014,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2015,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2016,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2017,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2018,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2019,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2020,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2021,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2022,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2023,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2024,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2000,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2001,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2002,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2003,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2004,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2005,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2006,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2007,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2008,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2009,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2010,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2011,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2012,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2013,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2014,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2015,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2016,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2017,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2018,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2019,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2020,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2021,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2022,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2023,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2024,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2000,both,80.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2001,both,83.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2002,both,81.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2003,both,84.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2004,both,81.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2005,both,83.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2006,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2007,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2008,both,88.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2009,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2010,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2011,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2012,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2013,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2014,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2015,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2016,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2017,both,88.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2018,both,80.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2019,both,80.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2020,both,80.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2021,both,79.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2022,both,79.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2023,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2024,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2000,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2001,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2002,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2003,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2004,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2005,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2006,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2007,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2008,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2009,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2010,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2011,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2012,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2013,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2014,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2015,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2016,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2017,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2018,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2019,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2020,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2021,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2022,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2023,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2024,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2000,both,88.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2001,both,85.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2002,both,85.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2003,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2004,both,81.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2005,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2006,both,85.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2007,both,86.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2008,both,86.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2009,both,86.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2010,both,89.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2011,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2012,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2013,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2014,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2015,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2016,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2017,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2018,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2019,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2020,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2021,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2022,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2023,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2024,both,89.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2000,both,91.7225873184157,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2001,both,92.1459903646427,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2002,both,92.7501388370418,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2003,both,93.385424518885,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2004,both,93.6037778703964,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2005,both,93.4468788091247,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2006,both,93.6637855336745,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2007,both,93.6565927906216,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2008,both,93.7398935368872,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2009,both,92.9567986725549,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2010,both,93.8023293122766,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2011,both,93.8787452332546,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2012,both,94.0662816832439,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2013,both,94.2844732852567,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2014,both,94.5336842817016,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2015,both,94.2207282857482,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2016,both,94.1640925287375,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2017,both,94.0903314652928,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2018,both,94.506393717965,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2019,both,93.8246884386464,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2020,both,93.7967730740537,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2021,both,94.045786070295,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2022,both,94.1077332419811,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2023,both,93.5230637472724,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2024,both,93.5763587517922,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2000,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2001,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2002,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2003,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2004,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2005,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2006,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2007,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2008,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2009,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2010,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2011,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2012,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2013,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2014,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2015,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2016,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2017,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2018,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2019,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2020,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2021,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2022,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2023,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2024,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2000,both,86.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2001,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2002,both,77.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2003,both,73.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2004,both,69.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2005,both,69.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2006,both,62.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2007,both,64.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2008,both,75.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2009,both,81.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2010,both,75.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2011,both,80.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2012,both,74.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2013,both,73.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2014,both,70.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2015,both,71.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2016,both,79.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2017,both,81.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2018,both,85.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2019,both,86.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2020,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2021,both,84.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2022,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2023,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2024,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2000,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2001,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2002,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2003,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2004,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2005,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2006,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2007,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2008,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2009,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2010,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2011,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2012,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2013,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2014,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2015,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2016,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2017,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2018,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2019,both,87.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2020,both,76.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2021,both,81.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2022,both,86.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2023,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2024,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2000,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2001,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2002,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2003,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2004,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2005,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2006,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2007,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2008,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2009,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2010,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2011,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2012,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2013,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2014,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2015,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2016,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2017,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2018,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2019,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2020,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2021,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2022,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2023,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2024,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2000,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2001,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2002,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2003,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2004,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2005,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2006,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2007,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2008,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2009,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2010,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2011,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2012,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2013,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2014,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2015,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2016,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2017,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2018,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2019,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2020,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2021,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2022,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2023,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2024,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2000,both,71.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2001,both,65.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2002,both,59.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2003,both,53.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2004,both,60.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2005,both,67.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2006,both,75.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2007,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2008,both,89.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2009,both,88.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2010,both,86.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2011,both,85.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2012,both,83.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2013,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2014,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2015,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2016,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2017,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2018,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2019,both,82.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2020,both,74.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2021,both,67.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2022,both,67.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2023,both,67.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2024,both,67.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2000,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2001,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2002,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2003,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2004,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2005,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2006,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2007,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2008,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2009,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2010,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2011,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2012,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2013,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2014,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2015,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2016,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2017,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2018,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2019,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2020,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2021,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2022,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2023,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2024,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2000,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2001,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2002,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2003,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2004,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2005,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2006,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2007,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2008,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2009,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2010,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2011,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2012,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2013,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2014,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2015,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2016,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2017,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2018,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2019,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2020,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2021,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2022,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2023,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2024,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2000,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2001,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2002,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2003,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2004,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2005,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2006,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2007,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2008,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2009,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2010,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2011,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2012,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2013,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2014,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2015,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2016,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2017,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2018,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2019,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2020,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2021,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2022,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2023,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2024,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2000,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2001,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2002,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2003,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2004,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2005,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2006,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2007,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2008,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2009,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2010,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2011,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2012,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2013,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2014,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2015,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2016,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2017,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2018,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2019,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2020,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2021,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2022,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2023,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2024,both,99.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2000,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2001,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2002,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2003,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2004,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2005,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2006,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2007,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2008,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2009,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2010,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2011,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2012,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2013,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2014,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2015,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2016,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2017,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2018,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2019,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2020,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2021,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2022,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2023,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2024,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2000,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2001,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2002,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2003,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2004,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2005,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2006,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2007,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2008,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2009,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2010,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2011,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2012,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2013,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2014,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2015,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2016,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2017,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2018,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2019,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2020,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2021,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2022,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2023,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2024,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2000,both,87.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2001,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2002,both,83.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2003,both,75.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2004,both,81.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2005,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2006,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2007,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2008,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2009,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2010,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2011,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2012,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2013,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2014,both,94.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2015,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2016,both,98.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2017,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2018,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2019,both,97.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2020,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2021,both,96.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2022,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2023,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2024,both,95.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2000,both,86.6842420846098,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2001,both,87.2805054281453,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2002,both,86.2678203962365,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2003,both,86.5007855917326,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2004,both,87.4427854998227,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2005,both,87.6813571817479,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2006,both,91.2665465737311,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2007,both,90.7574446707225,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2008,both,92.5219062247314,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2009,both,93.317501433245,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2010,both,93.1966199494498,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2011,both,93.8033274487774,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2012,both,93.9329974784193,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2013,both,93.8425517191054,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2014,both,93.4539690753159,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2015,both,93.7079421467241,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2016,both,93.8860788331314,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2017,both,92.7889537161861,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2018,both,94.0471297274633,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2019,both,92.5187604650928,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2020,both,90.1385777360918,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2021,both,88.1220051277125,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2022,both,90.8071106952724,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2023,both,89.0021125196209,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2024,both,90.2502803199998,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2000,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2001,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2002,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2003,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2004,both,93.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2005,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2006,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2007,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2008,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2009,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2010,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2011,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2012,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2013,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2014,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2015,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2016,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2017,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2018,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2019,both,90.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2020,both,91.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2021,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2022,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2023,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2024,both,92.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2000,both,71.5219449873876,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2001,both,72.5014099272097,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2002,both,72.0502800751947,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2003,both,73.6825347612181,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2004,both,75.6514722036213,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2005,both,77.0800677875313,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2006,both,78.7893538551751,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2007,both,79.1925075260545,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2008,both,80.8211188037885,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2009,both,83.2360060131054,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2010,both,83.9337016525259,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2011,both,84.5020475216327,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2012,both,83.8541484358614,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2013,both,83.9645938560439,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2014,both,84.2894028297708,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2015,both,84.7035474004182,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2016,both,85.0504824537262,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2017,both,85.3286349115481,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2018,both,86.4182630554377,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2019,both,86.2337649204771,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2020,both,83.8802785408766,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2021,both,82.0412289018879,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2022,both,83.6928987348838,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2023,both,83.0137497857447,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2024,both,84.30290510832,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2000,both,70.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2001,both,72.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2002,both,62.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2003,both,64.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2004,both,74.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2005,both,73.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2006,both,65.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2007,both,71.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2008,both,69.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2009,both,65.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2010,both,68.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2011,both,66.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2012,both,63.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2013,both,68.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2014,both,64.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2015,both,61.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2016,both,62.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2017,both,56.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2018,both,53.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2019,both,54.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2020,both,53.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2021,both,51.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2022,both,53.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2023,both,45.0,,,% of children,2026-12-11T19:40:54Z
-measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2024,both,41.0,,,% of children,2026-12-11T19:40:54Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2000,both,81.364852248652,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2001,both,80.8821507490481,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2002,both,80.838786314961,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2003,both,81.2016512414633,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2004,both,81.9387609029598,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2005,both,82.1604881189683,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2006,both,81.7553013204612,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2007,both,83.3423476221619,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2008,both,82.9088582101971,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2009,both,85.3055761006891,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2010,both,86.7977101873017,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2011,both,86.8368691604095,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2012,both,84.6483645670739,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2013,both,85.4947341248607,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2014,both,83.9859056377543,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2015,both,83.7727749246918,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2016,both,85.9158887396345,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2017,both,85.1220232991637,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2018,both,83.7870748045169,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2019,both,83.9627185288867,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2020,both,82.9925426666202,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2021,both,81.5697016057951,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2022,both,82.9644076652856,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2023,both,80.1086166670138,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARB,Arab World,2024,both,78.6072659738433,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2000,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2001,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2002,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2003,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2004,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2005,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2006,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2007,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2008,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2009,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2010,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2011,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2012,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2013,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2014,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2015,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2016,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2017,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2018,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2019,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2020,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2021,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2022,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2023,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,ARE,United Arab Emirates,2024,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2000,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2001,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2002,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2003,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2004,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2005,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2006,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2007,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2008,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2009,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2010,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2011,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2012,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2013,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2014,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2015,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2016,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2017,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2018,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2019,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2020,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2021,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2022,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2023,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,BHR,Bahrain,2024,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2000,both,80.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2001,both,83.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2002,both,81.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2003,both,84.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2004,both,81.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2005,both,83.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2006,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2007,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2008,both,88.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2009,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2010,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2011,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2012,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2013,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2014,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2015,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2016,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2017,both,88.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2018,both,80.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2019,both,80.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2020,both,80.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2021,both,79.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2022,both,79.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2023,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,DZA,Algeria,2024,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2000,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2001,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2002,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2003,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2004,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2005,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2006,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2007,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2008,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2009,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2010,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2011,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2012,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2013,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2014,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2015,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2016,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2017,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2018,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2019,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2020,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2021,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2022,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2023,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,EGY,"Egypt, Arab Rep.",2024,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2000,both,88.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2001,both,85.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2002,both,85.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2003,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2004,both,81.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2005,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2006,both,85.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2007,both,86.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2008,both,86.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2009,both,86.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2010,both,89.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2011,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2012,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2013,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2014,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2015,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2016,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2017,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2018,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2019,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2020,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2021,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2022,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2023,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,GBR,United Kingdom,2024,both,89.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2000,both,91.7225873184157,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2001,both,92.1459903646427,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2002,both,92.7501388370418,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2003,both,93.385424518885,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2004,both,93.6037778703964,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2005,both,93.4468788091247,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2006,both,93.6637855336745,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2007,both,93.6565927906216,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2008,both,93.7398935368872,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2009,both,92.9567986725549,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2010,both,93.8023293122766,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2011,both,93.8787452332546,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2012,both,94.0662816832439,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2013,both,94.2844732852567,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2014,both,94.5336842817016,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2015,both,94.2207282857482,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2016,both,94.1640925287375,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2017,both,94.0903314652928,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2018,both,94.506393717965,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2019,both,93.8246884386464,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2020,both,93.7967730740537,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2021,both,94.045786070295,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2022,both,94.1077332419811,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2023,both,93.5230637472724,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,HIC,High income,2024,both,93.5763587517922,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2000,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2001,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2002,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2003,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2004,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2005,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2006,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2007,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2008,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2009,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2010,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2011,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2012,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2013,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2014,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2015,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2016,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2017,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2018,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2019,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2020,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2021,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2022,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2023,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRN,"Iran, Islamic Rep.",2024,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2000,both,86.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2001,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2002,both,77.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2003,both,73.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2004,both,69.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2005,both,69.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2006,both,62.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2007,both,64.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2008,both,75.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2009,both,81.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2010,both,75.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2011,both,80.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2012,both,74.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2013,both,73.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2014,both,70.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2015,both,71.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2016,both,79.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2017,both,81.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2018,both,85.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2019,both,86.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2020,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2021,both,84.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2022,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2023,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,IRQ,Iraq,2024,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2000,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2001,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2002,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2003,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2004,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2005,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2006,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2007,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2008,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2009,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2010,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2011,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2012,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2013,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2014,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2015,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2016,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2017,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2018,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2019,both,87.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2020,both,76.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2021,both,81.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2022,both,86.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2023,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JOR,Jordan,2024,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2000,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2001,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2002,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2003,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2004,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2005,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2006,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2007,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2008,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2009,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2010,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2011,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2012,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2013,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2014,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2015,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2016,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2017,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2018,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2019,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2020,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2021,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2022,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2023,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,JPN,Japan,2024,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2000,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2001,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2002,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2003,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2004,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2005,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2006,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2007,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2008,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2009,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2010,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2011,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2012,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2013,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2014,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2015,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2016,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2017,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2018,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2019,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2020,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2021,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2022,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2023,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,KWT,Kuwait,2024,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2000,both,71.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2001,both,65.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2002,both,59.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2003,both,53.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2004,both,60.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2005,both,67.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2006,both,75.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2007,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2008,both,89.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2009,both,88.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2010,both,86.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2011,both,85.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2012,both,83.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2013,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2014,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2015,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2016,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2017,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2018,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2019,both,82.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2020,both,74.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2021,both,67.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2022,both,67.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2023,both,67.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,LBN,Lebanon,2024,both,67.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2000,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2001,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2002,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2003,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2004,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2005,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2006,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2007,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2008,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2009,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2010,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2011,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2012,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2013,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2014,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2015,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2016,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2017,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2018,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2019,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2020,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2021,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2022,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2023,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MAR,Morocco,2024,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2000,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2001,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2002,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2003,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2004,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2005,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2006,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2007,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2008,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2009,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2010,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2011,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2012,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2013,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2014,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2015,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2016,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2017,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2018,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2019,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2020,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2021,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2022,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2023,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,MYS,Malaysia,2024,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2000,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2001,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2002,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2003,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2004,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2005,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2006,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2007,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2008,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2009,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2010,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2011,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2012,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2013,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2014,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2015,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2016,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2017,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2018,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2019,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2020,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2021,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2022,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2023,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,OMN,Oman,2024,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2000,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2001,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2002,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2003,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2004,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2005,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2006,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2007,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2008,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2009,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2010,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2011,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2012,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2013,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2014,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2015,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2016,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2017,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2018,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2019,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2020,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2021,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2022,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2023,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,QAT,Qatar,2024,both,99.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2000,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2001,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2002,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2003,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2004,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2005,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2006,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2007,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2008,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2009,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2010,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2011,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2012,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2013,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2014,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2015,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2016,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2017,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2018,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2019,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2020,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2021,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2022,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2023,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,SAU,Saudi Arabia,2024,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2000,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2001,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2002,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2003,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2004,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2005,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2006,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2007,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2008,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2009,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2010,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2011,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2012,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2013,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2014,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2015,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2016,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2017,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2018,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2019,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2020,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2021,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2022,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2023,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUN,Tunisia,2024,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2000,both,87.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2001,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2002,both,83.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2003,both,75.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2004,both,81.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2005,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2006,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2007,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2008,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2009,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2010,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2011,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2012,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2013,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2014,both,94.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2015,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2016,both,98.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2017,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2018,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2019,both,97.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2020,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2021,both,96.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2022,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2023,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,TUR,Turkiye,2024,both,95.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2000,both,86.6842420846098,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2001,both,87.2805054281453,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2002,both,86.2678203962365,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2003,both,86.5007855917326,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2004,both,87.4427854998227,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2005,both,87.6813571817479,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2006,both,91.2665465737311,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2007,both,90.7574446707225,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2008,both,92.5219062247314,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2009,both,93.317501433245,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2010,both,93.1966199494498,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2011,both,93.8033274487774,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2012,both,93.9329974784193,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2013,both,93.8425517191054,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2014,both,93.4539690753159,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2015,both,93.7079421467241,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2016,both,93.8860788331314,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2017,both,92.7889537161861,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2018,both,94.0471297274633,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2019,both,92.5187604650928,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2020,both,90.1385777360918,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2021,both,88.1220051277125,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2022,both,90.8071106952724,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2023,both,89.0021125196209,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,UMC,Upper middle income,2024,both,90.2502803199998,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2000,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2001,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2002,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2003,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2004,both,93.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2005,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2006,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2007,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2008,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2009,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2010,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2011,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2012,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2013,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2014,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2015,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2016,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2017,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2018,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2019,both,90.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2020,both,91.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2021,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2022,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2023,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,USA,United States,2024,both,92.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2000,both,71.5219449873876,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2001,both,72.5014099272097,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2002,both,72.0502800751947,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2003,both,73.6825347612181,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2004,both,75.6514722036213,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2005,both,77.0800677875313,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2006,both,78.7893538551751,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2007,both,79.1925075260545,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2008,both,80.8211188037885,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2009,both,83.2360060131054,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2010,both,83.9337016525259,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2011,both,84.5020475216327,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2012,both,83.8541484358614,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2013,both,83.9645938560439,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2014,both,84.2894028297708,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2015,both,84.7035474004182,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2016,both,85.0504824537262,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2017,both,85.3286349115481,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2018,both,86.4182630554377,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2019,both,86.2337649204771,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2020,both,83.8802785408766,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2021,both,82.0412289018879,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2022,both,83.6928987348838,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2023,both,83.0137497857447,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,WLD,World,2024,both,84.30290510832,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2000,both,70.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2001,both,72.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2002,both,62.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2003,both,64.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2004,both,74.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2005,both,73.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2006,both,65.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2007,both,71.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2008,both,69.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2009,both,65.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2010,both,68.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2011,both,66.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2012,both,63.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2013,both,68.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2014,both,64.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2015,both,61.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2016,both,62.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2017,both,56.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2018,both,53.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2019,both,54.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2020,both,53.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2021,both,51.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2022,both,53.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2023,both,45.0,,,% of children,2026-12-11T19:49:48Z
+measles_immunization,world_bank,SH.IMM.MEAS,YEM,"Yemen, Rep.",2024,both,41.0,,,% of children,2026-12-11T19:49:48Z

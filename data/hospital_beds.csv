@@ -1,505 +1,505 @@
 indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2000,both,1.58478722647011,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2001,both,1.56079860734552,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2002,both,1.63254413093508,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2003,both,1.64351517643151,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2004,both,1.61777022331298,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2005,both,1.60481060921263,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2006,both,1.60623236503705,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2007,both,1.62234018257566,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2008,both,1.48712457686899,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2009,both,1.43238069946911,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2010,both,1.39418363511044,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2011,both,1.40342721408678,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2012,both,1.39678889933653,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2013,both,1.36424891748766,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2014,both,1.38420315720741,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2015,both,1.46530433523141,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2016,both,1.44217893566776,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2017,both,1.34439612706574,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2018,both,1.29099014015772,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2019,both,1.30779661961946,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2020,both,1.3530049526272,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2021,both,1.21410737535298,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2000,both,1.97,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2001,both,1.98,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2002,both,1.95,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2003,both,1.95,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2004,both,1.76,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2005,both,1.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2007,both,1.48,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2008,both,1.4,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2009,both,1.37,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2010,both,1.27,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2011,both,1.26,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2012,both,1.29,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2013,both,1.25,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2014,both,1.29,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2015,both,1.43,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2016,both,1.39,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2017,both,1.46,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2018,both,1.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2019,both,1.83,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2020,both,1.91,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2021,both,1.88,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2022,both,1.87,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2000,both,2.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2001,both,2.64,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2002,both,2.56,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2003,both,2.35,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2004,both,2.19,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2005,both,2.18,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2006,both,2.05,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2007,both,1.93,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2008,both,1.88,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2009,both,1.77,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2010,both,1.76,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2011,both,2.06,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2012,both,2.02,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2013,both,2.02,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2014,both,1.95,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2015,both,1.89,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2016,both,1.81,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2017,both,1.74,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2018,both,1.81,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2019,both,1.93,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2020,both,1.99,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2021,both,2.13,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2022,both,1.84,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2000,both,1.77,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2001,both,1.75,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2002,both,1.74,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2003,both,1.77,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2004,both,1.81,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2006,both,1.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2008,both,1.74,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2009,both,1.74,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2010,both,1.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2011,both,1.68,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2012,both,1.66,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2013,both,1.65,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2014,both,1.64,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2015,both,1.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2016,both,1.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2017,both,1.61,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2000,both,1.92,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2001,both,1.92,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2002,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2003,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2004,both,1.92,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2005,both,1.88,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2006,both,2.08,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2007,both,1.82,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2008,both,1.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2009,both,1.48,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2010,both,1.4,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2011,both,1.4,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2012,both,1.38,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2013,both,1.37,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2014,both,1.34,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2015,both,1.25,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2016,both,1.25,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2017,both,1.27,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2018,both,1.24,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2019,both,1.19,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2020,both,1.11,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2021,both,1.06,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2000,both,4.07,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2001,both,4.03,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2002,both,3.97,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2003,both,3.94,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2004,both,3.85,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2005,both,3.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2006,both,3.53,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2007,both,3.38,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2008,both,3.32,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2009,both,3.25,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2010,both,2.92,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2011,both,2.87,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2012,both,2.8,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2013,both,2.75,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2014,both,2.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2015,both,2.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2016,both,2.56,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2017,both,2.53,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2018,both,2.48,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2019,both,2.44,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2020,both,2.42,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2021,both,2.41,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2022,both,2.42,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2000,both,6.82362385211591,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2001,both,6.73471325642752,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2002,both,6.5707354486353,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2003,both,6.45118227403105,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2004,both,6.31271352693621,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2005,both,6.2072811971735,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2006,both,6.14896388948438,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2007,both,6.1010448727443,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2008,both,5.98735494054435,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2009,both,5.89429678514864,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2010,both,5.81070604080066,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2011,both,5.74578255104423,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2012,both,5.70755469133504,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2013,both,5.63907488671504,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2014,both,5.59504887817123,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2015,both,5.50361634292857,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2016,both,5.45514763819865,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2017,both,5.46614007447931,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2018,both,5.42726212375248,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2019,both,5.35949098227814,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2020,both,5.33421283555714,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2021,both,5.31424622741719,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2022,both,5.24441846229626,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2001,both,1.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2002,both,1.63,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2003,both,1.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2004,both,1.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2005,both,1.58,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2006,both,1.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2007,both,1.61,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2008,both,1.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2009,both,1.5,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2010,both,1.64,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2011,both,1.32,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2012,both,1.65,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2013,both,1.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2014,both,1.78,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2015,both,1.79,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2016,both,1.88,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2017,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2018,both,1.93,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2019,both,1.85,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2004,both,1.34,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2005,both,1.3,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2006,both,1.32,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2009,both,1.11,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2010,both,1.1,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2012,both,1.3,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2013,both,1.28,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2014,both,1.1,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2017,both,1.06,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2018,both,1.06,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2003,both,1.7,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2004,both,1.67,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2005,both,1.68,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2006,both,1.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2007,both,1.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2008,both,1.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2009,both,1.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2010,both,1.61,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2011,both,1.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2012,both,1.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2013,both,1.51,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2014,both,1.41,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2015,both,1.38,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2016,both,1.37,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2017,both,1.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2018,both,1.41,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2019,both,1.36,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2020,both,1.38,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2021,both,1.39,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2022,both,1.42,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2023,both,1.41,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2000,both,14.67,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2001,both,14.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2002,both,14.43,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2003,both,14.26,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2004,both,14.18,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2005,both,14.06,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2006,both,13.96,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2007,both,13.86,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2008,both,13.7,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2009,both,13.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2010,both,13.5,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2011,both,13.37,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2012,both,13.32,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2013,both,13.27,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2014,both,13.18,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2015,both,13.15,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2016,both,13.09,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2017,both,13.01,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2018,both,12.93,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2019,both,12.79,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2020,both,12.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2021,both,12.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2022,both,12.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2000,both,2.34,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2001,both,2.34,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2002,both,2.28,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2003,both,2.23,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2004,both,2.2,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2005,both,2.47,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2006,both,2.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2007,both,2.43,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2008,both,2.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2009,both,2.52,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2010,both,2.5,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2011,both,2.54,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2012,both,2.39,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2013,both,2.29,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2014,both,2.25,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2015,both,2.18,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2016,both,2.08,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2017,both,2.05,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2018,both,2.01,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2019,both,2.0,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2020,both,2.33,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2000,both,3.07,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2001,both,3.0,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2002,both,3.0,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2003,both,3.0,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2004,both,3.0,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2005,both,3.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2006,both,3.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2007,both,3.43,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2008,both,3.43,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2009,both,3.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2010,both,3.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2011,both,3.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2012,both,3.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2013,both,2.86,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2014,both,2.85,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2015,both,3.37,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2016,both,2.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2017,both,2.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2018,both,2.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2019,both,2.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2020,both,2.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2021,both,2.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2000,both,0.88,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2001,both,0.89,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2002,both,0.89,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2003,both,0.89,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2004,both,0.87,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2005,both,0.86,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2006,both,0.87,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2008,both,0.87,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2009,both,0.85,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2010,both,0.84,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2011,both,0.83,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2012,both,0.83,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2013,both,0.82,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2017,both,0.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2018,both,0.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2019,both,0.7,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2020,both,0.74,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2021,both,0.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2022,both,0.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2023,both,0.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2000,both,2.05,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2001,both,2.01,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2002,both,1.96,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2003,both,1.92,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2004,both,1.89,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2005,both,1.88,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2006,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2007,both,1.91,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2008,both,1.93,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2009,both,1.92,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2010,both,1.91,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2011,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2012,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2013,both,1.91,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2014,both,1.85,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2015,both,1.86,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2016,both,1.88,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2017,both,1.89,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2018,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2019,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2020,both,1.93,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2021,both,1.97,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2022,both,1.94,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2023,both,1.96,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2000,both,1.99,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2001,both,1.94,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2002,both,1.91,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2003,both,1.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2004,both,1.86,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2005,both,1.85,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2006,both,1.81,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2007,both,1.77,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2008,both,1.75,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2009,both,1.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2010,both,1.7,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2011,both,1.52,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2012,both,1.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2013,both,1.26,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2014,both,1.22,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2015,both,1.19,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2016,both,1.15,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2017,both,1.11,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2018,both,1.09,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2019,both,1.1,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2020,both,1.16,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2021,both,1.15,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2022,both,1.05,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2023,both,0.99,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2000,both,2.08,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2001,both,2.12,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2002,both,2.05,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2003,both,1.97,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2004,both,2.0,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2005,both,2.01,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2006,both,2.2,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2007,both,1.68,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2008,both,1.43,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2009,both,1.27,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2010,both,1.22,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2011,both,1.22,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2012,both,1.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2013,both,1.18,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2014,both,1.08,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2015,both,1.01,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2016,both,1.01,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2017,both,0.94,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2018,both,1.03,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2019,both,1.12,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2021,both,1.3,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2022,both,1.25,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2002,both,2.63,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2003,both,2.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2004,both,2.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2005,both,2.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2006,both,2.49,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2007,both,2.39,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2008,both,2.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2009,both,2.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2010,both,2.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2011,both,2.25,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2012,both,2.26,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2013,both,2.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2014,both,2.34,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2015,both,2.32,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2016,both,2.31,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2017,both,2.37,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2018,both,2.48,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2019,both,2.53,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2020,both,2.54,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2021,both,2.46,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2022,both,2.44,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2023,both,2.41,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2000,both,1.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2002,both,1.67,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2003,both,1.67,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2004,both,1.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2005,both,1.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2006,both,1.74,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2007,both,1.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2008,both,1.78,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2009,both,1.8,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2010,both,1.82,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2011,both,1.8,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2012,both,1.79,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2013,both,1.81,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2014,both,1.79,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2015,both,1.8,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2016,both,1.79,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2017,both,1.81,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2018,both,1.82,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2019,both,1.82,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2020,both,2.42,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2021,both,2.46,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2023,both,1.82,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2002,both,2.45,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2003,both,2.44,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2004,both,2.43,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2005,both,2.47,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2006,both,2.49,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2007,both,2.52,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2008,both,2.56,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2009,both,2.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2010,both,2.73,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2011,both,2.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2012,both,2.66,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2013,both,2.64,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2014,both,2.65,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2015,both,2.62,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2016,both,2.67,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2017,both,2.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2018,both,2.75,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2019,both,2.78,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2020,both,2.92,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2021,both,2.94,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2022,both,3.01,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2023,both,3.05,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2000,both,1.97482153793296,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2001,both,1.94007917957208,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2002,both,1.97307074040737,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2003,both,1.94325254022114,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2004,both,1.94537359936034,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2005,both,1.99671928050663,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2006,both,2.03911662559258,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2007,both,2.10008820803494,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2008,both,2.18746423664085,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2009,both,2.23627223285564,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2010,both,2.32559826822909,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2011,both,2.43871190538239,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2012,both,2.60456093451738,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2013,both,2.75975411467899,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2014,both,2.84016957890915,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2015,both,2.98018848100319,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2016,both,3.09930223940643,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2017,both,3.19342918353169,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2018,both,3.35111947900869,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2019,both,3.49714180255815,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2020,both,3.68826431477176,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2021,both,3.80506904753233,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2022,both,4.1802142504314,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2023,both,4.52451683297847,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2000,both,3.49,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2001,both,3.47,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2002,both,3.4,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2003,both,3.33,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2004,both,3.26,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2005,both,3.2,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2006,both,3.17,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2007,both,3.13,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2008,both,3.12,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2009,both,3.07,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2010,both,3.03,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2011,both,2.94,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2012,both,2.9,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2013,both,2.86,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2014,both,2.79,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2015,both,2.75,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2016,both,2.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2017,both,2.8,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2018,both,2.76,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2019,both,2.72,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2020,both,2.71,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2021,both,2.7,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2022,both,2.68,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2000,both,3.12878070049944,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2001,both,3.04436321935026,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2002,both,2.99200958495172,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2003,both,2.94711730261393,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2004,both,2.85670002787491,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2005,both,2.87673327705091,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2006,both,2.82348302615978,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2007,both,2.79273512373995,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2008,both,2.74698289243761,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2009,both,2.75684111319507,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2010,both,2.76587128038514,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2011,both,2.74424421709192,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2012,both,2.87418888969754,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2013,both,2.8436547610818,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2014,both,2.86066441718078,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2015,both,2.92684565851095,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2016,both,2.91769887551824,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2017,both,2.9996875065996,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2018,both,3.06687212654766,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2019,both,3.04291249258675,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2020,both,3.13205932808714,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2021,both,3.29430541419327,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2006,both,0.61,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2007,both,0.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2008,both,0.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2009,both,0.61,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2010,both,0.6,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2011,both,0.59,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2012,both,0.57,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2013,both,0.55,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2014,both,0.54,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2021,both,0.41,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2022,both,0.48,,,"per 1,000 people",2026-12-11T19:40:54Z
-hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2023,both,0.46,,,"per 1,000 people",2026-12-11T19:40:54Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2000,both,1.58478722647011,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2001,both,1.56079860734552,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2002,both,1.63254413093508,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2003,both,1.64351517643151,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2004,both,1.61777022331298,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2005,both,1.60481060921263,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2006,both,1.60623236503705,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2007,both,1.62234018257566,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2008,both,1.48712457686899,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2009,both,1.43238069946911,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2010,both,1.39418363511044,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2011,both,1.40342721408678,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2012,both,1.39678889933653,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2013,both,1.36424891748766,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2014,both,1.38420315720741,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2015,both,1.46530433523141,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2016,both,1.44217893566776,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2017,both,1.34439612706574,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2018,both,1.29099014015772,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2019,both,1.30779661961946,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2020,both,1.3530049526272,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARB,Arab World,2021,both,1.21410737535298,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2000,both,1.97,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2001,both,1.98,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2002,both,1.95,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2003,both,1.95,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2004,both,1.76,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2005,both,1.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2007,both,1.48,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2008,both,1.4,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2009,both,1.37,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2010,both,1.27,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2011,both,1.26,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2012,both,1.29,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2013,both,1.25,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2014,both,1.29,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2015,both,1.43,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2016,both,1.39,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2017,both,1.46,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2018,both,1.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2019,both,1.83,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2020,both,1.91,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2021,both,1.88,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,ARE,United Arab Emirates,2022,both,1.87,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2000,both,2.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2001,both,2.64,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2002,both,2.56,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2003,both,2.35,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2004,both,2.19,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2005,both,2.18,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2006,both,2.05,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2007,both,1.93,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2008,both,1.88,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2009,both,1.77,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2010,both,1.76,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2011,both,2.06,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2012,both,2.02,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2013,both,2.02,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2014,both,1.95,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2015,both,1.89,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2016,both,1.81,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2017,both,1.74,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2018,both,1.81,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2019,both,1.93,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2020,both,1.99,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2021,both,2.13,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,BHR,Bahrain,2022,both,1.84,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2000,both,1.77,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2001,both,1.75,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2002,both,1.74,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2003,both,1.77,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2004,both,1.81,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2006,both,1.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2008,both,1.74,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2009,both,1.74,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2010,both,1.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2011,both,1.68,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2012,both,1.66,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2013,both,1.65,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2014,both,1.64,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2015,both,1.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2016,both,1.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,DZA,Algeria,2017,both,1.61,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2000,both,1.92,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2001,both,1.92,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2002,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2003,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2004,both,1.92,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2005,both,1.88,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2006,both,2.08,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2007,both,1.82,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2008,both,1.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2009,both,1.48,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2010,both,1.4,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2011,both,1.4,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2012,both,1.38,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2013,both,1.37,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2014,both,1.34,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2015,both,1.25,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2016,both,1.25,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2017,both,1.27,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2018,both,1.24,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2019,both,1.19,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2020,both,1.11,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,EGY,"Egypt, Arab Rep.",2021,both,1.06,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2000,both,4.07,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2001,both,4.03,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2002,both,3.97,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2003,both,3.94,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2004,both,3.85,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2005,both,3.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2006,both,3.53,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2007,both,3.38,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2008,both,3.32,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2009,both,3.25,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2010,both,2.92,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2011,both,2.87,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2012,both,2.8,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2013,both,2.75,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2014,both,2.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2015,both,2.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2016,both,2.56,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2017,both,2.53,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2018,both,2.48,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2019,both,2.44,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2020,both,2.42,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2021,both,2.41,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,GBR,United Kingdom,2022,both,2.42,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2000,both,6.82362385211591,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2001,both,6.73471325642752,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2002,both,6.5707354486353,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2003,both,6.45118227403105,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2004,both,6.31271352693621,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2005,both,6.2072811971735,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2006,both,6.14896388948438,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2007,both,6.1010448727443,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2008,both,5.98735494054435,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2009,both,5.89429678514864,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2010,both,5.81070604080066,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2011,both,5.74578255104423,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2012,both,5.70755469133504,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2013,both,5.63907488671504,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2014,both,5.59504887817123,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2015,both,5.50361634292857,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2016,both,5.45514763819865,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2017,both,5.46614007447931,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2018,both,5.42726212375248,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2019,both,5.35949098227814,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2020,both,5.33421283555714,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2021,both,5.31424622741719,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,HIC,High income,2022,both,5.24441846229626,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2001,both,1.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2002,both,1.63,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2003,both,1.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2004,both,1.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2005,both,1.58,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2006,both,1.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2007,both,1.61,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2008,both,1.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2009,both,1.5,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2010,both,1.64,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2011,both,1.32,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2012,both,1.65,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2013,both,1.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2014,both,1.78,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2015,both,1.79,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2016,both,1.88,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2017,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2018,both,1.93,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRN,"Iran, Islamic Rep.",2019,both,1.85,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2004,both,1.34,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2005,both,1.3,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2006,both,1.32,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2009,both,1.11,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2010,both,1.1,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2012,both,1.3,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2013,both,1.28,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2014,both,1.1,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2017,both,1.06,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,IRQ,Iraq,2018,both,1.06,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2003,both,1.7,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2004,both,1.67,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2005,both,1.68,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2006,both,1.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2007,both,1.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2008,both,1.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2009,both,1.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2010,both,1.61,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2011,both,1.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2012,both,1.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2013,both,1.51,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2014,both,1.41,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2015,both,1.38,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2016,both,1.37,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2017,both,1.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2018,both,1.41,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2019,both,1.36,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2020,both,1.38,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2021,both,1.39,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2022,both,1.42,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JOR,Jordan,2023,both,1.41,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2000,both,14.67,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2001,both,14.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2002,both,14.43,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2003,both,14.26,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2004,both,14.18,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2005,both,14.06,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2006,both,13.96,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2007,both,13.86,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2008,both,13.7,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2009,both,13.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2010,both,13.5,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2011,both,13.37,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2012,both,13.32,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2013,both,13.27,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2014,both,13.18,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2015,both,13.15,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2016,both,13.09,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2017,both,13.01,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2018,both,12.93,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2019,both,12.79,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2020,both,12.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2021,both,12.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,JPN,Japan,2022,both,12.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2000,both,2.34,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2001,both,2.34,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2002,both,2.28,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2003,both,2.23,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2004,both,2.2,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2005,both,2.47,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2006,both,2.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2007,both,2.43,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2008,both,2.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2009,both,2.52,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2010,both,2.5,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2011,both,2.54,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2012,both,2.39,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2013,both,2.29,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2014,both,2.25,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2015,both,2.18,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2016,both,2.08,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2017,both,2.05,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2018,both,2.01,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2019,both,2.0,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,KWT,Kuwait,2020,both,2.33,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2000,both,3.07,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2001,both,3.0,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2002,both,3.0,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2003,both,3.0,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2004,both,3.0,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2005,both,3.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2006,both,3.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2007,both,3.43,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2008,both,3.43,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2009,both,3.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2010,both,3.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2011,both,3.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2012,both,3.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2013,both,2.86,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2014,both,2.85,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2015,both,3.37,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2016,both,2.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2017,both,2.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2018,both,2.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2019,both,2.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2020,both,2.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,LBN,Lebanon,2021,both,2.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2000,both,0.88,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2001,both,0.89,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2002,both,0.89,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2003,both,0.89,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2004,both,0.87,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2005,both,0.86,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2006,both,0.87,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2008,both,0.87,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2009,both,0.85,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2010,both,0.84,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2011,both,0.83,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2012,both,0.83,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2013,both,0.82,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2017,both,0.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2018,both,0.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2019,both,0.7,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2020,both,0.74,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2021,both,0.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2022,both,0.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MAR,Morocco,2023,both,0.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2000,both,2.05,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2001,both,2.01,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2002,both,1.96,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2003,both,1.92,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2004,both,1.89,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2005,both,1.88,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2006,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2007,both,1.91,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2008,both,1.93,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2009,both,1.92,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2010,both,1.91,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2011,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2012,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2013,both,1.91,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2014,both,1.85,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2015,both,1.86,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2016,both,1.88,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2017,both,1.89,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2018,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2019,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2020,both,1.93,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2021,both,1.97,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2022,both,1.94,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,MYS,Malaysia,2023,both,1.96,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2000,both,1.99,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2001,both,1.94,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2002,both,1.91,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2003,both,1.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2004,both,1.86,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2005,both,1.85,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2006,both,1.81,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2007,both,1.77,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2008,both,1.75,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2009,both,1.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2010,both,1.7,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2011,both,1.52,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2012,both,1.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2013,both,1.26,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2014,both,1.22,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2015,both,1.19,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2016,both,1.15,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2017,both,1.11,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2018,both,1.09,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2019,both,1.1,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2020,both,1.16,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2021,both,1.15,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2022,both,1.05,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,OMN,Oman,2023,both,0.99,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2000,both,2.08,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2001,both,2.12,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2002,both,2.05,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2003,both,1.97,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2004,both,2.0,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2005,both,2.01,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2006,both,2.2,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2007,both,1.68,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2008,both,1.43,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2009,both,1.27,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2010,both,1.22,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2011,both,1.22,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2012,both,1.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2013,both,1.18,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2014,both,1.08,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2015,both,1.01,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2016,both,1.01,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2017,both,0.94,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2018,both,1.03,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2019,both,1.12,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2021,both,1.3,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,QAT,Qatar,2022,both,1.25,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2002,both,2.63,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2003,both,2.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2004,both,2.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2005,both,2.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2006,both,2.49,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2007,both,2.39,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2008,both,2.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2009,both,2.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2010,both,2.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2011,both,2.25,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2012,both,2.26,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2013,both,2.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2014,both,2.34,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2015,both,2.32,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2016,both,2.31,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2017,both,2.37,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2018,both,2.48,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2019,both,2.53,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2020,both,2.54,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2021,both,2.46,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2022,both,2.44,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,SAU,Saudi Arabia,2023,both,2.41,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2000,both,1.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2002,both,1.67,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2003,both,1.67,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2004,both,1.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2005,both,1.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2006,both,1.74,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2007,both,1.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2008,both,1.78,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2009,both,1.8,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2010,both,1.82,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2011,both,1.8,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2012,both,1.79,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2013,both,1.81,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2014,both,1.79,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2015,both,1.8,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2016,both,1.79,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2017,both,1.81,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2018,both,1.82,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2019,both,1.82,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2020,both,2.42,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2021,both,2.46,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUN,Tunisia,2023,both,1.82,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2002,both,2.45,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2003,both,2.44,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2004,both,2.43,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2005,both,2.47,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2006,both,2.49,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2007,both,2.52,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2008,both,2.56,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2009,both,2.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2010,both,2.73,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2011,both,2.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2012,both,2.66,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2013,both,2.64,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2014,both,2.65,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2015,both,2.62,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2016,both,2.67,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2017,both,2.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2018,both,2.75,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2019,both,2.78,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2020,both,2.92,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2021,both,2.94,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2022,both,3.01,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,TUR,Turkiye,2023,both,3.05,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2000,both,1.97482153793296,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2001,both,1.94007917957208,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2002,both,1.97307074040737,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2003,both,1.94325254022114,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2004,both,1.94537359936034,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2005,both,1.99671928050663,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2006,both,2.03911662559258,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2007,both,2.10008820803494,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2008,both,2.18746423664085,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2009,both,2.23627223285564,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2010,both,2.32559826822909,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2011,both,2.43871190538239,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2012,both,2.60456093451738,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2013,both,2.75975411467899,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2014,both,2.84016957890915,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2015,both,2.98018848100319,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2016,both,3.09930223940643,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2017,both,3.19342918353169,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2018,both,3.35111947900869,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2019,both,3.49714180255815,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2020,both,3.68826431477176,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2021,both,3.80506904753233,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2022,both,4.1802142504314,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,UMC,Upper middle income,2023,both,4.52451683297847,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2000,both,3.49,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2001,both,3.47,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2002,both,3.4,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2003,both,3.33,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2004,both,3.26,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2005,both,3.2,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2006,both,3.17,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2007,both,3.13,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2008,both,3.12,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2009,both,3.07,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2010,both,3.03,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2011,both,2.94,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2012,both,2.9,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2013,both,2.86,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2014,both,2.79,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2015,both,2.75,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2016,both,2.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2017,both,2.8,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2018,both,2.76,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2019,both,2.72,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2020,both,2.71,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2021,both,2.7,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,USA,United States,2022,both,2.68,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2000,both,3.12878070049944,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2001,both,3.04436321935026,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2002,both,2.99200958495172,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2003,both,2.94711730261393,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2004,both,2.85670002787491,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2005,both,2.87673327705091,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2006,both,2.82348302615978,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2007,both,2.79273512373995,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2008,both,2.74698289243761,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2009,both,2.75684111319507,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2010,both,2.76587128038514,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2011,both,2.74424421709192,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2012,both,2.87418888969754,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2013,both,2.8436547610818,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2014,both,2.86066441718078,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2015,both,2.92684565851095,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2016,both,2.91769887551824,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2017,both,2.9996875065996,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2018,both,3.06687212654766,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2019,both,3.04291249258675,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2020,both,3.13205932808714,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,WLD,World,2021,both,3.29430541419327,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2006,both,0.61,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2007,both,0.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2008,both,0.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2009,both,0.61,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2010,both,0.6,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2011,both,0.59,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2012,both,0.57,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2013,both,0.55,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2014,both,0.54,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2021,both,0.41,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2022,both,0.48,,,"per 1,000 people",2026-12-11T19:49:48Z
+hospital_beds,world_bank,SH.MED.BEDS.ZS,YEM,"Yemen, Rep.",2023,both,0.46,,,"per 1,000 people",2026-12-11T19:49:48Z

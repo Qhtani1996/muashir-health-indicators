@@ -1,601 +1,601 @@
 indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2000,both,25.7476989179571,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2001,both,25.2907587721104,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2002,both,24.7680816673982,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2003,both,24.284686450569,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2004,both,23.8004625255014,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2005,both,23.2569920684732,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2006,both,22.6320046055289,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2007,both,21.9321099482833,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2008,both,21.2483259346899,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2009,both,20.6774983488646,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2010,both,20.1476614973377,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2011,both,19.7989350014165,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2012,both,19.1364980150062,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2013,both,18.7276601928225,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2014,both,18.3838961081788,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2015,both,18.1215626976912,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2016,both,17.9157375433567,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2017,both,17.7474543009168,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2018,both,17.6848249831846,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2019,both,17.5904160311209,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2020,both,17.3947495911776,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2021,both,17.2047702385033,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2022,both,16.9284905439024,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2023,both,16.4555523773671,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2024,both,16.0550434520269,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2000,both,5.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2001,both,5.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2002,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2003,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2004,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2005,both,5.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2006,both,5.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2007,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2008,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2009,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2010,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2011,both,3.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2012,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2013,both,3.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2014,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2015,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2016,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2017,both,3.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2018,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2019,both,3.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2020,both,3.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2021,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2022,both,2.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2023,both,2.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2024,both,2.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2000,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2001,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2002,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2003,both,4.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2004,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2005,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2006,both,3.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2007,both,3.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2008,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2009,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2010,both,3.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2011,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2012,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2013,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2014,both,3.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2015,both,3.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2016,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2017,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2018,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2019,both,4.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2020,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2021,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2022,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2023,both,4.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2024,both,4.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2000,both,22.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2001,both,22.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2002,both,21.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2003,both,21.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2004,both,20.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2005,both,20.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2006,both,19.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2007,both,19.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2008,both,18.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2009,both,18.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2010,both,17.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2011,both,17.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2012,both,17.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2013,both,16.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2014,both,15.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2015,both,15.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2016,both,15.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2017,both,15.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2018,both,15.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2019,both,15.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2020,both,15.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2021,both,15.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2022,both,15.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2023,both,15.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2024,both,15.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2000,both,22.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2001,both,22.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2002,both,21.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2003,both,21.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2004,both,20.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2005,both,20.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2006,both,19.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2007,both,18.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2008,both,17.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2009,both,17.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2010,both,16.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2011,both,16.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2012,both,15.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2013,both,15.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2014,both,15.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2015,both,15.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2016,both,15.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2017,both,15.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2018,both,15.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2019,both,15.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2020,both,15.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2021,both,14.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2022,both,14.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2023,both,14.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2024,both,13.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2000,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2001,both,3.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2002,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2003,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2004,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2005,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2006,both,3.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2007,both,3.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2008,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2009,both,3.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2010,both,3.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2011,both,2.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2012,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2013,both,2.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2014,both,2.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2015,both,2.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2016,both,2.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2017,both,2.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2018,both,2.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2019,both,2.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2020,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2021,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2022,both,2.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2023,both,3.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2024,both,3.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2000,both,4.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2001,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2002,both,4.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2003,both,4.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2004,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2005,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2006,both,4.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2007,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2008,both,3.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2009,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2010,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2011,both,3.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2012,both,3.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2013,both,3.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2014,both,3.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2015,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2016,both,3.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2017,both,3.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2018,both,3.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2019,both,3.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2020,both,2.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2021,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2022,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2023,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2024,both,2.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2000,both,19.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2001,both,18.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2002,both,18.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2003,both,17.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2004,both,16.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2005,both,16.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2006,both,15.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2007,both,14.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2008,both,14.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2009,both,13.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2010,both,12.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2011,both,12.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2012,both,11.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2013,both,10.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2014,both,10.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2015,both,10.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2016,both,9.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2017,both,9.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2018,both,8.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2019,both,8.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2020,both,8.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2021,both,8.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2022,both,7.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2023,both,7.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2024,both,7.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2000,both,23.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2001,both,23.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2002,both,23.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2003,both,22.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2004,both,22.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2005,both,22.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2006,both,21.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2007,both,21.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2008,both,20.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2009,both,20.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2010,both,19.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2011,both,19.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2012,both,18.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2013,both,17.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2014,both,17.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2015,both,16.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2016,both,16.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2017,both,15.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2018,both,15.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2019,both,14.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2020,both,14.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2021,both,13.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2022,both,13.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2023,both,12.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2024,both,12.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2000,both,15.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2001,both,15.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2002,both,14.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2003,both,14.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2004,both,13.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2005,both,13.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2006,both,13.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2007,both,12.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2008,both,12.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2009,both,11.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2010,both,11.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2011,both,11.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2012,both,10.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2013,both,10.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2014,both,10.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2015,both,9.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2016,both,9.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2017,both,9.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2018,both,8.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2019,both,8.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2020,both,8.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2021,both,8.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2022,both,7.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2023,both,7.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2024,both,7.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2000,both,1.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2001,both,1.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2002,both,1.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2003,both,1.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2004,both,1.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2005,both,1.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2006,both,1.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2007,both,1.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2008,both,1.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2009,both,1.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2010,both,1.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2011,both,1.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2012,both,1.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2013,both,1.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2014,both,1.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2015,both,0.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2016,both,0.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2017,both,0.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2018,both,0.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2019,both,0.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2020,both,0.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2021,both,0.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2022,both,0.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2023,both,0.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2024,both,0.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2000,both,6.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2001,both,6.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2002,both,6.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2003,both,6.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2004,both,5.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2005,both,5.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2006,both,5.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2007,both,5.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2008,both,5.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2009,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2010,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2011,both,5.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2012,both,5.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2013,both,5.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2014,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2015,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2016,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2017,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2018,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2019,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2020,both,4.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2021,both,4.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2022,both,4.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2023,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2024,both,4.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2000,both,12.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2001,both,11.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2002,both,10.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2003,both,10.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2004,both,9.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2005,both,9.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2006,both,8.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2007,both,8.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2008,both,8.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2009,both,7.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2010,both,7.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2011,both,7.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2012,both,7.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2013,both,7.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2014,both,7.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2015,both,7.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2016,both,7.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2017,both,8.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2018,both,8.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2019,both,8.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2020,both,9.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2021,both,9.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2022,both,9.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2023,both,10.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2024,both,10.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2000,both,28.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2001,both,27.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2002,both,26.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2003,both,26.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2004,both,25.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2005,both,24.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2006,both,23.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2007,both,22.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2008,both,21.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2009,both,20.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2010,both,19.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2011,both,17.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2012,both,16.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2013,both,15.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2014,both,15.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2015,both,14.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2016,both,13.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2017,both,12.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2018,both,12.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2019,both,11.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2020,both,11.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2021,both,10.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2022,both,10.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2023,both,10.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2024,both,9.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2000,both,4.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2001,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2002,both,4.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2003,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2004,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2005,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2006,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2007,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2008,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2009,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2010,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2011,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2012,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2013,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2014,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2015,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2016,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2017,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2018,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2019,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2020,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2021,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2022,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2023,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2024,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2000,both,7.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2001,both,7.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2002,both,6.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2003,both,6.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2004,both,6.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2005,both,6.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2006,both,6.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2007,both,6.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2008,both,5.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2009,both,5.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2010,both,5.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2011,both,5.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2012,both,5.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2013,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2014,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2015,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2016,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2017,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2018,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2019,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2020,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2021,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2022,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2023,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2024,both,5.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2000,both,6.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2001,both,6.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2002,both,6.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2003,both,5.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2004,both,5.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2005,both,5.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2006,both,5.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2007,both,5.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2008,both,4.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2009,both,4.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2010,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2011,both,4.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2012,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2013,both,4.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2014,both,3.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2015,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2016,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2017,both,3.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2018,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2019,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2020,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2021,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2022,both,3.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2023,both,3.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2024,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2000,both,11.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2001,both,10.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2002,both,10.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2003,both,9.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2004,both,9.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2005,both,8.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2006,both,8.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2007,both,7.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2008,both,7.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2009,both,6.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2010,both,6.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2011,both,5.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2012,both,5.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2013,both,5.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2014,both,4.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2015,both,4.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2016,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2017,both,3.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2018,both,3.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2019,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2020,both,3.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2021,both,3.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2022,both,3.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2023,both,3.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2024,both,2.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2000,both,17.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2001,both,16.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2002,both,15.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2003,both,14.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2004,both,13.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2005,both,13.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2006,both,12.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2007,both,12.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2008,both,12.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2009,both,12.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2010,both,12.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2011,both,12.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2012,both,12.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2013,both,12.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2014,both,12.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2015,both,12.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2016,both,12.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2017,both,11.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2018,both,11.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2019,both,11.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2020,both,10.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2021,both,9.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2022,both,9.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2023,both,8.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2024,both,7.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2000,both,18.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2001,both,16.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2002,both,15.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2003,both,14.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2004,both,13.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2005,both,12.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2006,both,11.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2007,both,10.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2008,both,10.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2009,both,9.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2010,both,8.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2011,both,7.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2012,both,7.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2013,both,7.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2014,both,6.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2015,both,6.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2016,both,6.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2017,both,6.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2018,both,5.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2019,both,5.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2020,both,5.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2021,both,5.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2022,both,5.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2023,both,4.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2024,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2000,both,19.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2001,both,18.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2002,both,17.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2003,both,16.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2004,both,15.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2005,both,14.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2006,both,13.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2007,both,12.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2008,both,12.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2009,both,11.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2010,both,10.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2011,both,10.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2012,both,9.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2013,both,9.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2014,both,8.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2015,both,8.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2016,both,8.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2017,both,7.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2018,both,7.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2019,both,7.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2020,both,7.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2021,both,7.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2022,both,7.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2023,both,7.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2024,both,6.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2000,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2001,both,4.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2002,both,4.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2003,both,4.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2004,both,4.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2005,both,4.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2006,both,4.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2007,both,4.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2008,both,4.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2009,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2010,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2011,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2012,both,4.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2013,both,4.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2014,both,4.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2015,both,3.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2016,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2017,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2018,both,3.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2019,both,3.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2020,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2021,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2022,both,3.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2023,both,3.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2024,both,3.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2000,both,30.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2001,both,29.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2002,both,28.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2003,both,27.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2004,both,26.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2005,both,25.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2006,both,24.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2007,both,24.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2008,both,23.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2009,both,22.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2010,both,22.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2011,both,21.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2012,both,20.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2013,both,20.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2014,both,19.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2015,both,19.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2016,both,18.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2017,both,18.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2018,both,18.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2019,both,18.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2020,both,18.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2021,both,18.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2022,both,17.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2023,both,17.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2024,both,17.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2000,both,36.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2001,both,35.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2002,both,34.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2003,both,33.4,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2004,both,32.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2005,both,31.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2006,both,30.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2007,both,29.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2008,both,28.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2009,both,27.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2010,both,26.7,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2011,both,26.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2012,both,25.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2013,both,25.0,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2014,both,24.6,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2015,both,24.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2016,both,23.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2017,both,23.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2018,both,23.2,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2019,both,22.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2020,both,22.5,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2021,both,22.1,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2022,both,21.8,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2023,both,21.3,,,"per 1,000 live births",2026-12-11T19:40:54Z
-neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2024,both,20.9,,,"per 1,000 live births",2026-12-11T19:40:54Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2000,both,25.7476989179571,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2001,both,25.2907587721104,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2002,both,24.7680816673982,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2003,both,24.284686450569,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2004,both,23.8004625255014,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2005,both,23.2569920684732,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2006,both,22.6320046055289,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2007,both,21.9321099482833,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2008,both,21.2483259346899,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2009,both,20.6774983488646,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2010,both,20.1476614973377,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2011,both,19.7989350014165,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2012,both,19.1364980150062,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2013,both,18.7276601928225,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2014,both,18.3838961081788,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2015,both,18.1215626976912,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2016,both,17.9157375433567,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2017,both,17.7474543009168,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2018,both,17.6848249831846,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2019,both,17.5904160311209,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2020,both,17.3947495911776,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2021,both,17.2047702385033,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2022,both,16.9284905439024,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2023,both,16.4555523773671,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARB,Arab World,2024,both,16.0550434520269,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2000,both,5.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2001,both,5.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2002,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2003,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2004,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2005,both,5.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2006,both,5.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2007,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2008,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2009,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2010,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2011,both,3.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2012,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2013,both,3.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2014,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2015,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2016,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2017,both,3.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2018,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2019,both,3.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2020,both,3.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2021,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2022,both,2.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2023,both,2.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,ARE,United Arab Emirates,2024,both,2.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2000,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2001,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2002,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2003,both,4.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2004,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2005,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2006,both,3.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2007,both,3.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2008,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2009,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2010,both,3.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2011,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2012,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2013,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2014,both,3.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2015,both,3.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2016,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2017,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2018,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2019,both,4.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2020,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2021,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2022,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2023,both,4.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,BHR,Bahrain,2024,both,4.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2000,both,22.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2001,both,22.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2002,both,21.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2003,both,21.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2004,both,20.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2005,both,20.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2006,both,19.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2007,both,19.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2008,both,18.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2009,both,18.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2010,both,17.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2011,both,17.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2012,both,17.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2013,both,16.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2014,both,15.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2015,both,15.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2016,both,15.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2017,both,15.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2018,both,15.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2019,both,15.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2020,both,15.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2021,both,15.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2022,both,15.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2023,both,15.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,DZA,Algeria,2024,both,15.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2000,both,22.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2001,both,22.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2002,both,21.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2003,both,21.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2004,both,20.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2005,both,20.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2006,both,19.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2007,both,18.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2008,both,17.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2009,both,17.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2010,both,16.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2011,both,16.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2012,both,15.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2013,both,15.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2014,both,15.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2015,both,15.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2016,both,15.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2017,both,15.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2018,both,15.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2019,both,15.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2020,both,15.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2021,both,14.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2022,both,14.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2023,both,14.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,EGY,"Egypt, Arab Rep.",2024,both,13.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2000,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2001,both,3.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2002,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2003,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2004,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2005,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2006,both,3.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2007,both,3.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2008,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2009,both,3.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2010,both,3.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2011,both,2.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2012,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2013,both,2.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2014,both,2.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2015,both,2.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2016,both,2.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2017,both,2.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2018,both,2.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2019,both,2.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2020,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2021,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2022,both,2.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2023,both,3.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,GBR,United Kingdom,2024,both,3.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2000,both,4.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2001,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2002,both,4.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2003,both,4.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2004,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2005,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2006,both,4.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2007,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2008,both,3.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2009,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2010,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2011,both,3.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2012,both,3.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2013,both,3.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2014,both,3.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2015,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2016,both,3.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2017,both,3.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2018,both,3.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2019,both,3.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2020,both,2.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2021,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2022,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2023,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,HIC,High income,2024,both,2.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2000,both,19.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2001,both,18.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2002,both,18.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2003,both,17.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2004,both,16.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2005,both,16.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2006,both,15.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2007,both,14.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2008,both,14.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2009,both,13.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2010,both,12.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2011,both,12.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2012,both,11.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2013,both,10.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2014,both,10.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2015,both,10.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2016,both,9.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2017,both,9.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2018,both,8.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2019,both,8.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2020,both,8.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2021,both,8.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2022,both,7.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2023,both,7.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRN,"Iran, Islamic Rep.",2024,both,7.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2000,both,23.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2001,both,23.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2002,both,23.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2003,both,22.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2004,both,22.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2005,both,22.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2006,both,21.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2007,both,21.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2008,both,20.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2009,both,20.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2010,both,19.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2011,both,19.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2012,both,18.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2013,both,17.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2014,both,17.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2015,both,16.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2016,both,16.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2017,both,15.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2018,both,15.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2019,both,14.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2020,both,14.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2021,both,13.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2022,both,13.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2023,both,12.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,IRQ,Iraq,2024,both,12.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2000,both,15.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2001,both,15.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2002,both,14.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2003,both,14.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2004,both,13.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2005,both,13.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2006,both,13.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2007,both,12.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2008,both,12.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2009,both,11.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2010,both,11.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2011,both,11.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2012,both,10.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2013,both,10.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2014,both,10.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2015,both,9.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2016,both,9.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2017,both,9.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2018,both,8.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2019,both,8.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2020,both,8.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2021,both,8.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2022,both,7.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2023,both,7.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JOR,Jordan,2024,both,7.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2000,both,1.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2001,both,1.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2002,both,1.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2003,both,1.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2004,both,1.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2005,both,1.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2006,both,1.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2007,both,1.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2008,both,1.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2009,both,1.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2010,both,1.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2011,both,1.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2012,both,1.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2013,both,1.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2014,both,1.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2015,both,0.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2016,both,0.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2017,both,0.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2018,both,0.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2019,both,0.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2020,both,0.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2021,both,0.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2022,both,0.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2023,both,0.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,JPN,Japan,2024,both,0.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2000,both,6.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2001,both,6.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2002,both,6.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2003,both,6.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2004,both,5.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2005,both,5.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2006,both,5.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2007,both,5.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2008,both,5.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2009,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2010,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2011,both,5.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2012,both,5.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2013,both,5.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2014,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2015,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2016,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2017,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2018,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2019,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2020,both,4.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2021,both,4.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2022,both,4.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2023,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,KWT,Kuwait,2024,both,4.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2000,both,12.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2001,both,11.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2002,both,10.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2003,both,10.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2004,both,9.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2005,both,9.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2006,both,8.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2007,both,8.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2008,both,8.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2009,both,7.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2010,both,7.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2011,both,7.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2012,both,7.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2013,both,7.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2014,both,7.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2015,both,7.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2016,both,7.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2017,both,8.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2018,both,8.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2019,both,8.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2020,both,9.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2021,both,9.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2022,both,9.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2023,both,10.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,LBN,Lebanon,2024,both,10.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2000,both,28.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2001,both,27.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2002,both,26.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2003,both,26.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2004,both,25.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2005,both,24.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2006,both,23.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2007,both,22.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2008,both,21.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2009,both,20.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2010,both,19.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2011,both,17.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2012,both,16.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2013,both,15.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2014,both,15.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2015,both,14.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2016,both,13.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2017,both,12.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2018,both,12.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2019,both,11.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2020,both,11.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2021,both,10.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2022,both,10.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2023,both,10.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MAR,Morocco,2024,both,9.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2000,both,4.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2001,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2002,both,4.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2003,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2004,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2005,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2006,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2007,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2008,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2009,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2010,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2011,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2012,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2013,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2014,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2015,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2016,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2017,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2018,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2019,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2020,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2021,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2022,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2023,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,MYS,Malaysia,2024,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2000,both,7.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2001,both,7.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2002,both,6.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2003,both,6.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2004,both,6.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2005,both,6.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2006,both,6.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2007,both,6.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2008,both,5.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2009,both,5.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2010,both,5.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2011,both,5.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2012,both,5.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2013,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2014,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2015,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2016,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2017,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2018,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2019,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2020,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2021,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2022,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2023,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,OMN,Oman,2024,both,5.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2000,both,6.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2001,both,6.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2002,both,6.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2003,both,5.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2004,both,5.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2005,both,5.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2006,both,5.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2007,both,5.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2008,both,4.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2009,both,4.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2010,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2011,both,4.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2012,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2013,both,4.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2014,both,3.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2015,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2016,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2017,both,3.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2018,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2019,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2020,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2021,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2022,both,3.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2023,both,3.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,QAT,Qatar,2024,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2000,both,11.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2001,both,10.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2002,both,10.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2003,both,9.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2004,both,9.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2005,both,8.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2006,both,8.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2007,both,7.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2008,both,7.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2009,both,6.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2010,both,6.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2011,both,5.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2012,both,5.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2013,both,5.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2014,both,4.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2015,both,4.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2016,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2017,both,3.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2018,both,3.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2019,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2020,both,3.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2021,both,3.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2022,both,3.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2023,both,3.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,SAU,Saudi Arabia,2024,both,2.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2000,both,17.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2001,both,16.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2002,both,15.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2003,both,14.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2004,both,13.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2005,both,13.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2006,both,12.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2007,both,12.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2008,both,12.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2009,both,12.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2010,both,12.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2011,both,12.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2012,both,12.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2013,both,12.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2014,both,12.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2015,both,12.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2016,both,12.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2017,both,11.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2018,both,11.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2019,both,11.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2020,both,10.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2021,both,9.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2022,both,9.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2023,both,8.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUN,Tunisia,2024,both,7.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2000,both,18.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2001,both,16.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2002,both,15.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2003,both,14.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2004,both,13.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2005,both,12.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2006,both,11.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2007,both,10.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2008,both,10.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2009,both,9.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2010,both,8.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2011,both,7.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2012,both,7.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2013,both,7.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2014,both,6.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2015,both,6.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2016,both,6.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2017,both,6.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2018,both,5.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2019,both,5.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2020,both,5.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2021,both,5.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2022,both,5.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2023,both,4.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,TUR,Turkiye,2024,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2000,both,19.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2001,both,18.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2002,both,17.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2003,both,16.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2004,both,15.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2005,both,14.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2006,both,13.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2007,both,12.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2008,both,12.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2009,both,11.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2010,both,10.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2011,both,10.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2012,both,9.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2013,both,9.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2014,both,8.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2015,both,8.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2016,both,8.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2017,both,7.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2018,both,7.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2019,both,7.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2020,both,7.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2021,both,7.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2022,both,7.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2023,both,7.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,UMC,Upper middle income,2024,both,6.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2000,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2001,both,4.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2002,both,4.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2003,both,4.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2004,both,4.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2005,both,4.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2006,both,4.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2007,both,4.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2008,both,4.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2009,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2010,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2011,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2012,both,4.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2013,both,4.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2014,both,4.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2015,both,3.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2016,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2017,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2018,both,3.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2019,both,3.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2020,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2021,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2022,both,3.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2023,both,3.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,USA,United States,2024,both,3.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2000,both,30.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2001,both,29.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2002,both,28.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2003,both,27.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2004,both,26.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2005,both,25.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2006,both,24.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2007,both,24.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2008,both,23.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2009,both,22.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2010,both,22.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2011,both,21.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2012,both,20.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2013,both,20.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2014,both,19.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2015,both,19.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2016,both,18.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2017,both,18.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2018,both,18.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2019,both,18.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2020,both,18.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2021,both,18.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2022,both,17.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2023,both,17.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,WLD,World,2024,both,17.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2000,both,36.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2001,both,35.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2002,both,34.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2003,both,33.4,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2004,both,32.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2005,both,31.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2006,both,30.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2007,both,29.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2008,both,28.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2009,both,27.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2010,both,26.7,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2011,both,26.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2012,both,25.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2013,both,25.0,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2014,both,24.6,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2015,both,24.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2016,both,23.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2017,both,23.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2018,both,23.2,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2019,both,22.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2020,both,22.5,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2021,both,22.1,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2022,both,21.8,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2023,both,21.3,,,"per 1,000 live births",2026-12-11T19:49:48Z
+neonatal_mortality,world_bank,SH.DYN.NMRT,YEM,"Yemen, Rep.",2024,both,20.9,,,"per 1,000 live births",2026-12-11T19:49:48Z
