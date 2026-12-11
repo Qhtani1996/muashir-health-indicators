@@ -8,10 +8,11 @@ SEX_MAP = {"SEX_BTSX": "both", "BTSX": "both", "SEX_FMLE": "female", "FMLE": "fe
            "SEX_MLE": "male", "MLE": "male"}
 
 
-def fetch(code):
-    """All country rows for one GHO indicator code (raw OData records)."""
+def fetch(code, iso3s):
+    """Country rows for one GHO indicator code (raw OData records)."""
     url = f"{BASE}/{code}"
-    params = {"$filter": "SpatialDimType eq 'COUNTRY'"}
+    countries = " or ".join(f"SpatialDim eq '{c}'" for c in iso3s)
+    params = {"$filter": f"SpatialDimType eq 'COUNTRY' and ({countries})"}
     rows = []
     while url:
         data = get_json(url, params)

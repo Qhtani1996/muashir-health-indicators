@@ -19,18 +19,24 @@ def fetch(code, iso3s, start=2000, end=2030):
         page += 1
 
 
-def to_tidy(records, indicator, unit, code, sex, retrieved_at, iso3=None):
-    """iso3: set when the records are one aggregate (WLD, HIC...), whose
-    countryiso3code the API can leave empty."""
+# The API can leave countryiso3code empty for aggregates; map their 2-character ids.
+AGGREGATE_IDS = {"1W": "WLD", "1A": "ARB", "XD": "HIC", "XT": "UMC", "XM": "LIC", "XN": "LMC"}
+
+
+def to_tidy(records, indicator, unit, code, sex, retrieved_at):
     df = pd.DataFrame(records)
     if df.empty:
         return df
     df = df[df["value"].notna()]
-    return pd.DataFrame({
+    if df.empty:
+        return df
+    iso3 = df["countryiso3code"].where(df["countryiso3code"].fillna("") != "",
+                                       df["country"].map(lambda c: AGGREGATE_IDS.get(c["id"])))
+    out = pd.DataFrame({
         "indicator": indicator,
         "source": "world_bank",
         "source_code": code,
-        "iso3": iso3 if iso3 else df["countryiso3code"],
+        "iso3": iso3,
         "country": df["country"].map(lambda c: c["value"]),
         "year": df["date"].astype(int),
         "sex": sex,
@@ -40,3 +46,4 @@ def to_tidy(records, indicator, unit, code, sex, retrieved_at, iso3=None):
         "unit": unit,
         "retrieved_at": retrieved_at,
     })
+    return out[out["iso3"].notna()]

@@ -5,6 +5,7 @@ Usage: python -m pipeline.build [--out data]
 import argparse
 import datetime as dt
 import json
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -30,14 +31,15 @@ def collect(indicators, iso3s, aggregates, retrieved_at):
             continue
         unit, src = spec["unit"], spec["sources"]
         if "who_gho" in src:
-            recs = who_gho.fetch(src["who_gho"])
+            t = time.monotonic()
+            recs = who_gho.fetch(src["who_gho"], iso3s)
+            print(f"who_gho {src['who_gho']}: {len(recs)} records in {time.monotonic() - t:.1f}s", flush=True)
             frames.append(who_gho.to_tidy(recs, ind, unit, src["who_gho"], iso3s, retrieved_at))
         for sex, code in src.get("world_bank", {}).items():
-            recs = world_bank.fetch(code, iso3s)
+            t = time.monotonic()
+            recs = world_bank.fetch(code, iso3s + aggregates)
             frames.append(world_bank.to_tidy(recs, ind, unit, code, sex, retrieved_at))
-            for agg in aggregates:  # one call each, so every row keeps its aggregate code
-                recs = world_bank.fetch(code, [agg])
-                frames.append(world_bank.to_tidy(recs, ind, unit, code, sex, retrieved_at, iso3=agg))
+            print(f"world_bank {code}: {len(recs)} records in {time.monotonic() - t:.1f}s", flush=True)
     df = pd.concat([f for f in frames if len(f)], ignore_index=True)
     return df
 
