@@ -1,0 +1,29 @@
+# One entry per site indicator. Each lists the source codes that measure it.
+# Phase 0 ships life_expectancy only; the rest are switched on in phase 1.
+indicators:
+  life_expectancy:
+    name: Life expectancy at birth
+    unit: years
+    enabled: true
+    sources:
+      who_gho: WHOSIS_000001
+      world_bank:
+        both: SP.DYN.LE00.IN
+        female: SP.DYN.LE00.FE.IN
+        male: SP.DYN.LE00.MA.IN
+  under5_mortality:
+    name: Under-5 mortality rate
+    unit: per 1,000 live births
+    enabled: false
+    sources:
+      world_bank:
+        both: SH.DYN.MORT
+        female: SH.DYN.MORT.FE
+        male: SH.DYN.MORT.MA
+  maternal_mortality:
+    name: Maternal mortality ratio
+    unit: per 100,000 live births
+    enabled: false
+    sources:
+      world_bank:
+        both: SH.STA.MMRT

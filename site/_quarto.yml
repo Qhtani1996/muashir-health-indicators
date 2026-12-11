@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - data/*
+    - CNAME
+
+website:
+  title: "Mu'ashir | مؤشر"
+  description: "Open, citable health indicators for Saudi Arabia, the GCC and global benchmarks."
+  site-url: "https://muashir.org"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Indicators
+        menu:
+          - href: indicators/life-expectancy.qmd
+            text: Life expectancy
+      - href: methods.qmd
+        text: Methods and sources
+      - href: about.qmd
+        text: About
+  page-footer:
+    left: "Data: WHO Global Health Observatory (CC BY 4.0), World Bank WDI (CC BY 4.0). Not endorsed by WHO or the World Bank."
+    right: "Code: MIT licence"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: false

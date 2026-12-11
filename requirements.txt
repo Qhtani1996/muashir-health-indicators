@@ -1,0 +1,6 @@
+requests>=2.32
+pandas>=2.2
+pyarrow>=17
+pandera>=0.24
+pyyaml>=6
+pytest>=8

@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+site/_site/
+site/.quarto/
+site/data/

@@ -1,0 +1,7 @@
+{"@odata.context": "https://ghoapi.azureedge.net/api/$metadata#WHOSIS_000001", "value": [
+ {"Id": 1, "IndicatorCode": "WHOSIS_000001", "SpatialDimType": "COUNTRY", "SpatialDim": "SAU", "TimeDimType": "YEAR", "TimeDim": 2019, "Dim1Type": "SEX", "Dim1": "SEX_BTSX", "Value": "74.3", "NumericValue": 74.27, "Low": null, "High": null},
+ {"Id": 2, "IndicatorCode": "WHOSIS_000001", "SpatialDimType": "COUNTRY", "SpatialDim": "SAU", "TimeDimType": "YEAR", "TimeDim": 2019, "Dim1Type": "SEX", "Dim1": "SEX_FMLE", "Value": "76.0", "NumericValue": 76.01, "Low": null, "High": null},
+ {"Id": 3, "IndicatorCode": "WHOSIS_000001", "SpatialDimType": "COUNTRY", "SpatialDim": "SAU", "TimeDimType": "YEAR", "TimeDim": 2019, "Dim1Type": "SEX", "Dim1": "SEX_MLE", "Value": "73.1", "NumericValue": 73.08, "Low": null, "High": null},
+ {"Id": 4, "IndicatorCode": "WHOSIS_000001", "SpatialDimType": "COUNTRY", "SpatialDim": "ARE", "TimeDimType": "YEAR", "TimeDim": 2019, "Dim1Type": "SEX", "Dim1": "SEX_BTSX", "Value": "76.1", "NumericValue": 76.1, "Low": null, "High": null},
+ {"Id": 5, "IndicatorCode": "WHOSIS_000001", "SpatialDimType": "COUNTRY", "SpatialDim": "FRA", "TimeDimType": "YEAR", "TimeDim": 2019, "Dim1Type": "SEX", "Dim1": "SEX_BTSX", "Value": "83.1", "NumericValue": 83.1, "Low": null, "High": null}
+]}

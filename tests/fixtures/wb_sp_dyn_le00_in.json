@@ -1,0 +1,4 @@
+[{"page": 1, "pages": 1, "per_page": 1000, "total": 3, "sourceid": "2", "lastupdated": "2026-10-01"},
+ [{"indicator": {"id": "SP.DYN.LE00.IN", "value": "Life expectancy at birth, total (years)"}, "country": {"id": "SA", "value": "Saudi Arabia"}, "countryiso3code": "SAU", "date": "2019", "value": 75.1, "unit": "", "obs_status": "", "decimal": 1},
+  {"indicator": {"id": "SP.DYN.LE00.IN", "value": "Life expectancy at birth, total (years)"}, "country": {"id": "AE", "value": "United Arab Emirates"}, "countryiso3code": "ARE", "date": "2019", "value": 79.7, "unit": "", "obs_status": "", "decimal": 1},
+  {"indicator": {"id": "SP.DYN.LE00.IN", "value": "Life expectancy at birth, total (years)"}, "country": {"id": "1W", "value": "World"}, "countryiso3code": "WLD", "date": "2024", "value": null, "unit": "", "obs_status": "", "decimal": 1}]]

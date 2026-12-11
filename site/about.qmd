@@ -1,0 +1,8 @@
+---
+title: "About"
+---
+
+Built and maintained by Meshal, healthcare biostatistician and data scientist.
+
+This is a free, non-commercial public resource: no ads and no sponsorship.
+Code is open source on GitHub. Feedback and corrections are welcome.

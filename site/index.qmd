@@ -1,0 +1,12 @@
+---
+title: "Mu'ashir"
+subtitle: "Life expectancy and mortality for Saudi Arabia, the GCC and global benchmarks"
+---
+
+Free, open and citable health indicators from WHO and the World Bank, updated monthly.
+Every chart has its source, definition, licence and a CSV download.
+
+- [Life expectancy at birth](indicators/life-expectancy.qmd)
+- More mortality indicators arrive in phase 1.
+
+[Methods and sources](methods.qmd) explain where each number comes from and why sources differ.

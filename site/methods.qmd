@@ -1,0 +1,26 @@
+---
+title: "Methods and sources"
+---
+
+## Pipeline
+
+A Python pipeline pulls each indicator from the source APIs every month, converts it into one
+tidy table (indicator, source, country, year, sex, value, lower and upper bounds), validates it
+(schema, plausible ranges, no duplicates) and publishes it as CSV and Parquet.
+
+## Sources
+
+| Source | Access | Licence |
+|---|---|---|
+| [WHO Global Health Observatory](https://www.who.int/data/gho) | OData API | [CC BY 4.0](https://data.who.int/redirect-pages/footer/learn-more/terms-and-conditions) |
+| [World Bank World Development Indicators](https://data.worldbank.org) | Indicators API v2 | CC BY 4.0 |
+
+## Why sources disagree
+
+WHO life tables and the UN World Population Prospects (used by the World Bank) are modelled
+estimates built from different inputs and methods, so values for the same country and year can
+differ by a year or more. The site shows both rather than picking one.
+
+## How to cite
+
+Cite the original source as stated on each indicator page, plus this site as the compiler.

@@ -1,0 +1,50 @@
+---
+title: "Life expectancy at birth"
+subtitle: "Years a newborn would live if current age-specific death rates held"
+---
+
+```{ojs}
+//| echo: false
+raw = FileAttachment("../data/life_expectancy.csv").csv({typed: true})
+meta = FileAttachment("../data/metadata.json").json()
+countries = Array.from(new Set(raw.map(d => d.country))).sort()
+focus = "Saudi Arabia"
+```
+
+```{ojs}
+//| echo: false
+//| layout-ncol: 3
+viewof source = Inputs.radio(new Map([["WHO", "who_gho"], ["World Bank", "world_bank"]]), {label: "Source", value: "who_gho"})
+viewof sex = Inputs.radio(new Map([["Both", "both"], ["Female", "female"], ["Male", "male"]]), {label: "Sex", value: "both"})
+viewof compare = Inputs.select(countries.filter(c => c !== focus), {label: "Compare with", multiple: true, value: countries.filter(c => ["United Arab Emirates", "Kuwait", "Qatar", "Bahrain", "Oman", "World"].includes(c))})
+```
+
+```{ojs}
+//| echo: false
+rows = raw.filter(d => d.source === source && d.sex === sex && (d.country === focus || compare.includes(d.country)))
+others = rows.filter(d => d.country !== focus)
+saudi = rows.filter(d => d.country === focus)
+Plot.plot({
+  height: 420,
+  marginRight: 110,
+  x: {label: null, tickFormat: "d"},
+  y: {label: "Years", grid: true},
+  marks: [
+    Plot.line(others, {x: "year", y: "value", z: "country", stroke: "#b8b8b8", strokeWidth: 1.5}),
+    Plot.line(saudi, {x: "year", y: "value", stroke: "#257de0", strokeWidth: 2.5}),
+    Plot.text(saudi, Plot.selectLast({x: "year", y: "value", text: d => "Saudi Arabia", dx: 6, textAnchor: "start", fill: "currentColor", fontWeight: 600})),
+    Plot.text(others, Plot.selectLast({x: "year", y: "value", z: "country", text: "country", dx: 6, textAnchor: "start", fill: "currentColor", fillOpacity: 0.65})),
+    Plot.tip(rows, Plot.pointer({x: "year", y: "value", title: d => `${d.country}, ${d.year}\n${d.value.toFixed(1)} years`}))
+  ]
+})
+```
+
+```{ojs}
+//| echo: false
+md`Source: ${source === "who_gho" ? "WHO Global Health Observatory (WHOSIS_000001)" : "World Bank WDI (SP.DYN.LE00.IN), from UN World Population Prospects"}. Licence CC BY 4.0. Data retrieved ${meta.built_at.slice(0, 10)}. [Download CSV](../data/life_expectancy.csv)`
+```
+
+```{ojs}
+//| echo: false
+Inputs.table(rows, {columns: ["country", "year", "sex", "value", "source"], sort: "year", reverse: true, rows: 10})
+```

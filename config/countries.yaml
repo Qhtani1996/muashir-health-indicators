@@ -1,0 +1,8 @@
+# ISO3 codes shown on the site. Saudi Arabia is the focus country.
+focus: SAU
+groups:
+  gcc: [SAU, ARE, BHR, KWT, OMN, QAT]
+  arab_region: [EGY, JOR, IRQ, LBN, MAR, TUN, DZA, YEM]
+  benchmarks: [GBR, USA, JPN, TUR, IRN, MYS]
+# World Bank aggregates (WHO GHO publishes these under different codes; added later)
+aggregates: [WLD, ARB, HIC, UMC]
