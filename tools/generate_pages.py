@@ -145,7 +145,7 @@ Plot.plot({{
   width, height: 320,
   x: {{label: null, tickFormat: "d"}},
   y: {{label: "years", grid: true}},
-  color: {{domain: ["who_gho", "world_bank"], range: ["#257de0", "#f47230"], legend: true, tickFormat: s => site.sources[s]}},
+  color: {{domain: ["who_gho", "world_bank", "un_sdg"], range: ["#0b7a55", "#e07a1f", "#6a4ce2"], legend: true, tickFormat: s => site.sources[s]}},
   marks: [
     Plot.line(both, {{x: "year", y: "value", stroke: "source", strokeWidth: 2}}),
     Plot.tip(both, Plot.pointer({{x: "year", y: "value", title: d => `${{site.sources[d.source]}}, ${{d.year}}\\n${{fmt(d.value, 1)}} years`}}))

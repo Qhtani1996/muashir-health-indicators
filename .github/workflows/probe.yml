@@ -8,19 +8,20 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: List SDG goal 3 series
+      - name: Series list (health)
         run: |
-          curl -s "https://unstats.un.org/sdgapi/v1/sdg/Goal/3/Target/List?includechildren=true" -o g3.json
-          python3 - <<'PY'
+          curl -s "https://unstats.un.org/sdgapi/v1/sdg/Series/List?allreleases=false" -o s.json
+          python3 -c "
           import json
-          d = json.load(open("g3.json"))
-          for g in d:
-              for t in g.get("targets", []):
-                  for i in t.get("indicators", []):
-                      for s in i.get("series", []):
-                          print(i["code"], s["code"], "|", s["description"][:90])
-          PY
-      - name: Sample data for Saudi Arabia (M49 682)
+          d = json.load(open('s.json'))
+          print(type(d), len(d))
+          for s in d:
+              if s.get('goal') and '3' in s['goal']:
+                  print('SER', s['code'], '|', s['description'][:100])
+          "
+      - name: Counts for Saudi Arabia per series
         run: |
-          curl -s "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SH_ACS_UNHC&areaCode=682&pageSize=50" | python3 -c "import json,sys; d=json.load(sys.stdin); print({k:d[k] for k in d if k!='data'}); [print({k:r.get(k) for k in ('geoAreaCode','geoAreaName','timePeriodStart','value','valueType','dimensions','attributes','upperBound','lowerBound')}) for r in d['data'][:4]]"
-          curl -s "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SH_STA_TRAF&areaCode=682&pageSize=50" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['totalElements']); [print({k:r.get(k) for k in ('timePeriodStart','value','dimensions','upperBound','lowerBound')}) for r in d['data'][:4]]"
+          for s in SH_ACS_UNHC SH_STA_TRAF SH_STA_SCIDE SH_STA_AIRP SH_STA_WASHARI SH_STA_POISN SH_MED_DEN SH_STA_MORT SH_DYN_MORT SH_DTH_NCOM SH_ALC_CONSPT SH_PRV_SMOK SH_XPD_EARN10 SH_HLF_EMED; do
+            n=$(curl -s "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=$s&areaCode=682&pageSize=500" | python3 -c "import json,sys; d=json.load(sys.stdin); r=d['data']; print(d['totalElements'], sorted(set(int(x['timePeriodStart']) for x in r))[-3:] if r else '', r[0]['dimensions'] if r else '')")
+            echo "CNT $s $n"
+          done

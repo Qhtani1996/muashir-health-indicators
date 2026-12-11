@@ -2,10 +2,11 @@
 // Observable libraries are passed in (Plot, d3, html) so this file has no imports.
 
 export const COLORS = {
-  focus: "#257de0",      // the country the page is about
+  focus: "#0b7a55",      // the country the page is about (Mu'ashir green)
   gcc: "#8c8c8c",        // other GCC countries
   context: "#c9c9c9",    // everything else
-  world: "#191919",
+  world: "#17201c",
+  second: "#e07a1f",     // second series when two sources are compared
   good: "#0a8a1f",
   bad: "#c62828",
 };
@@ -112,14 +113,14 @@ export function tile(Plot, html, h, meta, {href = null, sources = {}} = {}) {
   if (!h) return html`<div class="mu-tile mu-empty"><div class="mu-tile-name">${meta.short}</div><div>No data</div></div>`;
   const arrow = h.change === 0 ? "→" : h.change > 0 ? "▲" : "▼";
   const cls = h.improved == null ? "" : h.improved ? "mu-good" : "mu-bad";
-  const word = h.improved == null ? "no change" : h.improved ? "better" : "worse";
+  const word = h.improved == null ? "no change" : h.improved ? "✓ better" : "✕ worse";
   const body = html`<div class="mu-tile">
     <div class="mu-tile-name">${meta.short}</div>
     <div class="mu-tile-row">
       <div><span class="mu-tile-value">${fmt(h.value, meta.decimals)}</span> <span class="mu-tile-unit">${meta.unit}</span></div>
       ${sparkline(Plot, h.spark)}
     </div>
-    <div class="mu-tile-change ${cls}">${arrow} ${fmt(Math.abs(h.change), meta.decimals)} since ${h.base_year} (${word})</div>
+    <div class="mu-tile-change ${cls}">${arrow} ${fmt(Math.abs(h.change), meta.decimals)} since ${h.base_year}<span class="mu-badge">${word}</span></div>
     <div class="mu-tile-foot">GCC rank ${h.rank} of ${h.rank_of} · ${h.year} · ${sources[h.source] ?? h.source}</div>
   </div>`;
   return href ? html`<a class="mu-tile-link" href=${href}>${body}</a>` : body;
