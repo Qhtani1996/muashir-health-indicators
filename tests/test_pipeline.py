@@ -61,6 +61,17 @@ def test_end_to_end_build_writes_valid_files(tmp_path, monkeypatch):
     assert json.loads((tmp_path / "metadata.json").read_text())["rows"] == len(out)
 
 
+def test_validate_drops_a_single_outlier_but_rejects_many():
+    good = [dict(indicator="life_expectancy", source="who_gho", source_code="X", iso3="SAU",
+                 country="Saudi Arabia", year=y, sex="both", value=74.0, lower=None,
+                 upper=None, unit="years", retrieved_at=NOW) for y in range(1960, 2020)]
+    one_bad = good + [{**good[0], "year": 2021, "value": 740.0}]
+    assert len(validate(pd.DataFrame(one_bad))) == len(good)
+    many_bad = good + [{**good[0], "year": 2021 + i, "value": 740.0} for i in range(5)]
+    with pytest.raises(ValueError):
+        validate(pd.DataFrame(many_bad))
+
+
 def test_validate_rejects_implausible_values():
     row = dict(indicator="life_expectancy", source="who_gho", source_code="X", iso3="SAU",
                country="Saudi Arabia", year=2019, sex="both", value=740.0, lower=None,

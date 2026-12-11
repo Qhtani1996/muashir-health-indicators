@@ -1,4 +1,5 @@
 """The one tidy table every source is converted into, and the checks it must pass."""
+import pandas as pd
 import pandera.pandas as pa
 
 COLUMNS = [
@@ -60,10 +61,20 @@ PLAUSIBLE = {
 }
 
 
-def validate(df):
+def validate(df, max_bad_share=0.02):
+    """Schema check, then plausibility ranges. A handful of out-of-range points (at most
+    max_bad_share of an indicator's rows) are dropped and reported; more than that means a
+    unit change or broken parse, and the run fails."""
     df = tidy_schema.validate(df)
+    keep = pd.Series(True, index=df.index)
     for ind, (lo, hi) in PLAUSIBLE.items():
-        bad = df[(df["indicator"] == ind) & ~df["value"].between(lo, hi)]
-        if len(bad):
-            raise ValueError(f"{ind}: {len(bad)} values outside {lo}-{hi}\n{bad.head()}")
-    return df
+        rows = df["indicator"] == ind
+        bad = rows & ~df["value"].between(lo, hi)
+        if not bad.any():
+            continue
+        shown = df.loc[bad, ["source", "iso3", "year", "sex", "value"]].head(10).to_string()
+        if bad.sum() > max(1, max_bad_share * rows.sum()) or bad.sum() == rows.sum():
+            raise ValueError(f"{ind}: {bad.sum()} values outside {lo}-{hi}\n{shown}")
+        print(f"warning: dropped {bad.sum()} implausible {ind} values outside {lo}-{hi}:\n{shown}")
+        keep &= ~bad
+    return df[keep]

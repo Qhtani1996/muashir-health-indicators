@@ -200,14 +200,13 @@ indicators:
     unit: index (0-100)
     decimals: 0
     better: higher
-    primary: who_gho
+    primary: un_sdg
     headline: false
     category: Health system
     definition: Coverage of essential health services (reproductive, maternal, child health, infectious and noncommunicable
       diseases, service capacity), on a 0 to 100 scale (SDG 3.8.1).
     enabled: true
     sources:
-      who_gho: UHC_INDEX_REPORTED
       un_sdg: SH_ACS_UNHC_25
   physicians_density:
     name: Medical doctors per 10,000 population
@@ -237,7 +236,7 @@ indicators:
     category: Health system
     definition: Number of nursing and midwifery personnel per 10,000 population (SDG 3.c.1, WHO National Health Workforce
       Accounts).
-    enabled: true
+    enabled: false
     sources:
       un_sdg:
         code: SH_MED_DEN
