@@ -1,0 +1,26 @@
+name: Probe SDG API (temporary)
+on:
+  push:
+    branches: [probe-sdg]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List SDG goal 3 series
+        run: |
+          curl -s "https://unstats.un.org/sdgapi/v1/sdg/Goal/3/Target/List?includechildren=true" -o g3.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open("g3.json"))
+          for g in d:
+              for t in g.get("targets", []):
+                  for i in t.get("indicators", []):
+                      for s in i.get("series", []):
+                          print(i["code"], s["code"], "|", s["description"][:90])
+          PY
+      - name: Sample data for Saudi Arabia (M49 682)
+        run: |
+          curl -s "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SH_ACS_UNHC&areaCode=682&pageSize=50" | python3 -c "import json,sys; d=json.load(sys.stdin); print({k:d[k] for k in d if k!='data'}); [print({k:r.get(k) for k in ('geoAreaCode','geoAreaName','timePeriodStart','value','valueType','dimensions','attributes','upperBound','lowerBound')}) for r in d['data'][:4]]"
+          curl -s "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SH_STA_TRAF&areaCode=682&pageSize=50" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['totalElements']); [print({k:r.get(k) for k in ('timePeriodStart','value','dimensions','upperBound','lowerBound')}) for r in d['data'][:4]]"
