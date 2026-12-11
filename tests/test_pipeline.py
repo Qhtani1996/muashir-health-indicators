@@ -143,3 +143,43 @@ def test_collect_skips_a_failing_call(monkeypatch):
     only = {"life_expectancy": indicators["life_expectancy"]}
     df, failures = build.collect(only, iso3s, countries, NOW)
     assert len(failures) == 1 and set(df.source) == {"world_bank"}
+
+
+def _gbd_rows():
+    rows = []
+    for loc in ("Saudi Arabia", "Kuwait", "Atlantis"):
+        for cause_id, cause, v in ((491, "Cardiovascular diseases", 200.0), (688, "Transport injuries", 40.0)):
+            for year in (2000, 2023):
+                rows.append(dict(population_group_id=1, population_group_name="All Population", measure_id=1,
+                                 measure_name="Deaths", location_id=1, location_name=loc, sex_id=3, sex_name="Both",
+                                 age_id=27, age_name="Age-standardized", cause_id=cause_id, cause_name=cause,
+                                 metric_id=3, metric_name="Rate", year=year, val=v, upper=v * 1.2, lower=v * 0.8))
+    return rows
+
+
+def test_gbd_import(tmp_path):
+    from pipeline import gbd
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    pd.DataFrame(_gbd_rows()).to_csv(raw / "IHME-GBD_2023_DATA-test.csv", index=False)
+    df = gbd.build(raw, tmp_path / "data", tmp_path / "site", tmp_path / "api")
+    assert set(df.iso3) == {"SAU", "KWT"}          # unknown locations are dropped
+    assert set(df.age) == {"age_standardized"} and set(df.measure) == {"deaths"}
+    meta = json.loads((tmp_path / "site/gbd.json").read_text())
+    assert meta["causes"] == 2 and meta["years"] == [2000, 2023]
+
+
+def test_gbd_import_skips_when_empty(tmp_path):
+    from pipeline import gbd
+    (tmp_path / "raw").mkdir()
+    assert gbd.build(tmp_path / "raw", tmp_path / "d", tmp_path / "s", tmp_path / "a").empty
+    assert not (tmp_path / "s/gbd.json").exists()
+
+
+def test_gbd_rejects_foreign_csv(tmp_path):
+    from pipeline import gbd
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    pd.DataFrame({"a": [1]}).to_csv(raw / "other.csv", index=False)
+    with pytest.raises(ValueError):
+        gbd.build(raw, tmp_path / "d", tmp_path / "s", tmp_path / "a")
