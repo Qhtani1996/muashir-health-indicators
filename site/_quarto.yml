@@ -2,32 +2,70 @@ project:
   type: website
   output-dir: _site
   resources:
-    - data/*
-    - CNAME
-
+  - data/*
+  - assets/*.js
+  - CNAME
 website:
-  title: "Mu'ashir | مؤشر"
-  description: "Open, citable health indicators for Saudi Arabia, the GCC and global benchmarks."
-  site-url: "https://muashir.org"
+  title: Mu'ashir | مؤشر
+  description: Open, citable health indicators for Saudi Arabia, the GCC and global
+    benchmarks.
+  site-url: https://muashir.org
+  repo-url: https://github.com/Qhtani1996/muashir-health-indicators
   navbar:
     left:
-      - href: index.qmd
-        text: Home
-      - text: Indicators
-        menu:
-          - href: indicators/life-expectancy.qmd
-            text: Life expectancy
-      - href: methods.qmd
-        text: Methods and sources
-      - href: about.qmd
-        text: About
+    - href: index.qmd
+      text: Home
+    - text: Indicators
+      menu:
+      - href: indicators/index.qmd
+        text: All indicators
+      - href: indicators/life-expectancy.qmd
+        text: Life expectancy
+      - href: indicators/hale.qmd
+        text: Healthy life expectancy
+      - href: indicators/life-expectancy-60.qmd
+        text: Life expectancy at 60
+      - href: indicators/under5-mortality.qmd
+        text: Under-5 mortality
+      - href: indicators/infant-mortality.qmd
+        text: Infant mortality
+      - href: indicators/neonatal-mortality.qmd
+        text: Neonatal mortality
+      - href: indicators/maternal-mortality.qmd
+        text: Maternal mortality
+      - href: indicators/adult-mortality.qmd
+        text: Adult mortality 15-60
+      - href: indicators/ncd-mortality.qmd
+        text: NCD mortality 30-70
+      - href: indicators/crude-death-rate.qmd
+        text: Crude death rate
+    - text: Countries
+      menu:
+      - href: countries/sau.qmd
+        text: Saudi Arabia
+      - href: countries/are.qmd
+        text: United Arab Emirates
+      - href: countries/bhr.qmd
+        text: Bahrain
+      - href: countries/kwt.qmd
+        text: Kuwait
+      - href: countries/omn.qmd
+        text: Oman
+      - href: countries/qat.qmd
+        text: Qatar
+    - href: methods.qmd
+      text: Methods and sources
+    - href: about.qmd
+      text: About
   page-footer:
-    left: "Data: WHO Global Health Observatory (CC BY 4.0), World Bank WDI (CC BY 4.0). Not endorsed by WHO or the World Bank."
-    right: "Code: MIT licence"
-
+    left: 'Mu''ashir · Data: WHO Global Health Observatory and World Bank WDI (CC
+      BY 4.0). Not endorsed by WHO or the World Bank.'
+    right: Free and non-commercial · [Code on GitHub](https://github.com/Qhtani1996/muashir-health-indicators)
 format:
   html:
     theme:
-      light: cosmo
-      dark: darkly
+    - cosmo
+    - assets/theme.scss
+    css: assets/styles.css
     toc: false
+    page-layout: article

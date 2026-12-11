@@ -73,3 +73,24 @@ def test_validate_rejects_duplicates():
                upper=None, unit="years", retrieved_at=NOW)
     with pytest.raises(Exception):
         validate(pd.DataFrame([row, row]))
+
+
+def test_site_data_headlines_and_ranks(tmp_path):
+    from pipeline import site_data
+    rows = []
+    vals = {"SAU": (70, 75), "ARE": (72, 80), "BHR": (71, 79), "KWT": (73, 78), "OMN": (69, 77), "QAT": (74, 81)}
+    for iso, (a, b) in vals.items():
+        for year, v in ((2000, a), (2023, b)):
+            rows.append(dict(indicator="life_expectancy", source="who_gho", source_code="X", iso3=iso,
+                             country=iso, year=year, sex="both", value=float(v), lower=None, upper=None,
+                             unit="years", retrieved_at=NOW))
+    data = tmp_path / "data"
+    data.mkdir()
+    pd.DataFrame(rows).to_csv(data / "indicators.csv", index=False)
+    (data / "metadata.json").write_text(json.dumps({"built_at": NOW}))
+    site_data.build(data, tmp_path / "out")
+    site = json.loads((tmp_path / "out/site.json").read_text())
+    h = site["headlines"]["SAU"]["life_expectancy"]
+    assert h["value"] == 75 and h["change"] == 5 and h["improved"] is True
+    assert (h["rank"], h["rank_of"]) == (6, 6)   # lowest life expectancy of the six
+    assert site["headlines"]["QAT"]["life_expectancy"]["rank"] == 1

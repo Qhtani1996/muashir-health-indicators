@@ -1,0 +1,11 @@
+---
+title: "Indicators"
+subtitle: "Life expectancy and mortality, 2000 to latest year"
+---
+
+```{ojs}
+//| echo: false
+site = FileAttachment("../data/site.json").json()
+html`<div class="mu-cards">${Object.entries(site.indicators).map(([k, m]) =>
+  html`<a class="mu-card" href="${k.replaceAll("_", "-")}.html"><b>${m.short}</b><span>${m.unit} · ${Object.keys(m.available).map(s => site.sources[s]).join(", ")}</span></a>`)}</div>`
+```

@@ -1,0 +1,98 @@
+---
+title: "Healthy life expectancy (HALE) at birth"
+subtitle: "Average number of years a newborn can expect to live in full health, after taking account of years lived with disease and injury."
+---
+
+```{ojs}
+//| echo: false
+import {trendChart, rankChart, fmt, COLORS} from "../assets/mu.js"
+site = FileAttachment("../data/site.json").json()
+raw = FileAttachment("../data/hale.csv").csv({typed: true})
+meta = site.indicators["hale"]
+focus = site.focus
+```
+
+```{ojs}
+//| echo: false
+h = site.headlines[focus]["hale"]
+html`<p class="mu-headline">${h ? html`In <b>${h.year}</b>, Saudi Arabia: <b>${fmt(h.value, meta.decimals)} ${meta.unit}</b>, rank <b>${h.rank} of ${h.rank_of}</b> in the GCC (${meta.better} is better), ${h.improved ? "better" : "worse"} than in ${h.base_year} (${fmt(h.base_value, meta.decimals)}).` : ""}</p>`
+```
+
+```{ojs}
+//| echo: false
+sourceKeys = [meta.primary, ...Object.keys(meta.available).filter(s => s !== meta.primary)]
+viewof sourceLabel = Inputs.radio(sourceKeys.map(s => site.sources[s]), {label: "Source", value: site.sources[meta.primary]})
+source = sourceKeys.find(s => site.sources[s] === sourceLabel)
+sexLabels = ({both: "Both sexes", female: "Female", male: "Male"})
+sexKeys = meta.available[source]
+viewof sexLabel = Inputs.radio(sexKeys.map(s => sexLabels[s]), {label: "Sex", value: sexLabels[sexKeys.includes("both") ? "both" : sexKeys[0]]})
+sex = sexKeys.find(s => sexLabels[s] === sexLabel)
+```
+
+```{ojs}
+//| echo: false
+groupOrder = ({gcc: 0, aggregate: 1, arab_region: 2, benchmarks: 3})
+choices = Array.from(new Map(raw.filter(d => d.source === source && d.iso3 !== focus).map(d => [d.country, d])).values())
+  .sort((a, b) => (groupOrder[a.group] ?? 9) - (groupOrder[b.group] ?? 9) || a.country.localeCompare(b.country))
+  .map(d => d.country)
+defaults = choices.filter(c => raw.some(d => d.country === c && d.group === "gcc"))
+viewof compare = {
+  const input = Inputs.checkbox(choices, {label: "Compare with", value: defaults});
+  input.classList.add("mu-chips");
+  return input;
+}
+```
+
+```{ojs}
+//| echo: false
+rows = raw.filter(d => d.source === source && d.sex === sex && (d.iso3 === focus || compare.includes(d.country)))
+html`<div class="mu-legend">
+  <span><i style="background:${COLORS.focus};height:4px"></i>Saudi Arabia</span>
+  <span><i style="background:${COLORS.gcc}"></i>Other GCC</span>
+  <span><i style="background:${COLORS.context}"></i>Other countries</span>
+  <span><i style="border-top:2px dashed ${COLORS.world};height:0"></i>World</span>
+  ${rows.some(d => d.iso3 === focus && d.lower != null) ? html`<span><i style="background:${COLORS.focus};opacity:.15;height:10px"></i>Saudi uncertainty interval</span>` : ""}
+</div>`
+```
+
+```{ojs}
+//| echo: false
+trendChart(Plot, d3, rows, {focus, highlight: site.gcc, unit: meta.unit, decimals: meta.decimals, width})
+```
+
+## Latest year compared
+
+```{ojs}
+//| echo: false
+bySource = raw.filter(d => d.source === source && d.sex === sex)
+latest = d3.max(bySource.filter(d => d.iso3 === focus), d => d.year)
+wld = bySource.find(d => d.iso3 === "WLD" && d.year === latest)
+md`All countries in ${latest}, ${meta.unit}, ${meta.better === "higher" ? "highest" : "lowest"} (best) first.${wld ? ` World average: ${fmt(wld.value, meta.decimals)} (dashed line when it fits the scale).` : ""}`
+```
+
+```{ojs}
+//| echo: false
+rankChart(Plot, bySource.filter(d => d.year === latest), {focus, better: meta.better, unit: meta.unit, decimals: meta.decimals, width})
+```
+
+## About this indicator
+
+```{ojs}
+//| echo: false
+md`**Definition.** ${meta.definition}
+
+**Unit.** ${meta.unit}. **Better when** ${meta.better}.
+
+**Sources.** ${Object.entries(meta.sources).map(([s, c]) => `${site.sources[s]}: \`${typeof c === "string" ? c : Object.values(c).join(", ")}\``).join(" · ")}. Licence CC BY 4.0. Data retrieved ${site.built_at.slice(0, 10)}.
+
+[Download CSV](../data/hale.csv) · [Methods and sources](../methods.qmd)`
+```
+
+<details><summary>Data table</summary>
+
+```{ojs}
+//| echo: false
+Inputs.table(rows, {columns: ["country", "year", "sex", "value", "lower", "upper", "source"], sort: "year", reverse: true})
+```
+
+</details>

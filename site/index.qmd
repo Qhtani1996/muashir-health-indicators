@@ -1,12 +1,45 @@
 ---
-title: "Mu'ashir"
-subtitle: "Life expectancy and mortality for Saudi Arabia, the GCC and global benchmarks"
+title: ""
+pagetitle: "Mu'ashir | Open health indicators for Saudi Arabia and the GCC"
 ---
 
-Free, open and citable health indicators from WHO and the World Bank, updated monthly.
-Every chart has its source, definition, licence and a CSV download.
+```{ojs}
+//| echo: false
+import {tile} from "./assets/mu.js"
+site = FileAttachment("data/site.json").json()
+```
 
-- [Life expectancy at birth](indicators/life-expectancy.qmd)
-- More mortality indicators arrive in phase 1.
+::: {.mu-hero}
+## Open health indicators for Saudi Arabia and the GCC
+Life expectancy and mortality from WHO and the World Bank, compared across the Gulf, the Arab region and global benchmarks. Free, citable and updated every month.
+:::
 
-[Methods and sources](methods.qmd) explain where each number comes from and why sources differ.
+### Saudi Arabia at a glance
+
+```{ojs}
+//| echo: false
+html`<div class="mu-tiles">${Object.entries(site.indicators).filter(([k, m]) => m.headline).map(([k, m]) =>
+  tile(Plot, html, site.headlines[site.focus][k], m, {href: `indicators/${k.replaceAll("_", "-")}.html`, sources: site.sources}))}</div>`
+```
+
+<p class="mu-note">Click a tile for the full trend and country comparison. GCC rank 1 is best. [All 10 indicators for Saudi Arabia](countries/sau.qmd).</p>
+
+### Explore by country
+
+```{ojs}
+//| echo: false
+html`<div class="mu-cards">${site.gcc.map(c => html`<a class="mu-card" href="countries/${c.toLowerCase()}.html"><b>${site.countries[c].name}</b><span>10 indicators, GCC ranks</span></a>`)}</div>`
+```
+
+### Explore by indicator
+
+```{ojs}
+//| echo: false
+html`<div class="mu-cards">${Object.entries(site.indicators).map(([k, m]) =>
+  html`<a class="mu-card" href="indicators/${k.replaceAll("_", "-")}.html"><b>${m.short}</b><span>${m.unit}</span></a>`)}</div>`
+```
+
+```{ojs}
+//| echo: false
+md`<p class="mu-note">Data last updated ${site.built_at.slice(0, 10)}. Download everything as one file: [indicators.csv](data/indicators.csv). See [methods and sources](methods.qmd) for definitions, licences and why sources differ.</p>`
+```

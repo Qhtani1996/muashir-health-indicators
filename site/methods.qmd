@@ -2,25 +2,44 @@
 title: "Methods and sources"
 ---
 
-## Pipeline
+## How the data is built
 
-A Python pipeline pulls each indicator from the source APIs every month, converts it into one
-tidy table (indicator, source, country, year, sex, value, lower and upper bounds), validates it
-(schema, plausible ranges, no duplicates) and publishes it as CSV and Parquet.
+A Python pipeline pulls each indicator from the source APIs on the 1st of every month. It converts
+every source into one tidy table (indicator, source, country, year, sex, value, lower and upper
+bounds) and validates it before publishing: types, plausible ranges per indicator, bounds that
+contain the estimate, and no duplicate rows. A failed check stops the update, so the site keeps the
+last good data. The code is open on [GitHub](https://github.com/Qhtani1996/muashir-health-indicators).
+
+## Headline figures and ranks
+
+- **Latest value** is the most recent year in the indicator's primary source, both sexes.
+- **Change** compares the latest year with the first year available (2000 for most indicators).
+  "Better" or "worse" follows the indicator's direction, for example lower is better for mortality.
+- **GCC rank** orders the six GCC countries in the latest year; rank 1 is best.
 
 ## Sources
 
-| Source | Access | Licence |
-|---|---|---|
-| [WHO Global Health Observatory](https://www.who.int/data/gho) | OData API | [CC BY 4.0](https://data.who.int/redirect-pages/footer/learn-more/terms-and-conditions) |
-| [World Bank World Development Indicators](https://data.worldbank.org) | Indicators API v2 | CC BY 4.0 |
+| Source | What it provides | Access | Licence |
+|---|---|---|---|
+| [WHO Global Health Observatory](https://www.who.int/data/gho) | Life expectancy, HALE, life expectancy at 60, adult mortality, NCD mortality (SDG 3.4.1) | OData API | [CC BY 4.0](https://data.who.int/redirect-pages/footer/learn-more/terms-and-conditions) |
+| [World Bank World Development Indicators](https://data.worldbank.org) | Life expectancy and crude death rate (from UN World Population Prospects), child mortality (UN IGME), maternal mortality (UN MMEIG), regional and income-group aggregates | Indicators API v2 | CC BY 4.0 |
 
 ## Why sources disagree
 
-WHO life tables and the UN World Population Prospects (used by the World Bank) are modelled
+WHO life tables and the UN World Population Prospects (republished by the World Bank) are modelled
 estimates built from different inputs and methods, so values for the same country and year can
-differ by a year or more. The site shows both rather than picking one.
+differ by a year or more. Each indicator page lets you switch source, and each country page shows
+both life expectancy series side by side. Both are revised as new data arrives, so past values can change.
+
+## Things to keep in mind
+
+- Most values are model-based estimates, not direct counts, especially for recent years.
+- Crude death rate depends strongly on age structure. The young populations of the GCC have very
+  low crude death rates; use life expectancy or adult mortality to compare mortality levels.
+- The 2020 to 2022 dips and spikes reflect COVID-19 excess mortality.
 
 ## How to cite
 
-Cite the original source as stated on each indicator page, plus this site as the compiler.
+Cite the original source named on each page, and Mu'ashir as the compiler, for example:
+*World Health Organization. Life expectancy at birth (WHOSIS_000001). Global Health Observatory.
+Compiled by Mu'ashir, muashir.org, accessed [date].*

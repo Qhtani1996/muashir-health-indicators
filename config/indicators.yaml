@@ -1,65 +1,128 @@
-# One entry per site indicator. Each lists the source codes that measure it.
+# One entry per site indicator.
+#   better: which direction is an improvement (used for ranks and change arrows)
+#   primary: source used for headline tiles and ranks
+#   headline: shown as a tile on the landing page
 indicators:
   life_expectancy:
     name: Life expectancy at birth
+    short: Life expectancy
     unit: years
+    decimals: 1
+    better: higher
+    primary: who_gho
+    headline: true
+    definition: Average number of years a newborn would live if current age-specific death rates stayed the same throughout life.
     enabled: true
     sources:
       who_gho: WHOSIS_000001
       world_bank: {both: SP.DYN.LE00.IN, female: SP.DYN.LE00.FE.IN, male: SP.DYN.LE00.MA.IN}
   hale:
     name: Healthy life expectancy (HALE) at birth
+    short: Healthy life expectancy
     unit: years
+    decimals: 1
+    better: higher
+    primary: who_gho
+    headline: true
+    definition: Average number of years a newborn can expect to live in full health, after taking account of years lived with disease and injury.
     enabled: true
     sources:
       who_gho: WHOSIS_000002
   life_expectancy_60:
     name: Life expectancy at age 60
+    short: Life expectancy at 60
     unit: years
+    decimals: 1
+    better: higher
+    primary: who_gho
+    headline: false
+    definition: Average number of further years a person aged 60 would live if current age-specific death rates stayed the same.
     enabled: true
     sources:
       who_gho: WHOSIS_000015
   under5_mortality:
     name: Under-5 mortality rate
+    short: Under-5 mortality
     unit: per 1,000 live births
+    decimals: 1
+    better: lower
+    primary: world_bank
+    headline: true
+    definition: Probability that a newborn dies before reaching age 5, per 1,000 live births (UN IGME estimates).
     enabled: true
     sources:
       world_bank: {both: SH.DYN.MORT, female: SH.DYN.MORT.FE, male: SH.DYN.MORT.MA}
   infant_mortality:
     name: Infant mortality rate
+    short: Infant mortality
     unit: per 1,000 live births
+    decimals: 1
+    better: lower
+    primary: world_bank
+    headline: false
+    definition: Probability that a newborn dies before reaching age 1, per 1,000 live births (UN IGME estimates).
     enabled: true
     sources:
       world_bank: {both: SP.DYN.IMRT.IN, female: SP.DYN.IMRT.FE.IN, male: SP.DYN.IMRT.MA.IN}
   neonatal_mortality:
     name: Neonatal mortality rate
+    short: Neonatal mortality
     unit: per 1,000 live births
+    decimals: 1
+    better: lower
+    primary: world_bank
+    headline: false
+    definition: Number of deaths in the first 28 days of life per 1,000 live births (UN IGME estimates).
     enabled: true
     sources:
       world_bank: {both: SH.DYN.NMRT}
   maternal_mortality:
     name: Maternal mortality ratio
+    short: Maternal mortality
     unit: per 100,000 live births
+    decimals: 0
+    better: lower
+    primary: world_bank
+    headline: true
+    definition: Deaths of women from pregnancy-related causes during pregnancy or within 42 days of its end, per 100,000 live births (UN MMEIG modelled estimates).
     enabled: true
     sources:
       world_bank: {both: SH.STA.MMRT}
   adult_mortality:
     name: Adult mortality (probability of dying between 15 and 60)
+    short: Adult mortality 15-60
     unit: per 1,000 adults
+    decimals: 0
+    better: lower
+    primary: who_gho
+    headline: false
+    definition: Probability that a 15-year-old dies before reaching age 60, per 1,000, at current age-specific death rates.
     enabled: true
     sources:
       who_gho: WHOSIS_000004
       world_bank: {female: SP.DYN.AMRT.FE, male: SP.DYN.AMRT.MA}
   ncd_mortality:
     name: Probability of dying from the 4 main NCDs between 30 and 70 (SDG 3.4.1)
+    short: NCD mortality 30-70
     unit: "%"
+    decimals: 1
+    better: lower
+    primary: who_gho
+    headline: true
+    definition: Probability that a 30-year-old dies before age 70 from cardiovascular disease, cancer, diabetes or chronic respiratory disease. SDG target 3.4 is a one-third reduction from 2015 by 2030.
     enabled: true
     sources:
       who_gho: NCDMORT3070
       world_bank: {both: SH.DYN.NCOM.ZS, female: SH.DYN.NCOM.FE.ZS, male: SH.DYN.NCOM.MA.ZS}
   crude_death_rate:
     name: Crude death rate
+    short: Crude death rate
     unit: per 1,000 people
+    decimals: 1
+    better: lower
+    primary: world_bank
+    headline: false
+    definition: Deaths per 1,000 people in a year. It depends strongly on age structure, so young populations such as the GCC have low values; compare with age-standardised measures.
     enabled: true
     sources:
       world_bank: {both: SP.DYN.CDRT.IN}

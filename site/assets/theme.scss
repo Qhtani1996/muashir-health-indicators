@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+$primary: #1f5fae;
+$body-color: #191919;
+$link-color: #1f5fae;
+$navbar-bg: #0f2a4a;
+$navbar-fg: #ffffff;
+$font-family-sans-serif: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-weight: 600;
+$footer-bg: #f4f6f9;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap");
+.navbar-title { font-weight: 700; letter-spacing: .01em; }
+h1.title { font-size: 2rem; }
+.quarto-title .subtitle { color: #555; font-size: 1.05rem; font-weight: 400; }
