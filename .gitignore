@@ -3,3 +3,4 @@ __pycache__/
 site/_site/
 site/.quarto/
 site/data/
+site/api/

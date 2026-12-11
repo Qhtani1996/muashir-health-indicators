@@ -1,0 +1,93 @@
+---
+title: "Use the data"
+subtitle: "Every indicator and country as stable JSON and CSV links, free to use in your own tools"
+---
+
+Mu'ashir publishes its whole dataset as a static, versioned API. There is no key, no sign-up and no
+rate limit. Files update on the 1st of every month, and the URLs below stay the same.
+
+## Endpoints
+
+| What | URL |
+|---|---|
+| Catalogue of all indicators and countries | `https://muashir.org/api/v1/index.json` |
+| One indicator, all countries (JSON) | `https://muashir.org/api/v1/indicators/{indicator}.json` |
+| One indicator, all countries (CSV) | `https://muashir.org/api/v1/indicators/{indicator}.csv` |
+| One country, all indicators (JSON) | `https://muashir.org/api/v1/countries/{ISO3}.json` |
+| One country, all indicators (CSV) | `https://muashir.org/api/v1/countries/{ISO3}.csv` |
+| Everything in one file (CSV) | `https://muashir.org/api/v1/all.csv` |
+
+Every row has the same columns: `indicator, iso3, country, source, year, sex, value, lower, upper, unit`.
+`source` is `who_gho`, `world_bank` or `un_sdg`; `sex` is `both`, `female` or `male`;
+`lower` and `upper` are uncertainty bounds when the source publishes them.
+
+```{ojs}
+//| echo: false
+catalog = FileAttachment("api/v1/index.json").json()
+Inputs.table(catalog.indicators.map(d => ({id: d.id, name: d.name, unit: d.unit, sources: d.sources.join(", ")})), {rows: 20, layout: "auto"})
+```
+
+## Examples
+
+::: {.panel-tabset}
+## Python
+```python
+import pandas as pd
+
+# Life expectancy, all countries and sources
+le = pd.read_csv("https://muashir.org/api/v1/indicators/life_expectancy.csv")
+
+# Everything for Saudi Arabia
+sau = pd.read_csv("https://muashir.org/api/v1/countries/SAU.csv")
+print(sau.query("sex == 'both'").groupby(["indicator", "source"]).value.last())
+```
+
+## R
+```r
+library(jsonlite)
+catalog <- fromJSON("https://muashir.org/api/v1/index.json")
+catalog$indicators[, c("id", "name", "unit")]
+
+le <- read.csv("https://muashir.org/api/v1/indicators/life_expectancy.csv")
+```
+
+## Excel / Power BI / Sheets
+- **Excel:** Data → Get Data → From Other Sources → From Web → paste a CSV URL → Load. Use Refresh All to update.
+- **Power BI:** Get data → Web → paste a CSV URL. Schedule refresh in the Power BI service.
+- **Google Sheets:** `=IMPORTDATA("https://muashir.org/api/v1/countries/SAU.csv")`
+
+## JavaScript
+```js
+const {indicators} = await (await fetch("https://muashir.org/api/v1/index.json")).json();
+const le = await (await fetch(indicators.find(d => d.id === "life_expectancy").json)).json();
+console.log(le.data.filter(d => d.iso3 === "SAU" && d.sex === "both"));
+```
+
+## Stata
+```stata
+import delimited "https://muashir.org/api/v1/indicators/life_expectancy.csv", clear
+keep if iso3 == "SAU" & sex == "both"
+```
+:::
+
+## Embed a live chart
+
+Every indicator has an embeddable chart. Copy the code from the **Embed** tab on any indicator page, or build it yourself:
+
+```html
+<iframe src="https://muashir.org/embed/life-expectancy.html?country=SAU&compare=ARE,KWT,QAT&source=who_gho&sex=both"
+  width="100%" height="480" style="border:0" loading="lazy" title="Life expectancy, Mu'ashir"></iframe>
+```
+
+Parameters: `country` (ISO3, highlighted), `compare` (comma-separated ISO3 codes), `source`, `sex`.
+
+## Licence and citation
+
+The data stays under its original licences: WHO and World Bank data are CC BY 4.0; UN SDG Global Database data
+is free to reuse with attribution to the UN Statistics Division and the custodian agency. Cite the original
+source and Mu'ashir as the compiler, for example:
+
+```text
+World Health Organization. Life expectancy at birth (WHOSIS_000001). Global Health Observatory.
+Compiled by Mu'ashir open health indicators, https://muashir.org. Accessed 11 December 2026.
+```

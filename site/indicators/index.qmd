@@ -1,11 +1,12 @@
 ---
 title: "Indicators"
-subtitle: "Life expectancy and mortality, 2000 to latest year"
+subtitle: "Life expectancy, mortality and health system indicators, 2000 to latest year"
 ---
 
 ```{ojs}
 //| echo: false
 site = FileAttachment("../data/site.json").json()
-html`<div class="mu-cards">${Object.entries(site.indicators).map(([k, m]) =>
-  html`<a class="mu-card" href="${k.replaceAll("_", "-")}.html"><b>${m.short}</b><span>${m.unit} · ${Object.keys(m.available).map(s => site.sources[s]).join(", ")}</span></a>`)}</div>`
+cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)))
+html`${cats.map(cat => html`<h3>${cat}</h3><div class="mu-cards">${Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
+  html`<a class="mu-card" href="${k.replaceAll("_", "-")}.html"><b>${m.short}</b><span>${m.unit} · ${Object.keys(m.available).map(s => site.sources[s]).join(", ")}</span></a>`)}</div>`)}`
 ```

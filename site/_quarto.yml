@@ -3,7 +3,10 @@ project:
   output-dir: _site
   resources:
   - data/*
+  - api/**
   - assets/*.js
+  - assets/*.svg
+  - favicon.svg
   - CNAME
 website:
   title: Mu'ashir | مؤشر
@@ -19,12 +22,16 @@ website:
       menu:
       - href: indicators/index.qmd
         text: All indicators
+      - text: '---'
+      - text: Life expectancy
       - href: indicators/life-expectancy.qmd
         text: Life expectancy
       - href: indicators/hale.qmd
         text: Healthy life expectancy
       - href: indicators/life-expectancy-60.qmd
         text: Life expectancy at 60
+      - text: '---'
+      - text: Mortality
       - href: indicators/under5-mortality.qmd
         text: Under-5 mortality
       - href: indicators/infant-mortality.qmd
@@ -53,14 +60,19 @@ website:
         text: Oman
       - href: countries/qat.qmd
         text: Qatar
+    - href: api.qmd
+      text: Use the data
     - href: methods.qmd
-      text: Methods and sources
+      text: Methods
     - href: about.qmd
       text: About
+    logo: assets/logo.svg
+    logo-alt: Mu'ashir logo
   page-footer:
-    left: 'Mu''ashir · Data: WHO Global Health Observatory and World Bank WDI (CC
-      BY 4.0). Not endorsed by WHO or the World Bank.'
-    right: Free and non-commercial · [Code on GitHub](https://github.com/Qhtani1996/muashir-health-indicators)
+    left: 'Mu''ashir · Data: WHO Global Health Observatory, World Bank WDI, UN SDG
+      Global Database. Not endorsed by WHO, the World Bank or the UN.'
+    right: Free and non-commercial · [Data API](/api.html) · [Code on GitHub](https://github.com/Qhtani1996/muashir-health-indicators)
+  favicon: favicon.svg
 format:
   html:
     theme:

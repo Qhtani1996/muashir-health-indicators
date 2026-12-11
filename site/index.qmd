@@ -10,8 +10,10 @@ site = FileAttachment("data/site.json").json()
 ```
 
 ::: {.mu-hero}
+<div class="mu-hero-ar">مؤشر · مؤشرات صحية مفتوحة</div>
+
 ## Open health indicators for Saudi Arabia and the GCC
-Life expectancy and mortality from WHO and the World Bank, compared across the Gulf, the Arab region and global benchmarks. Free, citable and updated every month.
+Life expectancy, mortality and health system indicators from WHO, the World Bank and the UN, compared across the Gulf, the Arab region and global benchmarks. Free, citable, updated every month, and available as an [open data API](api.qmd).
 :::
 
 ### Saudi Arabia at a glance
@@ -22,24 +24,25 @@ html`<div class="mu-tiles">${Object.entries(site.indicators).filter(([k, m]) => 
   tile(Plot, html, site.headlines[site.focus][k], m, {href: `indicators/${k.replaceAll("_", "-")}.html`, sources: site.sources}))}</div>`
 ```
 
-<p class="mu-note">Click a tile for the full trend and country comparison. GCC rank 1 is best. [All 10 indicators for Saudi Arabia](countries/sau.qmd).</p>
+<p class="mu-note">Click a tile for the full trend and country comparison. GCC rank 1 is best. [All indicators for Saudi Arabia](countries/sau.qmd).</p>
 
 ### Explore by country
 
 ```{ojs}
 //| echo: false
-html`<div class="mu-cards">${site.gcc.map(c => html`<a class="mu-card" href="countries/${c.toLowerCase()}.html"><b>${site.countries[c].name}</b><span>10 indicators, GCC ranks</span></a>`)}</div>`
+html`<div class="mu-cards">${site.gcc.map(c => html`<a class="mu-card" href="countries/${c.toLowerCase()}.html"><b>${site.countries[c].name}</b><span>All indicators, GCC ranks</span></a>`)}</div>`
 ```
 
 ### Explore by indicator
 
 ```{ojs}
 //| echo: false
-html`<div class="mu-cards">${Object.entries(site.indicators).map(([k, m]) =>
-  html`<a class="mu-card" href="indicators/${k.replaceAll("_", "-")}.html"><b>${m.short}</b><span>${m.unit}</span></a>`)}</div>`
+cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)))
+html`${cats.map(cat => html`<h4 style="margin-top:14px">${cat}</h4><div class="mu-cards">${Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
+  html`<a class="mu-card" href="indicators/${k.replaceAll("_", "-")}.html"><b>${m.short}</b><span>${m.unit}</span></a>`)}</div>`)}`
 ```
 
 ```{ojs}
 //| echo: false
-md`<p class="mu-note">Data last updated ${site.built_at.slice(0, 10)}. Download everything as one file: [indicators.csv](data/indicators.csv). See [methods and sources](methods.qmd) for definitions, licences and why sources differ.</p>`
+md`<p class="mu-note">Data last updated ${site.built_at.slice(0, 10)}. Use it in your own tools: [open data API](api.html), or download [everything as one CSV](api/v1/all.csv). See [methods and sources](methods.html) for definitions, licences and why sources differ.</p>`
 ```

@@ -32,7 +32,7 @@ focus = site.focus
 ```{{ojs}}
 //| echo: false
 h = site.headlines[focus]["{ind}"]
-html`<p class="mu-headline">${{h ? html`In <b>${{h.year}}</b>, Saudi Arabia: <b>${{fmt(h.value, meta.decimals)}} ${{meta.unit}}</b>, rank <b>${{h.rank}} of ${{h.rank_of}}</b> in the GCC (${{meta.better}} is better), ${{h.improved ? "better" : "worse"}} than in ${{h.base_year}} (${{fmt(h.base_value, meta.decimals)}}).` : ""}}</p>`
+html`<p class="mu-headline">${{h ? html`In <b>${{h.year}}</b>, Saudi Arabia: <b>${{fmt(h.value, meta.decimals)}} ${{meta.unit}}</b>${{h.rank ? html`, rank <b>${{h.rank}} of ${{h.rank_of}}</b> in the GCC (${{meta.better}} is better)` : ""}}${{h.improved == null ? html`, compared with ${{fmt(h.base_value, meta.decimals)}} in ${{h.base_year}}.` : html`, ${{h.improved ? "better" : "worse"}} than in ${{h.base_year}} (${{fmt(h.base_value, meta.decimals)}}).`}}` : html`No recent data for Saudi Arabia in this indicator.`}}</p>`
 ```
 
 ```{{ojs}}
@@ -82,9 +82,9 @@ trendChart(Plot, d3, rows, {{focus, highlight: site.gcc, unit: meta.unit, decima
 ```{{ojs}}
 //| echo: false
 bySource = raw.filter(d => d.source === source && d.sex === sex)
-latest = d3.max(bySource.filter(d => d.iso3 === focus), d => d.year)
+latest = d3.max(bySource.filter(d => d.iso3 === focus), d => d.year) ?? d3.max(bySource, d => d.year)
 wld = bySource.find(d => d.iso3 === "WLD" && d.year === latest)
-md`All countries in ${{latest}}, ${{meta.unit}}, ${{meta.better === "higher" ? "highest" : "lowest"}} (best) first.${{wld ? ` World average: ${{fmt(wld.value, meta.decimals)}}.` : ""}}`
+md`All countries in ${{latest}}, ${{meta.unit}}, ${{meta.better === "lower" ? "lowest (best) first" : meta.better === "higher" ? "highest (best) first" : "highest first"}}.${{wld ? ` World average: ${{fmt(wld.value, meta.decimals)}}.` : ""}}`
 ```
 
 ```{{ojs}}
@@ -92,17 +92,74 @@ md`All countries in ${{latest}}, ${{meta.unit}}, ${{meta.better === "higher" ? "
 rankChart(Plot, bySource.filter(d => d.year === latest), {{focus, better: meta.better, unit: meta.unit, decimals: meta.decimals, width}})
 ```
 
+
+## Use this data
+
+::: {{.mu-use}}
+Use these links directly in your own tools. They always point to the latest monthly update.
+
+- CSV: <span class="mu-url">{base}/api/v1/indicators/{ind}.csv</span>
+- JSON: <span class="mu-url">{base}/api/v1/indicators/{ind}.json</span>
+
+::: {{.panel-tabset}}
+## Python
+```python
+import pandas as pd
+
+df = pd.read_csv("{base}/api/v1/indicators/{ind}.csv")
+saudi = df[(df.iso3 == "SAU") & (df.sex == "both")]
+print(saudi.pivot(index="year", columns="source", values="value").tail())
+```
+
+## R
+```r
+df <- read.csv("{base}/api/v1/indicators/{ind}.csv")
+saudi <- subset(df, iso3 == "SAU" & sex == "both")
+tail(saudi[order(saudi$year), c("year", "source", "value")])
+```
+
+## Excel / Power BI
+1. **Excel:** Data → Get Data → From Other Sources → From Web. **Power BI:** Get data → Web.
+2. Paste `{base}/api/v1/indicators/{ind}.csv` and choose Load.
+3. Refresh the query any time to pull the latest monthly update.
+
+In Google Sheets, type `=IMPORTDATA("{base}/api/v1/indicators/{ind}.csv")` in a cell.
+
+## JavaScript
+```js
+const res = await fetch("{base}/api/v1/indicators/{ind}.json");
+const {{data}} = await res.json();
+const saudi = data.filter(d => d.iso3 === "SAU" && d.sex === "both");
+```
+
+## Embed
+Paste this into any web page or blog to show a live chart. Change `country` to any ISO3 code, and `compare` to a comma-separated list.
+
+```html
+<iframe src="{base}/embed/{slug}.html?country=SAU&compare=ARE,KWT,QAT,BHR,OMN"
+  width="100%" height="480" style="border:0" loading="lazy"
+  title="{name}, Mu'ashir"></iframe>
+```
+
+## Cite
+```text
+{cite_source}. {name}. Compiled by Mu'ashir open health indicators, {base}/indicators/{slug}.html. Accessed [date].
+```
+Cite the original source as well; licences are listed below.
+:::
+:::
+
 ## About this indicator
 
 ```{{ojs}}
 //| echo: false
 md`**Definition.** ${{meta.definition}}
 
-**Unit.** ${{meta.unit}}. **Better when** ${{meta.better}}.
+**Unit.** ${{meta.unit}}. ${{meta.better === "neutral" ? "**Direction.** Neither higher nor lower is simply better; read it with other indicators." : `**Better when** ${{meta.better}}.`}}
 
-**Sources.** ${{Object.entries(meta.sources).map(([s, c]) => `${{site.sources[s]}}: \\`${{typeof c === "string" ? c : Object.values(c).join(", ")}}\\``).join(" · ")}}. Licence CC BY 4.0. Data retrieved ${{site.built_at.slice(0, 10)}}.
+**Sources.** ${{Object.entries(meta.sources).map(([s, c]) => `${{site.sources[s]}}: \\`${{typeof c === "string" ? c : Object.values(c).join(", ")}}\\``).join(" · ")}}. Licences: ${{Object.keys(meta.available).map(s => `${{site.sources[s]}}: ${{site.licences[s]}}`).join("; ")}}. Data retrieved ${{site.built_at.slice(0, 10)}}.
 
-[Download CSV](../data/{ind}.csv) · [Methods and sources](../methods.qmd)`
+[Download CSV](../data/{ind}.csv) · [Methods and sources](../methods.html)`
 ```
 
 <details><summary>Data table</summary>
@@ -117,7 +174,7 @@ Inputs.table(rows, {{columns: ["country", "year", "sex", "value", "lower", "uppe
 
 COUNTRY = '''---
 title: "{name}"
-subtitle: "Life expectancy and mortality at a glance, with GCC ranks"
+subtitle: "Every indicator at a glance, with GCC ranks"
 ---
 
 ```{{ojs}}
@@ -130,8 +187,9 @@ iso = "{iso3}"
 
 ```{{ojs}}
 //| echo: false
-html`<div class="mu-tiles">${{Object.entries(site.indicators).map(([k, m]) =>
-  tile(Plot, html, site.headlines[iso][k], m, {{href: `../indicators/${{k.replaceAll("_", "-")}}.html`, sources: site.sources}}))}}</div>`
+cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)))
+html`${{cats.map(cat => html`<h3>${{cat}}</h3><div class="mu-tiles">${{Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
+  tile(Plot, html, site.headlines[iso][k], m, {{href: `../indicators/${{k.replaceAll("_", "-")}}.html`, sources: site.sources}}))}}</div>`)}}`
 ```
 
 <p class="mu-note">Rank 1 is best in the GCC for that indicator. Change compares the latest year with the first year available, usually 2000.</p>
@@ -145,7 +203,7 @@ Plot.plot({{
   width, height: 320,
   x: {{label: null, tickFormat: "d"}},
   y: {{label: "years", grid: true}},
-  color: {{domain: ["who_gho", "world_bank"], range: ["#257de0", "#f47230"], legend: true, tickFormat: s => site.sources[s]}},
+  color: {{domain: ["who_gho", "world_bank", "un_sdg"], range: ["#0b7a55", "#e07a1f", "#6a4ce2"], legend: true, tickFormat: s => site.sources[s]}},
   marks: [
     Plot.line(both, {{x: "year", y: "value", stroke: "source", strokeWidth: 2}}),
     Plot.tip(both, Plot.pointer({{x: "year", y: "value", title: d => `${{site.sources[d.source]}}, ${{d.year}}\\n${{fmt(d.value, 1)}} years`}}))
@@ -158,49 +216,111 @@ Plot.plot({{
 
 INDEX_INDICATORS = '''---
 title: "Indicators"
-subtitle: "Life expectancy and mortality, 2000 to latest year"
+subtitle: "Life expectancy, mortality and health system indicators, 2000 to latest year"
 ---
 
 ```{{ojs}}
 //| echo: false
 site = FileAttachment("../data/site.json").json()
-html`<div class="mu-cards">${{Object.entries(site.indicators).map(([k, m]) =>
-  html`<a class="mu-card" href="${{k.replaceAll("_", "-")}}.html"><b>${{m.short}}</b><span>${{m.unit}} · ${{Object.keys(m.available).map(s => site.sources[s]).join(", ")}}</span></a>`)}}</div>`
+cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)))
+html`${{cats.map(cat => html`<h3>${{cat}}</h3><div class="mu-cards">${{Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
+  html`<a class="mu-card" href="${{k.replaceAll("_", "-")}}.html"><b>${{m.short}}</b><span>${{m.unit}} · ${{Object.keys(m.available).map(s => site.sources[s]).join(", ")}}</span></a>`)}}</div>`)}}`
+```
+'''
+
+
+
+EMBED = '''---
+title: "{name}"
+body-classes: mu-embed
+---
+
+```{{ojs}}
+//| echo: false
+import {{trendChart, fmt, COLORS}} from "../assets/mu.js"
+site = FileAttachment("../data/site.json").json()
+raw = FileAttachment("../data/{ind}.csv").csv({{typed: true}})
+meta = site.indicators["{ind}"]
+params = new URLSearchParams(location.search)
+focus = (params.get("country") || "SAU").toUpperCase()
+compareIso = (params.get("compare") ?? site.gcc.filter(c => c !== focus).join(",")).toUpperCase().split(",").filter(Boolean)
+source = params.get("source") || meta.primary
+sex = params.get("sex") || (meta.available[source]?.includes("both") ? "both" : (meta.available[source] ?? ["both"])[0])
+rows = raw.filter(d => d.source === source && d.sex === sex && (d.iso3 === focus || compareIso.includes(d.iso3)))
+focusName = rows.find(d => d.iso3 === focus)?.country ?? focus
+```
+
+```{{ojs}}
+//| echo: false
+html`<div style="font-weight:600;color:#0e3b2e;font-size:1.05rem">${{meta.short}}: ${{focusName}} compared</div>
+<div class="mu-embed-foot">${{meta.unit}} · ${{site.sources[source]}} · ${{sex === "both" ? "both sexes" : sex}}</div>`
+```
+
+```{{ojs}}
+//| echo: false
+trendChart(Plot, d3, rows, {{focus, highlight: site.gcc, unit: meta.unit, decimals: meta.decimals, width, height: 360}})
+```
+
+```{{ojs}}
+//| echo: false
+html`<div class="mu-embed-foot">Source: ${{site.sources[source]}}, compiled by <a href="https://muashir.org/indicators/{slug}.html" target="_blank" rel="noopener">Mu'ashir (muashir.org)</a> · updated ${{site.built_at.slice(0, 10)}}</div>`
 ```
 '''
 
 
 def main():
-    indicators = {k: v for k, v in yaml.safe_load((ROOT / "config/indicators.yaml").read_text())["indicators"].items()
-                  if v.get("enabled")}
+    import json
+    cfg = yaml.safe_load((SITE / "_quarto.yml").read_text())
+    base = cfg["website"]["site-url"].rstrip("/")
+    all_ind = {k: v for k, v in yaml.safe_load((ROOT / "config/indicators.yaml").read_text())["indicators"].items()
+               if v.get("enabled")}
+    site_json = SITE / "data" / "site.json"
+    if site_json.exists():  # only indicators that actually have data get pages
+        have = json.loads(site_json.read_text())["indicators"]
+        indicators = {k: v for k, v in all_ind.items() if k in have}
+    else:
+        indicators = all_ind
     countries = yaml.safe_load((ROOT / "config/countries.yaml").read_text())
     names = {"SAU": "Saudi Arabia", "ARE": "United Arab Emirates", "BHR": "Bahrain",
              "KWT": "Kuwait", "OMN": "Oman", "QAT": "Qatar"}
-    (SITE / "indicators").mkdir(exist_ok=True)
-    (SITE / "countries").mkdir(exist_ok=True)
-    for old in (SITE / "indicators").glob("*.qmd"):
-        old.unlink()
+    labels = {"who_gho": "World Health Organization, Global Health Observatory",
+              "world_bank": "World Bank, World Development Indicators",
+              "un_sdg": "United Nations Statistics Division, SDG Global Database"}
+    for d in ("indicators", "countries", "embed"):
+        (SITE / d).mkdir(exist_ok=True)
+        for old in (SITE / d).glob("*.qmd"):
+            old.unlink()
     for ind, spec in indicators.items():
-        text = INDICATOR.format(ind=ind, name=spec["name"], definition=spec["definition"].replace('"', "'"))
+        cite = labels[spec["primary"]]
+        text = INDICATOR.format(ind=ind, name=spec["name"], definition=spec["definition"].replace('"', "'"),
+                                base=base, slug=slug(ind), cite_source=cite)
         (SITE / "indicators" / f"{slug(ind)}.qmd").write_text(text)
+        (SITE / "embed" / f"{slug(ind)}.qmd").write_text(EMBED.format(ind=ind, name=spec["name"], slug=slug(ind)))
     (SITE / "indicators" / "index.qmd").write_text(INDEX_INDICATORS.format())
     for iso3 in countries["groups"]["gcc"]:
         (SITE / "countries" / f"{iso3.lower()}.qmd").write_text(COUNTRY.format(iso3=iso3, name=names[iso3]))
 
-    # navbar menus
-    cfg_path = SITE / "_quarto.yml"
-    cfg = yaml.safe_load(cfg_path.read_text())
+    # navbar: indicators grouped by category
+    menu = [{"href": "indicators/index.qmd", "text": "All indicators"}]
+    cats = []
+    for v in indicators.values():
+        if v.get("category", "Other") not in cats:
+            cats.append(v.get("category", "Other"))
+    for cat in cats:
+        menu += [{"text": "---"}, {"text": cat}]
+        menu += [{"href": f"indicators/{slug(k)}.qmd", "text": v["short"]}
+                 for k, v in indicators.items() if v.get("category", "Other") == cat]
     cfg["website"]["navbar"]["left"] = [
         {"href": "index.qmd", "text": "Home"},
-        {"text": "Indicators", "menu": [{"href": "indicators/index.qmd", "text": "All indicators"}] +
-            [{"href": f"indicators/{slug(k)}.qmd", "text": v["short"]} for k, v in indicators.items()]},
+        {"text": "Indicators", "menu": menu},
         {"text": "Countries", "menu": [{"href": f"countries/{c.lower()}.qmd", "text": names[c]}
                                        for c in countries["groups"]["gcc"]]},
-        {"href": "methods.qmd", "text": "Methods and sources"},
+        {"href": "api.qmd", "text": "Use the data"},
+        {"href": "methods.qmd", "text": "Methods"},
         {"href": "about.qmd", "text": "About"},
     ]
-    cfg_path.write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True))
-    print(f"generated {len(indicators)} indicator pages and {len(countries['groups']['gcc'])} country pages")
+    (SITE / "_quarto.yml").write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True))
+    print(f"generated {len(indicators)} indicator and embed pages and {len(countries['groups']['gcc'])} country pages")
 
 
 if __name__ == "__main__":

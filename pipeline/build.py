@@ -1,6 +1,9 @@
 """Fetch every enabled indicator from every source, validate, and write data files.
 
 Usage: python -m pipeline.build [--out data]
+
+A source call that fails (network error, retired code) is logged and skipped so one bad
+series cannot stop the monthly update; the run fails only if more than a quarter of calls fail.
 """
 import argparse
 import datetime as dt
@@ -12,7 +15,7 @@ import pandas as pd
 import yaml
 
 from pipeline.schema import COLUMNS, validate
-from pipeline.sources import who_gho, world_bank
+from pipeline.sources import un_sdg, who_gho, world_bank
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -24,33 +27,56 @@ def load_config():
     return countries, indicators, iso3s
 
 
-def collect(indicators, iso3s, aggregates, retrieved_at):
-    frames = []
+def _calls(ind, spec, iso3s, countries, retrieved_at):
+    """Yield (label, function) pairs; each function returns a tidy frame."""
+    unit, src = spec["unit"], spec["sources"]
+    aggregates = countries.get("aggregates", [])
+    if "who_gho" in src:
+        code = src["who_gho"]
+        yield f"who_gho {code}", lambda: who_gho.to_tidy(who_gho.fetch(code, iso3s), ind, unit, code, iso3s, retrieved_at)
+    for sex, code in src.get("world_bank", {}).items():
+        yield f"world_bank {code}", lambda code=code, sex=sex: world_bank.to_tidy(
+            world_bank.fetch(code, iso3s + aggregates), ind, unit, code, sex, retrieved_at)
+    if "un_sdg" in src:
+        s = src["un_sdg"]
+        s = {"code": s} if isinstance(s, str) else s
+        m49 = countries["m49"]
+        back = {v: k for k, v in m49.items()}
+        yield f"un_sdg {s['code']}", lambda: un_sdg.to_tidy(
+            un_sdg.fetch(s["code"], [m49[c] for c in iso3s + ["WLD"] if c in m49]),
+            ind, unit, s["code"], back, retrieved_at, dims=s.get("dims"), scale=s.get("scale", 1.0))
+
+
+def collect(indicators, iso3s, countries, retrieved_at):
+    frames, failures, calls = [], [], 0
     for ind, spec in indicators.items():
         if not spec.get("enabled"):
             continue
-        unit, src = spec["unit"], spec["sources"]
-        if "who_gho" in src:
+        for label, fn in _calls(ind, spec, iso3s, countries, retrieved_at):
+            calls += 1
             t = time.monotonic()
-            recs = who_gho.fetch(src["who_gho"], iso3s)
-            print(f"who_gho {src['who_gho']}: {len(recs)} records in {time.monotonic() - t:.1f}s", flush=True)
-            frames.append(who_gho.to_tidy(recs, ind, unit, src["who_gho"], iso3s, retrieved_at))
-        for sex, code in src.get("world_bank", {}).items():
-            t = time.monotonic()
-            recs = world_bank.fetch(code, iso3s + aggregates)
-            frames.append(world_bank.to_tidy(recs, ind, unit, code, sex, retrieved_at))
-            print(f"world_bank {code}: {len(recs)} records in {time.monotonic() - t:.1f}s", flush=True)
-    df = pd.concat([f for f in frames if len(f)], ignore_index=True)
-    return df
+            try:
+                df = fn()
+            except Exception as e:  # noqa: BLE001 - log and continue, see module docstring
+                failures.append(f"{ind}: {label}: {e}")
+                print(f"FAILED {label}: {e}", flush=True)
+                continue
+            print(f"{label}: {len(df)} rows in {time.monotonic() - t:.1f}s", flush=True)
+            if len(df):
+                frames.append(df)
+    if calls and len(failures) > calls / 4:
+        raise RuntimeError(f"{len(failures)} of {calls} source calls failed:\n" + "\n".join(failures))
+    return pd.concat(frames, ignore_index=True), failures
 
 
 def fill_country_names(df):
-    names = df.dropna(subset=["country"]).drop_duplicates("iso3").set_index("iso3")["country"]
-    df["country"] = df["country"].fillna(df["iso3"].map(names)).fillna(df["iso3"])
+    names = (df[df.source == "world_bank"].dropna(subset=["country"])
+             .drop_duplicates("iso3").set_index("iso3")["country"])
+    df["country"] = df["iso3"].map(names).fillna(df["country"]).fillna(df["iso3"])
     return df
 
 
-def write(df, out: Path, indicators):
+def write(df, out: Path, indicators, failures=()):
     out.mkdir(parents=True, exist_ok=True)
     df = df.sort_values(["indicator", "iso3", "sex", "year", "source"])[COLUMNS]
     df.to_parquet(out / "indicators.parquet", index=False)
@@ -60,6 +86,7 @@ def write(df, out: Path, indicators):
     meta = {
         "built_at": df["retrieved_at"].max(),
         "rows": len(df),
+        "failed_calls": list(failures),
         "indicators": {k: {"name": v["name"], "unit": v["unit"]}
                        for k, v in indicators.items() if v.get("enabled")},
     }
@@ -72,10 +99,10 @@ def main():
     args = p.parse_args()
     countries, indicators, iso3s = load_config()
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    df = collect(indicators, iso3s, countries.get("aggregates", []), now)
+    df, failures = collect(indicators, iso3s, countries, now)
     df = validate(fill_country_names(df))
-    write(df, Path(args.out), indicators)
-    print(f"wrote {len(df)} rows to {args.out}")
+    write(df, Path(args.out), indicators, failures)
+    print(f"wrote {len(df)} rows to {args.out}; {len(failures)} failed calls")
 
 
 if __name__ == "__main__":

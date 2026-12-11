@@ -6,7 +6,7 @@ import pytest
 
 from pipeline import build
 from pipeline.schema import validate
-from pipeline.sources import who_gho, world_bank
+from pipeline.sources import un_sdg, who_gho, world_bank
 
 FIX = Path(__file__).parent / "fixtures"
 NOW = "2026-12-11T00:00:00Z"
@@ -47,7 +47,9 @@ def test_end_to_end_build_writes_valid_files(tmp_path, monkeypatch):
     monkeypatch.setattr(world_bank, "fetch",
                         lambda code, iso3s: wb + [agg_row] if code.startswith("SP.DYN.LE00") else [])
     countries, indicators, iso3s = build.load_config()
-    df = build.collect(indicators, iso3s, countries["aggregates"], NOW)
+    monkeypatch.setattr(un_sdg, "fetch", lambda code, areas: [])
+    df, failures = build.collect(indicators, iso3s, countries, NOW)
+    assert failures == []
     df = validate(build.fill_country_names(df))
     build.write(df, tmp_path, indicators)
     out = pd.read_csv(tmp_path / "life_expectancy.csv")
@@ -88,9 +90,45 @@ def test_site_data_headlines_and_ranks(tmp_path):
     data.mkdir()
     pd.DataFrame(rows).to_csv(data / "indicators.csv", index=False)
     (data / "metadata.json").write_text(json.dumps({"built_at": NOW}))
-    site_data.build(data, tmp_path / "out")
+    site_data.build(data, tmp_path / "out", tmp_path / "api")
     site = json.loads((tmp_path / "out/site.json").read_text())
     h = site["headlines"]["SAU"]["life_expectancy"]
     assert h["value"] == 75 and h["change"] == 5 and h["improved"] is True
     assert (h["rank"], h["rank_of"]) == (6, 6)   # lowest life expectancy of the six
     assert site["headlines"]["QAT"]["life_expectancy"]["rank"] == 1
+    catalog = json.loads((tmp_path / "api/v1/index.json").read_text())
+    assert catalog["indicators"][0]["csv"] == "https://muashir.org/api/v1/indicators/life_expectancy.csv"
+    one = json.loads((tmp_path / "api/v1/countries/SAU.json").read_text())
+    assert len(one["data"]) == 2 and one["data"][0]["lower"] is None
+
+
+def test_un_sdg_to_tidy_prefers_global_and_filters_dims():
+    recs = [
+        {"geoAreaCode": "682", "geoAreaName": "Saudi Arabia", "timePeriodStart": 2021.0, "value": "3.1",
+         "dimensions": {"Sex": "BOTHSEX", "Type of occupation": "PHYS", "Reporting Type": "N"}},
+        {"geoAreaCode": "682", "geoAreaName": "Saudi Arabia", "timePeriodStart": 2021.0, "value": "29.5",
+         "upperBound": "31", "lowerBound": "28",
+         "dimensions": {"Sex": "BOTHSEX", "Type of occupation": "PHYS", "Reporting Type": "G"}},
+        {"geoAreaCode": "682", "geoAreaName": "Saudi Arabia", "timePeriodStart": 2021.0, "value": "55",
+         "dimensions": {"Sex": "BOTHSEX", "Type of occupation": "NURS", "Reporting Type": "G"}},
+        {"geoAreaCode": "999", "geoAreaName": "Elsewhere", "timePeriodStart": 2021.0, "value": "1",
+         "dimensions": {"Type of occupation": "PHYS"}},
+    ]
+    df = un_sdg.to_tidy(recs, "physicians", "per 10,000", "SH_MED_DEN", {682: "SAU"}, NOW,
+                        dims={"Type of occupation": "PHYS"})
+    assert len(df) == 1
+    row = df.iloc[0]
+    assert (row.iso3, row.sex, row.value, row.lower) == ("SAU", "both", 29.5, 28.0)
+
+
+def test_collect_skips_a_failing_call(monkeypatch):
+    def boom(code, iso3s):
+        raise ConnectionError("down")
+    monkeypatch.setattr(who_gho, "fetch", boom)
+    monkeypatch.setattr(world_bank, "fetch", lambda code, iso3s: load("wb_sp_dyn_le00_in.json")[1]
+                        if code == "SP.DYN.LE00.IN" else [])
+    monkeypatch.setattr(un_sdg, "fetch", lambda code, areas: [])
+    countries, indicators, iso3s = build.load_config()
+    only = {"life_expectancy": indicators["life_expectancy"]}
+    df, failures = build.collect(only, iso3s, countries, NOW)
+    assert len(failures) == 1 and set(df.source) == {"world_bank"}

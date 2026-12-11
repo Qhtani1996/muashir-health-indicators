@@ -1,0 +1,35 @@
+---
+title: "Healthy life expectancy (HALE) at birth"
+body-classes: mu-embed
+---
+
+```{ojs}
+//| echo: false
+import {trendChart, fmt, COLORS} from "../assets/mu.js"
+site = FileAttachment("../data/site.json").json()
+raw = FileAttachment("../data/hale.csv").csv({typed: true})
+meta = site.indicators["hale"]
+params = new URLSearchParams(location.search)
+focus = (params.get("country") || "SAU").toUpperCase()
+compareIso = (params.get("compare") ?? site.gcc.filter(c => c !== focus).join(",")).toUpperCase().split(",").filter(Boolean)
+source = params.get("source") || meta.primary
+sex = params.get("sex") || (meta.available[source]?.includes("both") ? "both" : (meta.available[source] ?? ["both"])[0])
+rows = raw.filter(d => d.source === source && d.sex === sex && (d.iso3 === focus || compareIso.includes(d.iso3)))
+focusName = rows.find(d => d.iso3 === focus)?.country ?? focus
+```
+
+```{ojs}
+//| echo: false
+html`<div style="font-weight:600;color:#0e3b2e;font-size:1.05rem">${meta.short}: ${focusName} compared</div>
+<div class="mu-embed-foot">${meta.unit} · ${site.sources[source]} · ${sex === "both" ? "both sexes" : sex}</div>`
+```
+
+```{ojs}
+//| echo: false
+trendChart(Plot, d3, rows, {focus, highlight: site.gcc, unit: meta.unit, decimals: meta.decimals, width, height: 360})
+```
+
+```{ojs}
+//| echo: false
+html`<div class="mu-embed-foot">Source: ${site.sources[source]}, compiled by <a href="https://muashir.org/indicators/hale.html" target="_blank" rel="noopener">Mu'ashir (muashir.org)</a> · updated ${site.built_at.slice(0, 10)}</div>`
+```

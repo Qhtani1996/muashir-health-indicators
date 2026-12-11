@@ -1,7 +1,9 @@
 # One entry per site indicator.
-#   better: which direction is an improvement (used for ranks and change arrows)
-#   primary: source used for headline tiles and ranks
+#   better: higher | lower | neutral (neutral = no rank or better/worse label)
+#   primary: source used for headline tiles and ranks (falls back to any available source)
 #   headline: shown as a tile on the landing page
+#   sources: who_gho: <code>; world_bank: {both|female|male: <code>};
+#            un_sdg: <code> or {code: <code>, dims: {<dimension>: <value>}}
 indicators:
   life_expectancy:
     name: Life expectancy at birth
@@ -11,11 +13,16 @@ indicators:
     better: higher
     primary: who_gho
     headline: true
-    definition: Average number of years a newborn would live if current age-specific death rates stayed the same throughout life.
+    definition: Average number of years a newborn would live if current age-specific death rates stayed the same throughout
+      life.
     enabled: true
     sources:
       who_gho: WHOSIS_000001
-      world_bank: {both: SP.DYN.LE00.IN, female: SP.DYN.LE00.FE.IN, male: SP.DYN.LE00.MA.IN}
+      world_bank:
+        both: SP.DYN.LE00.IN
+        female: SP.DYN.LE00.FE.IN
+        male: SP.DYN.LE00.MA.IN
+    category: Life expectancy
   hale:
     name: Healthy life expectancy (HALE) at birth
     short: Healthy life expectancy
@@ -24,10 +31,12 @@ indicators:
     better: higher
     primary: who_gho
     headline: true
-    definition: Average number of years a newborn can expect to live in full health, after taking account of years lived with disease and injury.
+    definition: Average number of years a newborn can expect to live in full health, after taking account of years lived with
+      disease and injury.
     enabled: true
     sources:
       who_gho: WHOSIS_000002
+    category: Life expectancy
   life_expectancy_60:
     name: Life expectancy at age 60
     short: Life expectancy at 60
@@ -36,10 +45,12 @@ indicators:
     better: higher
     primary: who_gho
     headline: false
-    definition: Average number of further years a person aged 60 would live if current age-specific death rates stayed the same.
+    definition: Average number of further years a person aged 60 would live if current age-specific death rates stayed the
+      same.
     enabled: true
     sources:
       who_gho: WHOSIS_000015
+    category: Life expectancy
   under5_mortality:
     name: Under-5 mortality rate
     short: Under-5 mortality
@@ -51,7 +62,15 @@ indicators:
     definition: Probability that a newborn dies before reaching age 5, per 1,000 live births (UN IGME estimates).
     enabled: true
     sources:
-      world_bank: {both: SH.DYN.MORT, female: SH.DYN.MORT.FE, male: SH.DYN.MORT.MA}
+      world_bank:
+        both: SH.DYN.MORT
+        female: SH.DYN.MORT.FE
+        male: SH.DYN.MORT.MA
+      un_sdg:
+        code: SH_DYN_MORT
+        dims:
+          Age: <5Y
+    category: Mortality
   infant_mortality:
     name: Infant mortality rate
     short: Infant mortality
@@ -63,7 +82,11 @@ indicators:
     definition: Probability that a newborn dies before reaching age 1, per 1,000 live births (UN IGME estimates).
     enabled: true
     sources:
-      world_bank: {both: SP.DYN.IMRT.IN, female: SP.DYN.IMRT.FE.IN, male: SP.DYN.IMRT.MA.IN}
+      world_bank:
+        both: SP.DYN.IMRT.IN
+        female: SP.DYN.IMRT.FE.IN
+        male: SP.DYN.IMRT.MA.IN
+    category: Mortality
   neonatal_mortality:
     name: Neonatal mortality rate
     short: Neonatal mortality
@@ -75,7 +98,9 @@ indicators:
     definition: Number of deaths in the first 28 days of life per 1,000 live births (UN IGME estimates).
     enabled: true
     sources:
-      world_bank: {both: SH.DYN.NMRT}
+      world_bank:
+        both: SH.DYN.NMRT
+    category: Mortality
   maternal_mortality:
     name: Maternal mortality ratio
     short: Maternal mortality
@@ -84,10 +109,14 @@ indicators:
     better: lower
     primary: world_bank
     headline: true
-    definition: Deaths of women from pregnancy-related causes during pregnancy or within 42 days of its end, per 100,000 live births (UN MMEIG modelled estimates).
+    definition: Deaths of women from pregnancy-related causes during pregnancy or within 42 days of its end, per 100,000 live
+      births (UN MMEIG modelled estimates).
     enabled: true
     sources:
-      world_bank: {both: SH.STA.MMRT}
+      world_bank:
+        both: SH.STA.MMRT
+      un_sdg: SH_STA_MORT
+    category: Mortality
   adult_mortality:
     name: Adult mortality (probability of dying between 15 and 60)
     short: Adult mortality 15-60
@@ -100,20 +129,29 @@ indicators:
     enabled: true
     sources:
       who_gho: WHOSIS_000004
-      world_bank: {female: SP.DYN.AMRT.FE, male: SP.DYN.AMRT.MA}
+      world_bank:
+        female: SP.DYN.AMRT.FE
+        male: SP.DYN.AMRT.MA
+    category: Mortality
   ncd_mortality:
     name: Probability of dying from the 4 main NCDs between 30 and 70 (SDG 3.4.1)
     short: NCD mortality 30-70
-    unit: "%"
+    unit: '%'
     decimals: 1
     better: lower
     primary: who_gho
     headline: true
-    definition: Probability that a 30-year-old dies before age 70 from cardiovascular disease, cancer, diabetes or chronic respiratory disease. SDG target 3.4 is a one-third reduction from 2015 by 2030.
+    definition: Probability that a 30-year-old dies before age 70 from cardiovascular disease, cancer, diabetes or chronic
+      respiratory disease. SDG target 3.4 is a one-third reduction from 2015 by 2030.
     enabled: true
     sources:
       who_gho: NCDMORT3070
-      world_bank: {both: SH.DYN.NCOM.ZS, female: SH.DYN.NCOM.FE.ZS, male: SH.DYN.NCOM.MA.ZS}
+      world_bank:
+        both: SH.DYN.NCOM.ZS
+        female: SH.DYN.NCOM.FE.ZS
+        male: SH.DYN.NCOM.MA.ZS
+      un_sdg: SH_DTH_NCOM
+    category: Mortality
   crude_death_rate:
     name: Crude death rate
     short: Crude death rate
@@ -122,7 +160,144 @@ indicators:
     better: lower
     primary: world_bank
     headline: false
-    definition: Deaths per 1,000 people in a year. It depends strongly on age structure, so young populations such as the GCC have low values; compare with age-standardised measures.
+    definition: Deaths per 1,000 people in a year. It depends strongly on age structure, so young populations such as the
+      GCC have low values; compare with age-standardised measures.
     enabled: true
     sources:
-      world_bank: {both: SP.DYN.CDRT.IN}
+      world_bank:
+        both: SP.DYN.CDRT.IN
+    category: Mortality
+  suicide_rate:
+    name: Suicide mortality rate
+    short: Suicide mortality
+    unit: per 100,000 population
+    decimals: 1
+    better: lower
+    primary: un_sdg
+    headline: false
+    category: Mortality
+    definition: Deaths from suicide per 100,000 population, age-standardised (SDG 3.4.2, WHO estimates).
+    enabled: true
+    sources:
+      un_sdg: SH_STA_SCIDE
+  road_traffic_deaths:
+    name: Road traffic death rate
+    short: Road traffic deaths
+    unit: per 100,000 population
+    decimals: 1
+    better: lower
+    primary: who_gho
+    headline: false
+    category: Mortality
+    definition: Estimated deaths from road traffic injuries per 100,000 population (SDG 3.6.1, WHO estimates).
+    enabled: true
+    sources:
+      who_gho: RS_198
+      un_sdg: SH_STA_TRAF
+  uhc_index:
+    name: UHC service coverage index
+    short: UHC coverage index
+    unit: index (0-100)
+    decimals: 0
+    better: higher
+    primary: who_gho
+    headline: false
+    category: Health system
+    definition: Coverage of essential health services (reproductive, maternal, child health, infectious and noncommunicable
+      diseases, service capacity), on a 0 to 100 scale (SDG 3.8.1).
+    enabled: true
+    sources:
+      who_gho: UHC_INDEX_REPORTED
+      un_sdg: SH_ACS_UNHC_25
+  physicians_density:
+    name: Medical doctors per 10,000 population
+    short: Doctors per 10,000
+    unit: per 10,000 population
+    decimals: 1
+    better: higher
+    primary: un_sdg
+    headline: false
+    category: Health system
+    definition: Number of medical doctors (generalists and specialists) per 10,000 population (SDG 3.c.1, WHO National Health
+      Workforce Accounts).
+    enabled: true
+    sources:
+      un_sdg:
+        code: SH_MED_DEN
+        dims:
+          Type of occupation: PHYS
+  nurses_density:
+    name: Nurses and midwives per 10,000 population
+    short: Nurses per 10,000
+    unit: per 10,000 population
+    decimals: 1
+    better: higher
+    primary: un_sdg
+    headline: false
+    category: Health system
+    definition: Number of nursing and midwifery personnel per 10,000 population (SDG 3.c.1, WHO National Health Workforce
+      Accounts).
+    enabled: true
+    sources:
+      un_sdg:
+        code: SH_MED_DEN
+        dims:
+          Type of occupation: NURSMIDWIFE
+  hospital_beds:
+    name: Hospital beds per 1,000 people
+    short: Hospital beds
+    unit: per 1,000 people
+    decimals: 1
+    better: neutral
+    primary: world_bank
+    headline: false
+    category: Health system
+    definition: Inpatient beds in public, private, general and specialised hospitals and rehabilitation centres, per 1,000
+      people.
+    enabled: true
+    sources:
+      world_bank:
+        both: SH.MED.BEDS.ZS
+  health_spending:
+    name: Current health expenditure (% of GDP)
+    short: Health spending
+    unit: '% of GDP'
+    decimals: 1
+    better: neutral
+    primary: world_bank
+    headline: false
+    category: Health system
+    definition: Current spending on health goods and services as a share of GDP (WHO Global Health Expenditure Database, via
+      the World Bank). Capital spending is excluded.
+    enabled: true
+    sources:
+      world_bank:
+        both: SH.XPD.CHEX.GD.ZS
+  measles_immunization:
+    name: Measles immunisation (% of children 12-23 months)
+    short: Measles immunisation
+    unit: '% of children'
+    decimals: 0
+    better: higher
+    primary: world_bank
+    headline: false
+    category: Health system
+    definition: Share of children aged 12 to 23 months who received a measles vaccine before 12 months or at any time before
+      the survey (WHO/UNICEF estimates).
+    enabled: true
+    sources:
+      world_bank:
+        both: SH.IMM.MEAS
+  skilled_birth_attendance:
+    name: Births attended by skilled health personnel
+    short: Skilled birth attendance
+    unit: '% of births'
+    decimals: 0
+    better: higher
+    primary: un_sdg
+    headline: false
+    category: Health system
+    definition: Share of births attended by skilled health personnel such as doctors, nurses or midwives (SDG 3.1.2).
+    enabled: true
+    sources:
+      un_sdg: SH_STA_BRTC

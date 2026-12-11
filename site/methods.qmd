@@ -4,11 +4,13 @@ title: "Methods and sources"
 
 ## How the data is built
 
-A Python pipeline pulls each indicator from the source APIs on the 1st of every month. It converts
+A Python pipeline pulls each indicator from three providers from the source APIs on the 1st of every month. It converts
 every source into one tidy table (indicator, source, country, year, sex, value, lower and upper
 bounds) and validates it before publishing: types, plausible ranges per indicator, bounds that
 contain the estimate, and no duplicate rows. A failed check stops the update, so the site keeps the
 last good data. The code is open on [GitHub](https://github.com/Qhtani1996/muashir-health-indicators).
+
+Indicators where neither direction is simply better, such as hospital beds and health spending, get no rank and no better or worse label.
 
 ## Headline figures and ranks
 
@@ -22,7 +24,8 @@ last good data. The code is open on [GitHub](https://github.com/Qhtani1996/muash
 | Source | What it provides | Access | Licence |
 |---|---|---|---|
 | [WHO Global Health Observatory](https://www.who.int/data/gho) | Life expectancy, HALE, life expectancy at 60, adult mortality, NCD mortality (SDG 3.4.1) | OData API | [CC BY 4.0](https://data.who.int/redirect-pages/footer/learn-more/terms-and-conditions) |
-| [World Bank World Development Indicators](https://data.worldbank.org) | Life expectancy and crude death rate (from UN World Population Prospects), child mortality (UN IGME), maternal mortality (UN MMEIG), regional and income-group aggregates | Indicators API v2 | CC BY 4.0 |
+| [World Bank World Development Indicators](https://data.worldbank.org) | Life expectancy and crude death rate (from UN World Population Prospects), child mortality (UN IGME), maternal mortality (UN MMEIG), hospital beds, health spending, immunisation, regional and income-group aggregates | Indicators API v2 | CC BY 4.0 |
+| [UN SDG Global Database](https://unstats.un.org/sdgs/dataportal) | SDG 3 series from custodian agencies: suicide, road traffic deaths, health workforce density, skilled birth attendance, UHC index, and alternative series for maternal, child and NCD mortality | SDG API v1 | Free reuse with attribution to UNSD and the custodian agency |
 
 ## Why sources disagree
 

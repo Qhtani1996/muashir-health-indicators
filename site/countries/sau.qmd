@@ -1,6 +1,6 @@
 ---
 title: "Saudi Arabia"
-subtitle: "Life expectancy and mortality at a glance, with GCC ranks"
+subtitle: "Every indicator at a glance, with GCC ranks"
 ---
 
 ```{ojs}
@@ -13,8 +13,9 @@ iso = "SAU"
 
 ```{ojs}
 //| echo: false
-html`<div class="mu-tiles">${Object.entries(site.indicators).map(([k, m]) =>
-  tile(Plot, html, site.headlines[iso][k], m, {href: `../indicators/${k.replaceAll("_", "-")}.html`, sources: site.sources}))}</div>`
+cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)))
+html`${cats.map(cat => html`<h3>${cat}</h3><div class="mu-tiles">${Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
+  tile(Plot, html, site.headlines[iso][k], m, {href: `../indicators/${k.replaceAll("_", "-")}.html`, sources: site.sources}))}</div>`)}`
 ```
 
 <p class="mu-note">Rank 1 is best in the GCC for that indicator. Change compares the latest year with the first year available, usually 2000.</p>
@@ -25,13 +26,12 @@ html`<div class="mu-tiles">${Object.entries(site.indicators).map(([k, m]) =>
 //| echo: false
 both = le.filter(d => d.iso3 === iso && d.sex === "both")
 Plot.plot({
-  width, height: 320, marginRight: 100,
+  width, height: 320,
   x: {label: null, tickFormat: "d"},
   y: {label: "years", grid: true},
-  color: {domain: ["who_gho", "world_bank"], range: ["#257de0", "#f47230"]},
+  color: {domain: ["who_gho", "world_bank", "un_sdg"], range: ["#0b7a55", "#e07a1f", "#6a4ce2"], legend: true, tickFormat: s => site.sources[s]},
   marks: [
     Plot.line(both, {x: "year", y: "value", stroke: "source", strokeWidth: 2}),
-    Plot.text(both, Plot.selectLast({x: "year", y: "value", z: "source", text: d => site.sources[d.source], dx: 6, textAnchor: "start", fill: "source", fontWeight: 600})),
     Plot.tip(both, Plot.pointer({x: "year", y: "value", title: d => `${site.sources[d.source]}, ${d.year}\n${fmt(d.value, 1)} years`}))
   ]
 })

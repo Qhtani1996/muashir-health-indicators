@@ -11,7 +11,7 @@ SEXES = ["both", "female", "male"]
 tidy_schema = pa.DataFrameSchema(
     {
         "indicator": pa.Column(str),
-        "source": pa.Column(str, pa.Check.isin(["who_gho", "world_bank"])),
+        "source": pa.Column(str, pa.Check.isin(["who_gho", "world_bank", "un_sdg"])),
         "source_code": pa.Column(str),
         "iso3": pa.Column(str, pa.Check.str_matches(r"^[A-Z0-9]{3}$")),
         "country": pa.Column(str, nullable=True),
@@ -48,6 +48,15 @@ PLAUSIBLE = {
     "adult_mortality": (10.0, 900.0),
     "ncd_mortality": (1.0, 70.0),
     "crude_death_rate": (0.5, 60.0),
+    "suicide_rate": (0.0, 100.0),
+    "road_traffic_deaths": (0.0, 100.0),
+    "uhc_index": (0.0, 100.0),
+    "physicians_density": (0.0, 150.0),
+    "nurses_density": (0.0, 300.0),
+    "hospital_beds": (0.0, 20.0),
+    "health_spending": (0.0, 25.0),
+    "measles_immunization": (0.0, 100.0),
+    "skilled_birth_attendance": (0.0, 100.0),
 }
 
 

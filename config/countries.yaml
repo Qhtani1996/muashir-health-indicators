@@ -6,3 +6,26 @@ groups:
   benchmarks: [GBR, USA, JPN, TUR, IRN, MYS]
 # World Bank aggregates (WHO GHO publishes these under different codes; added later)
 aggregates: [WLD, ARB, HIC, UMC]
+# UN M49 codes, used by the UN SDG Global Database API
+m49:
+  SAU: 682
+  ARE: 784
+  BHR: 48
+  KWT: 414
+  OMN: 512
+  QAT: 634
+  EGY: 818
+  JOR: 400
+  IRQ: 368
+  LBN: 422
+  MAR: 504
+  TUN: 788
+  DZA: 12
+  YEM: 887
+  GBR: 826
+  USA: 840
+  JPN: 392
+  TUR: 792
+  IRN: 364
+  MYS: 458
+  WLD: 1
