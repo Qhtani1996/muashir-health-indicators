@@ -1,10 +1,46 @@
 {
-  "built_at": "2026-12-11T13:29:32Z",
-  "rows": 3240,
+  "built_at": "2026-12-11T17:29:27Z",
+  "rows": 17152,
   "indicators": {
     "life_expectancy": {
       "name": "Life expectancy at birth",
       "unit": "years"
+    },
+    "hale": {
+      "name": "Healthy life expectancy (HALE) at birth",
+      "unit": "years"
+    },
+    "life_expectancy_60": {
+      "name": "Life expectancy at age 60",
+      "unit": "years"
+    },
+    "under5_mortality": {
+      "name": "Under-5 mortality rate",
+      "unit": "per 1,000 live births"
+    },
+    "infant_mortality": {
+      "name": "Infant mortality rate",
+      "unit": "per 1,000 live births"
+    },
+    "neonatal_mortality": {
+      "name": "Neonatal mortality rate",
+      "unit": "per 1,000 live births"
+    },
+    "maternal_mortality": {
+      "name": "Maternal mortality ratio",
+      "unit": "per 100,000 live births"
+    },
+    "adult_mortality": {
+      "name": "Adult mortality (probability of dying between 15 and 60)",
+      "unit": "per 1,000 adults"
+    },
+    "ncd_mortality": {
+      "name": "Probability of dying from the 4 main NCDs between 30 and 70 (SDG 3.4.1)",
+      "unit": "%"
+    },
+    "crude_death_rate": {
+      "name": "Crude death rate",
+      "unit": "per 1,000 people"
     }
   }
 }
