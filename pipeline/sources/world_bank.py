@@ -19,7 +19,9 @@ def fetch(code, iso3s, start=2000, end=2030):
         page += 1
 
 
-def to_tidy(records, indicator, unit, code, sex, retrieved_at):
+def to_tidy(records, indicator, unit, code, sex, retrieved_at, iso3=None):
+    """iso3: set when the records are one aggregate (WLD, HIC...), whose
+    countryiso3code the API can leave empty."""
     df = pd.DataFrame(records)
     if df.empty:
         return df
@@ -28,7 +30,7 @@ def to_tidy(records, indicator, unit, code, sex, retrieved_at):
         "indicator": indicator,
         "source": "world_bank",
         "source_code": code,
-        "iso3": df["countryiso3code"],
+        "iso3": iso3 if iso3 else df["countryiso3code"],
         "country": df["country"].map(lambda c: c["value"]),
         "year": df["date"].astype(int),
         "sex": sex,

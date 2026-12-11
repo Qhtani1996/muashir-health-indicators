@@ -33,8 +33,11 @@ def collect(indicators, iso3s, aggregates, retrieved_at):
             recs = who_gho.fetch(src["who_gho"])
             frames.append(who_gho.to_tidy(recs, ind, unit, src["who_gho"], iso3s, retrieved_at))
         for sex, code in src.get("world_bank", {}).items():
-            recs = world_bank.fetch(code, iso3s + aggregates)
+            recs = world_bank.fetch(code, iso3s)
             frames.append(world_bank.to_tidy(recs, ind, unit, code, sex, retrieved_at))
+            for agg in aggregates:  # one call each, so every row keeps its aggregate code
+                recs = world_bank.fetch(code, [agg])
+                frames.append(world_bank.to_tidy(recs, ind, unit, code, sex, retrieved_at, iso3=agg))
     df = pd.concat([f for f in frames if len(f)], ignore_index=True)
     return df
 

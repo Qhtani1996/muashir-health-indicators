@@ -40,7 +40,11 @@ def test_world_bank_fetch_follows_pages(monkeypatch):
 
 def test_end_to_end_build_writes_valid_files(tmp_path, monkeypatch):
     monkeypatch.setattr(who_gho, "fetch", lambda code: load("who_whosis_000001.json")["value"])
-    monkeypatch.setattr(world_bank, "fetch", lambda code, iso3s: load("wb_sp_dyn_le00_in.json")[1])
+    wb = load("wb_sp_dyn_le00_in.json")[1]
+    agg_row = {**wb[0], "countryiso3code": "", "country": {"id": "XD", "value": "High income"}}
+    monkeypatch.setattr(world_bank, "fetch",
+                        lambda code, iso3s: [agg_row] if iso3s == ["HIC"] else
+                        ([] if len(iso3s) == 1 else wb))
     countries, indicators, iso3s = build.load_config()
     df = build.collect(indicators, iso3s, countries["aggregates"], NOW)
     df = validate(build.fill_country_names(df))
@@ -49,6 +53,8 @@ def test_end_to_end_build_writes_valid_files(tmp_path, monkeypatch):
     # WHO rows inherit the country name from World Bank rows
     assert out.loc[out.iso3 == "SAU", "country"].eq("Saudi Arabia").all()
     assert {"who_gho", "world_bank"} <= set(out["source"])
+    # an aggregate with an empty countryiso3code keeps the code it was requested with
+    assert out.loc[out.iso3 == "HIC", "country"].eq("High income").all()
     assert json.loads((tmp_path / "metadata.json").read_text())["rows"] == len(out)
 
 
