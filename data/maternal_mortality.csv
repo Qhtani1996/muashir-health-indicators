@@ -1,577 +1,577 @@
 indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2000,both,245.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2001,both,237.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2002,both,229.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2003,both,226.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2004,both,215.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2005,both,206.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2006,both,200.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2007,both,189.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2008,both,181.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2009,both,170.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2010,both,170.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2011,both,161.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2012,both,150.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2013,both,145.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2014,both,140.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2015,both,137.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2016,both,135.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2017,both,133.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2018,both,134.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2019,both,130.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2020,both,138.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2021,both,158.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2022,both,129.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2023,both,121.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2000,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2001,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2002,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2003,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2004,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2005,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2006,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2007,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2008,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2009,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2010,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2011,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2012,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2013,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2014,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2015,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2016,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2017,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2018,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2019,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2020,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2021,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2022,both,2.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2023,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2000,both,25.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2001,both,24.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2002,both,23.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2003,both,22.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2004,both,21.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2005,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2006,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2007,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2008,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2009,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2010,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2011,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2012,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2013,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2014,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2015,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2016,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2017,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2018,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2019,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2020,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2021,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2022,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2023,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2000,both,123.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2001,both,113.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2002,both,102.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2003,both,101.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2004,both,91.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2005,both,87.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2006,both,84.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2007,both,83.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2008,both,83.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2009,both,83.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2010,both,82.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2011,both,81.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2012,both,81.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2013,both,81.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2014,both,80.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2015,both,79.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2016,both,79.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2017,both,77.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2018,both,75.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2019,both,73.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2020,both,97.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2021,both,79.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2022,both,64.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2023,both,62.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2000,both,53.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2001,both,50.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2002,both,48.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2003,both,45.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2004,both,43.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2005,both,41.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2006,both,40.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2007,both,38.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2008,both,36.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2009,both,34.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2010,both,32.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2011,both,31.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2012,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2013,both,27.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2014,both,26.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2015,both,24.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2016,both,23.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2017,both,21.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2018,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2019,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2020,both,31.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2021,both,42.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2022,both,24.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2023,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2000,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2001,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2002,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2003,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2004,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2005,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2006,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2007,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2008,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2009,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2010,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2011,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2012,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2013,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2014,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2015,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2016,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2017,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2018,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2019,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2020,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2021,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2022,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2023,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2000,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2001,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2002,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2003,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2004,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2005,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2006,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2007,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2008,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2009,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2010,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2011,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2012,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2013,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2014,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2015,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2016,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2017,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2018,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2019,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2020,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2021,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2022,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2023,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2000,both,43.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2001,both,40.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2002,both,38.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2003,both,37.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2004,both,34.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2005,both,33.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2006,both,32.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2007,both,31.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2008,both,30.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2009,both,28.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2010,both,27.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2011,both,26.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2012,both,25.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2013,both,24.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2014,both,23.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2015,both,22.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2016,both,21.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2017,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2018,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2019,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2020,both,34.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2021,both,51.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2022,both,21.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2023,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2000,both,146.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2001,both,137.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2002,both,128.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2003,both,125.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2004,both,122.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2005,both,118.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2006,both,120.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2007,both,117.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2008,both,109.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2009,both,107.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2010,both,107.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2011,both,105.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2012,both,100.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2013,both,96.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2014,both,90.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2015,both,86.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2016,both,87.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2017,both,81.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2018,both,76.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2019,both,74.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2020,both,63.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2021,both,77.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2022,both,59.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2023,both,66.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2000,both,61.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2001,both,60.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2002,both,58.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2003,both,56.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2004,both,54.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2005,both,53.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2006,both,49.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2007,both,50.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2008,both,50.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2009,both,49.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2010,both,48.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2011,both,47.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2012,both,47.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2013,both,44.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2014,both,43.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2015,both,41.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2016,both,40.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2017,both,38.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2018,both,36.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2019,both,35.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2020,both,41.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2021,both,79.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2022,both,35.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2023,both,31.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2000,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2001,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2002,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2003,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2004,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2005,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2006,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2007,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2008,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2009,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2010,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2011,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2012,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2013,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2014,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2015,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2016,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2017,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2018,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2019,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2020,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2021,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2022,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2023,both,3.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2000,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2001,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2002,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2003,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2004,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2005,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2006,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2007,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2008,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2009,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2010,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2011,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2012,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2013,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2014,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2015,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2016,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2017,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2018,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2019,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2020,both,33.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2021,both,75.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2022,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2023,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2000,both,24.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2001,both,22.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2002,both,21.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2003,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2004,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2005,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2006,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2007,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2008,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2009,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2010,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2011,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2012,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2013,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2014,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2015,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2016,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2017,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2018,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2019,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2020,both,27.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2021,both,54.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2022,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2023,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2000,both,271.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2001,both,254.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2002,both,238.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2003,both,224.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2004,both,213.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2005,both,196.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2006,both,182.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2007,both,169.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2008,both,158.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2009,both,148.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2010,both,140.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2011,both,130.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2012,both,121.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2013,both,113.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2014,both,106.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2015,both,100.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2016,both,94.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2017,both,88.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2018,both,83.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2019,both,79.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2020,both,81.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2021,both,92.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2022,both,71.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2023,both,70.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2000,both,37.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2001,both,36.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2002,both,34.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2003,both,34.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2004,both,33.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2005,both,31.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2006,both,30.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2007,both,30.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2008,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2009,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2010,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2011,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2012,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2013,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2014,both,30.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2015,both,30.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2016,both,30.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2017,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2018,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2019,both,28.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2020,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2021,both,52.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2022,both,38.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2023,both,26.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2000,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2001,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2002,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2003,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2004,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2005,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2006,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2007,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2008,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2009,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2010,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2011,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2012,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2013,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2014,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2015,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2016,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2017,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2018,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2019,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2020,both,32.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2021,both,74.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2022,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2023,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2000,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2001,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2002,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2003,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2004,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2005,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2006,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2007,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2008,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2009,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2010,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2011,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2012,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2013,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2014,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2015,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2016,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2017,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2018,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2019,both,5.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2020,both,6.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2021,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2022,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2023,both,4.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2000,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2001,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2002,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2003,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2004,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2005,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2006,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2007,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2008,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2009,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2010,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2011,both,10.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2012,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2013,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2014,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2015,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2016,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2017,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2018,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2019,both,8.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2020,both,11.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2021,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2022,both,9.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2023,both,7.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2000,both,56.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2001,both,55.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2002,both,53.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2003,both,52.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2004,both,50.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2005,both,49.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2006,both,48.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2007,both,46.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2008,both,45.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2009,both,44.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2010,both,44.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2011,both,44.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2012,both,43.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2013,both,43.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2014,both,42.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2015,both,40.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2016,both,39.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2017,both,38.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2018,both,38.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2019,both,37.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2020,both,40.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2021,both,65.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2022,both,38.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2023,both,36.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2000,both,32.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2001,both,31.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2002,both,30.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2003,both,29.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2004,both,28.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2005,both,27.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2006,both,26.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2007,both,25.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2008,both,24.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2009,both,23.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2010,both,23.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2011,both,23.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2012,both,21.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2013,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2014,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2015,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2016,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2017,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2018,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2019,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2020,both,19.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2021,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2022,both,21.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2023,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2000,both,97.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2001,both,94.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2002,both,91.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2003,both,90.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2004,both,90.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2005,both,87.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2006,both,86.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2007,both,83.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2008,both,82.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2009,both,78.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2010,both,76.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2011,both,73.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2012,both,69.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2013,both,66.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2014,both,63.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2015,both,61.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2016,both,58.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2017,both,55.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2018,both,56.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2019,both,55.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2020,both,67.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2021,both,93.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2022,both,66.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2023,both,57.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2000,both,12.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2001,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2002,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2003,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2004,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2005,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2006,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2007,both,13.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2008,both,14.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2009,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2010,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2011,both,15.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2012,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2013,both,16.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2014,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2015,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2016,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2017,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2018,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2019,both,18.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2020,both,22.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2021,both,31.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2022,both,20.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2023,both,17.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2000,both,328.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2001,both,321.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2002,both,311.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2003,both,301.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2004,both,291.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2005,both,283.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2006,both,276.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2007,both,269.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2008,both,264.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2009,both,258.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2010,both,253.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2011,both,247.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2012,both,239.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2013,both,235.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2014,both,231.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2015,both,228.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2016,both,220.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2017,both,215.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2018,both,211.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2019,both,207.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2020,both,211.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2021,both,242.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2022,both,203.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2023,both,197.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2000,both,241.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2001,both,231.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2002,both,218.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2003,both,205.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2004,both,194.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2005,both,181.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2006,both,171.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2007,both,161.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2008,both,153.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2009,both,149.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2010,both,144.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2011,both,140.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2012,both,137.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2013,both,135.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2014,both,134.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2015,both,135.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2016,both,134.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2017,both,142.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2018,both,134.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2019,both,131.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2020,both,135.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2021,both,156.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2022,both,125.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
-maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2023,both,118.0,,,"per 100,000 live births",2026-12-11T17:29:27Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2000,both,245.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2001,both,237.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2002,both,229.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2003,both,226.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2004,both,215.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2005,both,206.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2006,both,200.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2007,both,189.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2008,both,181.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2009,both,170.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2010,both,170.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2011,both,161.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2012,both,150.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2013,both,145.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2014,both,140.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2015,both,137.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2016,both,135.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2017,both,133.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2018,both,134.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2019,both,130.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2020,both,138.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2021,both,158.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2022,both,129.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARB,Arab World,2023,both,121.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2000,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2001,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2002,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2003,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2004,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2005,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2006,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2007,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2008,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2009,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2010,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2011,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2012,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2013,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2014,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2015,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2016,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2017,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2018,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2019,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2020,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2021,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2022,both,2.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,ARE,United Arab Emirates,2023,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2000,both,25.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2001,both,24.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2002,both,23.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2003,both,22.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2004,both,21.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2005,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2006,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2007,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2008,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2009,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2010,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2011,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2012,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2013,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2014,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2015,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2016,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2017,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2018,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2019,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2020,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2021,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2022,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,BHR,Bahrain,2023,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2000,both,123.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2001,both,113.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2002,both,102.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2003,both,101.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2004,both,91.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2005,both,87.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2006,both,84.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2007,both,83.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2008,both,83.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2009,both,83.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2010,both,82.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2011,both,81.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2012,both,81.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2013,both,81.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2014,both,80.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2015,both,79.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2016,both,79.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2017,both,77.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2018,both,75.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2019,both,73.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2020,both,97.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2021,both,79.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2022,both,64.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,DZA,Algeria,2023,both,62.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2000,both,53.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2001,both,50.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2002,both,48.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2003,both,45.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2004,both,43.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2005,both,41.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2006,both,40.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2007,both,38.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2008,both,36.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2009,both,34.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2010,both,32.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2011,both,31.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2012,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2013,both,27.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2014,both,26.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2015,both,24.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2016,both,23.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2017,both,21.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2018,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2019,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2020,both,31.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2021,both,42.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2022,both,24.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,EGY,"Egypt, Arab Rep.",2023,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2000,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2001,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2002,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2003,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2004,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2005,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2006,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2007,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2008,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2009,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2010,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2011,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2012,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2013,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2014,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2015,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2016,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2017,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2018,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2019,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2020,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2021,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2022,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,GBR,United Kingdom,2023,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2000,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2001,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2002,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2003,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2004,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2005,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2006,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2007,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2008,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2009,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2010,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2011,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2012,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2013,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2014,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2015,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2016,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2017,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2018,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2019,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2020,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2021,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2022,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,HIC,High income,2023,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2000,both,43.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2001,both,40.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2002,both,38.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2003,both,37.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2004,both,34.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2005,both,33.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2006,both,32.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2007,both,31.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2008,both,30.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2009,both,28.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2010,both,27.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2011,both,26.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2012,both,25.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2013,both,24.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2014,both,23.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2015,both,22.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2016,both,21.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2017,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2018,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2019,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2020,both,34.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2021,both,51.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2022,both,21.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRN,"Iran, Islamic Rep.",2023,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2000,both,146.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2001,both,137.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2002,both,128.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2003,both,125.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2004,both,122.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2005,both,118.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2006,both,120.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2007,both,117.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2008,both,109.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2009,both,107.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2010,both,107.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2011,both,105.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2012,both,100.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2013,both,96.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2014,both,90.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2015,both,86.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2016,both,87.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2017,both,81.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2018,both,76.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2019,both,74.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2020,both,63.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2021,both,77.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2022,both,59.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,IRQ,Iraq,2023,both,66.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2000,both,61.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2001,both,60.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2002,both,58.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2003,both,56.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2004,both,54.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2005,both,53.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2006,both,49.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2007,both,50.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2008,both,50.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2009,both,49.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2010,both,48.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2011,both,47.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2012,both,47.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2013,both,44.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2014,both,43.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2015,both,41.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2016,both,40.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2017,both,38.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2018,both,36.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2019,both,35.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2020,both,41.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2021,both,79.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2022,both,35.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JOR,Jordan,2023,both,31.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2000,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2001,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2002,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2003,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2004,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2005,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2006,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2007,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2008,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2009,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2010,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2011,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2012,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2013,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2014,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2015,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2016,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2017,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2018,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2019,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2020,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2021,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2022,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,JPN,Japan,2023,both,3.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2000,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2001,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2002,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2003,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2004,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2005,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2006,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2007,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2008,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2009,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2010,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2011,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2012,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2013,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2014,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2015,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2016,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2017,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2018,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2019,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2020,both,33.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2021,both,75.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2022,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,KWT,Kuwait,2023,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2000,both,24.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2001,both,22.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2002,both,21.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2003,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2004,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2005,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2006,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2007,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2008,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2009,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2010,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2011,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2012,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2013,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2014,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2015,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2016,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2017,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2018,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2019,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2020,both,27.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2021,both,54.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2022,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,LBN,Lebanon,2023,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2000,both,271.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2001,both,254.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2002,both,238.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2003,both,224.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2004,both,213.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2005,both,196.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2006,both,182.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2007,both,169.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2008,both,158.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2009,both,148.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2010,both,140.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2011,both,130.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2012,both,121.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2013,both,113.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2014,both,106.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2015,both,100.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2016,both,94.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2017,both,88.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2018,both,83.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2019,both,79.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2020,both,81.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2021,both,92.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2022,both,71.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MAR,Morocco,2023,both,70.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2000,both,37.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2001,both,36.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2002,both,34.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2003,both,34.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2004,both,33.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2005,both,31.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2006,both,30.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2007,both,30.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2008,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2009,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2010,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2011,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2012,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2013,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2014,both,30.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2015,both,30.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2016,both,30.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2017,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2018,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2019,both,28.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2020,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2021,both,52.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2022,both,38.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,MYS,Malaysia,2023,both,26.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2000,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2001,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2002,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2003,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2004,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2005,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2006,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2007,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2008,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2009,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2010,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2011,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2012,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2013,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2014,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2015,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2016,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2017,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2018,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2019,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2020,both,32.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2021,both,74.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2022,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,OMN,Oman,2023,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2000,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2001,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2002,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2003,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2004,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2005,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2006,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2007,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2008,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2009,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2010,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2011,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2012,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2013,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2014,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2015,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2016,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2017,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2018,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2019,both,5.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2020,both,6.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2021,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2022,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,QAT,Qatar,2023,both,4.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2000,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2001,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2002,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2003,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2004,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2005,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2006,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2007,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2008,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2009,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2010,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2011,both,10.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2012,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2013,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2014,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2015,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2016,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2017,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2018,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2019,both,8.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2020,both,11.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2021,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2022,both,9.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,SAU,Saudi Arabia,2023,both,7.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2000,both,56.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2001,both,55.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2002,both,53.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2003,both,52.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2004,both,50.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2005,both,49.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2006,both,48.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2007,both,46.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2008,both,45.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2009,both,44.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2010,both,44.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2011,both,44.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2012,both,43.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2013,both,43.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2014,both,42.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2015,both,40.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2016,both,39.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2017,both,38.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2018,both,38.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2019,both,37.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2020,both,40.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2021,both,65.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2022,both,38.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUN,Tunisia,2023,both,36.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2000,both,32.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2001,both,31.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2002,both,30.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2003,both,29.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2004,both,28.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2005,both,27.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2006,both,26.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2007,both,25.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2008,both,24.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2009,both,23.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2010,both,23.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2011,both,23.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2012,both,21.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2013,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2014,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2015,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2016,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2017,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2018,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2019,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2020,both,19.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2021,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2022,both,21.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,TUR,Turkiye,2023,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2000,both,97.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2001,both,94.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2002,both,91.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2003,both,90.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2004,both,90.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2005,both,87.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2006,both,86.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2007,both,83.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2008,both,82.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2009,both,78.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2010,both,76.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2011,both,73.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2012,both,69.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2013,both,66.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2014,both,63.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2015,both,61.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2016,both,58.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2017,both,55.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2018,both,56.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2019,both,55.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2020,both,67.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2021,both,93.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2022,both,66.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,UMC,Upper middle income,2023,both,57.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2000,both,12.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2001,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2002,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2003,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2004,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2005,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2006,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2007,both,13.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2008,both,14.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2009,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2010,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2011,both,15.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2012,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2013,both,16.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2014,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2015,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2016,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2017,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2018,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2019,both,18.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2020,both,22.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2021,both,31.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2022,both,20.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,USA,United States,2023,both,17.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2000,both,328.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2001,both,321.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2002,both,311.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2003,both,301.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2004,both,291.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2005,both,283.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2006,both,276.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2007,both,269.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2008,both,264.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2009,both,258.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2010,both,253.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2011,both,247.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2012,both,239.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2013,both,235.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2014,both,231.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2015,both,228.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2016,both,220.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2017,both,215.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2018,both,211.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2019,both,207.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2020,both,211.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2021,both,242.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2022,both,203.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,WLD,World,2023,both,197.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2000,both,241.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2001,both,231.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2002,both,218.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2003,both,205.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2004,both,194.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2005,both,181.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2006,both,171.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2007,both,161.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2008,both,153.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2009,both,149.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2010,both,144.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2011,both,140.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2012,both,137.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2013,both,135.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2014,both,134.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2015,both,135.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2016,both,134.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2017,both,142.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2018,both,134.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2019,both,131.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2020,both,135.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2021,both,156.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2022,both,125.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
+maternal_mortality,world_bank,SH.STA.MMRT,YEM,"Yemen, Rep.",2023,both,118.0,,,"per 100,000 live births",2026-12-11T17:51:43Z
