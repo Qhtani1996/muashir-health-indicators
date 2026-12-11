@@ -1,0 +1,575 @@
+indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2000,both,3.94168493226604,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2001,both,4.22190895554047,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2002,both,4.20069318198424,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2003,both,3.99548079029995,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2004,both,3.7307018776003,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2005,both,3.44633698866979,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2006,both,3.4280873604394,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2007,both,3.53654789560243,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2008,both,3.37689475245828,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2009,both,4.30434512450331,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2010,both,3.89784073269192,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2011,both,3.81100934787733,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2012,both,3.90798411215441,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2013,both,4.16615940997274,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2014,both,4.50346171584294,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2015,both,5.01268980779963,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2016,both,5.28754747977113,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2017,both,5.16279232756299,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2018,both,4.87070558790054,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2019,both,4.94577726319513,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2020,both,5.72107292849239,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2021,both,5.26248759924123,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2022,both,4.6691857013873,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARB,Arab World,2023,both,5.16576491698387,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2000,both,2.39504457,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2001,both,2.48436403,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2002,both,2.71770859,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2003,both,2.64634395,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2004,both,2.46225643,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2005,both,2.3202107,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2006,both,2.3254137,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2007,both,2.56602693,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2008,both,2.92857623,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2009,both,4.05000162,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2010,both,3.74433136,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2011,both,3.56666398,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2012,both,3.33596373,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2013,both,3.50222182,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2014,both,3.53405499,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2015,both,3.46609354,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2016,both,3.89580107,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2017,both,4.00854969,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2018,both,4.09854221,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2019,both,4.40291262,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2020,both,5.82477045,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2021,both,5.30494308,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2022,both,4.56536388,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,ARE,United Arab Emirates,2023,both,4.97095108,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2000,both,3.20020556,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2001,both,3.3434751,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2002,both,3.52897096,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2003,both,3.72810912,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2004,both,3.35499287,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2005,both,3.12594414,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2006,both,2.98138189,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2007,both,3.16071057,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2008,both,3.07321215,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2009,both,4.15054226,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2010,both,3.92259479,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2011,both,3.7181015,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2012,both,3.95061135,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2013,both,4.14491081,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2014,both,4.2369051,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2015,both,4.75126362,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2016,both,4.62360859,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2017,both,4.30236721,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2018,both,3.94324946,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2019,both,3.78430986,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2020,both,4.55685711,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2021,both,4.32771444,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2022,both,3.89098358,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,BHR,Bahrain,2023,both,3.99562383,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2000,both,3.21485448,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2001,both,3.53628588,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2002,both,3.44169641,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2003,both,3.32569361,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2004,both,3.29030514,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2005,both,3.1188612,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2006,both,3.18999887,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2007,both,3.62011433,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2008,both,3.98331022,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2009,both,4.89210796,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2010,both,4.64001417,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2011,both,4.82567501,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2012,both,5.63658524,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2013,both,5.64541769,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2014,both,6.01484108,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2015,both,6.33435678,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2016,both,6.00080872,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2017,both,5.9484539,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2018,both,5.9323926,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2019,both,5.41732121,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2020,both,5.63830757,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2021,both,5.02188873,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2022,both,3.63464284,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,DZA,Algeria,2023,both,4.35082531,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2000,both,4.92244291,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2001,both,5.40030336,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2002,both,5.5107379,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2003,both,5.2242527,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2004,both,4.85732365,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2005,both,4.92229176,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2006,both,4.84190083,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2007,both,4.44493246,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2008,both,4.46634817,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2009,both,4.37870932,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2010,both,4.15319157,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2011,both,4.35707569,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2012,both,4.45891809,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2013,both,4.6710043,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2014,both,4.77415323,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2015,both,5.06153202,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2016,both,5.07462406,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2017,both,5.34661913,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2018,both,4.74892998,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2019,both,4.5994668,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2020,both,4.15384626,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2021,both,4.60955143,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2022,both,4.72362804,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,EGY,"Egypt, Arab Rep.",2023,both,4.88449335,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2000,both,7.14559078,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2001,both,7.43276882,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2002,both,7.85946798,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2003,both,8.05214596,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2004,both,8.32219028,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2005,both,8.38108349,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2006,both,8.53970814,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2007,both,8.76035309,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2008,both,9.03295708,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2009,both,9.83944035,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2010,both,9.78799534,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2011,both,9.79682636,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2012,both,9.89332199,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2013,both,9.99087143,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2014,both,9.97686195,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2015,both,9.94044876,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2016,both,9.87085724,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2017,both,9.70468903,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2018,both,9.79496574,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2019,both,9.97954082,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2020,both,12.10388088,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2021,both,12.08347321,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2022,both,11.09679794,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2023,both,10.99128914,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,GBR,United Kingdom,2024,both,11.133358,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2000,both,9.34521106919875,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2001,both,9.81638224029344,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2002,both,10.2424787532957,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2003,both,10.4057550803766,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2004,both,10.3262123369465,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2005,both,10.3433244324205,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2006,both,10.3646815753186,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2007,both,10.3126291946435,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2008,both,10.4337022587102,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2009,both,11.4205623145472,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2010,both,11.2716933458789,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2011,both,11.2225382579136,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2012,both,11.3356097862024,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2013,both,11.3372978700475,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2014,both,11.5370992796088,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2015,both,11.9835677648013,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2016,both,12.1464340437715,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2017,both,12.0573603254639,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2018,both,11.9733880524105,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2019,both,12.1635303867058,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2020,both,13.6298864951756,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2021,both,13.0944002745069,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2022,both,12.5509007800305,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,HIC,High income,2023,both,12.5381196027244,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2000,both,4.72250843,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2001,both,5.16087341,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2002,both,4.65182209,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2003,both,4.95589161,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2004,both,5.12801409,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2005,both,5.29996157,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2006,both,5.15990877,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2007,both,4.91188192,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2008,both,5.03990459,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2009,both,6.11493444,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2010,both,6.29153061,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2011,both,6.09787989,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2012,both,6.12235355,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2013,both,5.73697805,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2014,both,6.81539536,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2015,both,8.38232708,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2016,both,7.80285025,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2017,both,7.71801233,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2018,both,6.63571692,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2019,both,6.23426771,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2020,both,4.96098137,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2021,both,4.85886621,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2022,both,5.62794113,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRN,"Iran, Islamic Rep.",2023,both,6.02542305,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2003,both,2.99693608,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2004,both,3.90128636,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2005,both,3.01704645,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2006,both,2.49370432,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2007,both,3.2148056,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2008,both,3.06604242,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2009,both,3.77203989,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2010,both,3.23955345,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2011,both,2.80316377,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2012,both,2.69365859,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2013,both,2.80868459,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2014,both,2.78786659,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2015,both,3.15587044,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2016,both,4.57253027,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2017,both,4.08944416,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2018,both,4.07600641,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2019,both,4.207232,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2020,both,5.72766161,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2021,both,5.14179993,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2022,both,4.33226347,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,IRQ,Iraq,2023,both,5.53275251,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2000,both,9.34367943,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2001,both,9.57236385,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2002,both,9.2786417,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2003,both,8.78901005,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2004,both,8.74670506,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2005,both,8.49441624,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2006,both,7.67925692,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2007,both,7.90982628,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2008,both,8.48880577,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2009,both,9.22396946,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2010,both,8.17025661,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2011,both,8.14807701,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2012,both,7.81799555,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2013,both,7.16592407,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2014,both,7.20892906,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2015,both,7.4609561,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2016,both,6.97644138,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2017,both,7.10953665,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2018,both,6.98295021,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2019,both,7.07244635,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2020,both,7.54554749,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2021,both,7.69733906,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2022,both,7.73623276,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JOR,Jordan,2023,both,7.66000605,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2000,both,7.03456163,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2001,both,7.23947906,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2002,both,7.35235405,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2003,both,7.48654842,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2004,both,7.53518438,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2005,both,7.65818596,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2006,both,7.68688869,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2007,both,7.77935696,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2008,both,8.08909321,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2009,both,8.9587822,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2010,both,9.0630064,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2011,both,10.48780155,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2012,both,10.67169094,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2013,both,10.67438698,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2014,both,10.7290144,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2015,both,10.74969959,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2016,both,10.65891552,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2017,both,10.65627098,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2018,both,10.73988247,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2019,both,10.96998405,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2020,both,11.44974613,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2021,both,12.08108234,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2022,both,12.32275677,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,JPN,Japan,2023,both,10.73979473,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2000,both,2.20362997,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2001,both,3.18719625,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2002,both,3.12441754,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2003,both,2.76042604,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2004,both,2.35702467,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2005,both,2.013309,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2006,both,1.8213098,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2007,both,1.92673647,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2008,both,1.92400301,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2009,both,2.70638776,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2010,both,2.67879915,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2011,both,2.33303547,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2012,both,2.33311439,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2013,both,2.48789287,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2014,both,2.9159987,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2015,both,4.21497965,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2016,both,4.73096323,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2017,both,4.65326786,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2018,both,5.17201853,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2019,both,5.18200397,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2020,both,6.11295223,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2021,both,5.37273169,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2022,both,4.20024538,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,KWT,Kuwait,2023,both,4.96311998,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2000,both,10.82951355,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2001,both,10.56254768,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2002,both,9.28233719,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2003,both,8.67109871,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2004,both,7.99923086,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2005,both,7.54867649,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2006,both,8.66057873,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2007,both,8.55984211,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2008,both,7.81751728,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2009,both,7.0073576,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2010,both,7.43864489,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2011,both,8.17744446,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2012,both,7.00420094,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2013,both,7.06742191,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2014,both,7.52191401,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2015,both,7.41596651,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2016,both,7.92344952,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2017,both,7.80357552,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2018,both,8.07031727,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2019,both,8.68533897,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2020,both,7.48221779,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2021,both,4.40006208,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2022,both,4.91255951,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,LBN,Lebanon,2023,both,5.57497263,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2000,both,3.69304585,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2001,both,3.81601191,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2002,both,4.06117535,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2003,both,4.08037519,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2004,both,4.23211098,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2005,both,4.37350655,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2006,both,4.56586647,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2007,both,4.80759001,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2008,both,4.83789158,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2009,both,5.27312183,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2010,both,5.41861057,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2011,both,5.37019396,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2012,both,5.39619017,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2013,both,5.25540543,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2014,both,5.41626596,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2015,both,5.10435581,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2016,both,5.09203386,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2017,both,4.98920393,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2018,both,4.94516659,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2019,both,5.020401,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2020,both,5.78939486,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2021,both,5.45314503,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2022,both,5.75281,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MAR,Morocco,2023,both,6.06396198,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2000,both,2.51463366,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2001,both,2.6753974,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2002,both,2.66876554,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2003,both,2.92417073,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2004,both,2.86016941,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2005,both,2.78692698,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2006,both,3.10897732,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2007,both,3.07041144,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2008,both,3.00692558,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2009,both,3.2610569,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2010,both,3.16474271,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2011,both,3.31451917,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2012,both,3.45786357,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2013,both,3.51276922,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2014,both,3.71036959,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2015,both,3.82201481,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2016,both,3.70085335,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2017,both,3.71472311,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2018,both,3.75944281,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2019,both,3.83991051,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2020,both,4.08254337,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2021,both,4.37438345,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2022,both,3.90037823,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,MYS,Malaysia,2023,both,3.95760036,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2000,both,2.68485427,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2001,both,2.70073724,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2002,both,2.77737164,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2003,both,2.77524447,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2004,both,2.59660101,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2005,both,2.26479053,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2006,both,2.01985121,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2007,both,2.11371112,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2008,both,1.75567567,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2009,both,2.4694581,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2010,both,2.47588587,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2011,both,2.23611403,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2012,both,2.27702832,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2013,both,2.5054009,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2014,both,3.13740134,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2015,both,4.07826233,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2016,both,4.17580843,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2017,both,3.95418668,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2018,both,3.21469474,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2019,both,3.80648994,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2020,both,5.11922932,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2021,both,4.34468651,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2022,both,3.06614041,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,OMN,Oman,2023,both,3.49047446,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2000,both,1.97258496,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2001,both,2.3197093,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2002,both,2.46044064,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2003,both,3.50257182,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2004,both,3.18311739,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2005,both,2.56300044,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2006,both,2.288064,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2007,both,2.07008052,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2008,both,1.63775349,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2009,both,2.38356304,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2010,both,1.87017763,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2011,both,1.599962,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2012,both,1.74822152,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2013,both,2.07620168,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2014,both,2.42293572,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2015,both,3.63581347,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2016,both,3.54971433,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2017,both,3.21237087,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2018,both,2.96176219,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2019,both,3.18468714,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2020,both,3.81872201,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2021,both,2.8927927,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2022,both,2.18613315,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,QAT,Qatar,2023,both,2.52358818,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2000,both,4.2115941,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2001,both,4.46173573,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2002,both,4.2493763,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2003,both,3.97909737,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2004,both,3.58400965,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2005,both,3.4186728,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2006,both,3.61922002,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2007,both,3.56229162,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2008,both,2.97100711,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2009,both,4.29042768,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2010,both,3.64786148,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2011,both,3.68218255,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2012,both,3.98779845,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2013,both,4.42293596,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2014,both,5.15800905,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2015,both,5.8620224,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2016,both,6.24142838,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2017,both,6.03126049,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2018,both,5.34063101,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2019,both,5.46743011,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2020,both,6.64630127,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2021,both,5.93033648,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2022,both,5.31400585,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,SAU,Saudi Arabia,2023,both,5.68722248,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2000,both,4.81271935,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2001,both,4.86132765,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2002,both,5.12036419,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2003,both,5.20888519,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2004,both,5.19890785,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2005,both,5.14555788,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2006,both,5.13109922,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2007,both,5.17542839,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2008,both,5.1644063,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2009,both,5.40595293,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2010,both,5.60950756,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2011,both,6.12299299,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2012,both,6.28984737,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2013,both,6.51394987,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2014,both,6.45006084,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2015,both,6.21339941,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2016,both,6.24778175,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2017,both,6.18557453,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2018,both,5.9375186,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2019,both,6.02461243,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2020,both,7.05612612,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2021,both,7.34183979,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2022,both,7.51270723,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUN,Tunisia,2023,both,7.98537874,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2000,both,4.59957218,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2001,both,4.88784933,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2002,both,5.06227875,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2003,both,5.01427698,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2004,both,4.9096446,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2005,both,4.89389706,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2006,both,5.14591694,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2007,both,5.23760796,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2008,both,5.21761751,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2009,both,5.49438715,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2010,both,5.02053452,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2011,both,4.6530509,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2012,both,4.44444656,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2013,both,4.37099934,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2014,both,4.32517862,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2015,both,4.11690426,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2016,both,4.28469229,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2017,both,4.17974997,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2018,both,4.12101603,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2019,both,4.35954332,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2020,both,4.61640215,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2021,both,4.56065559,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2022,both,3.70338893,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,TUR,Turkiye,2023,both,4.27524424,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2000,both,5.19902208339959,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2001,both,5.16682764081552,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2002,both,5.01431550744449,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2003,both,5.11080755643392,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2004,both,5.09421556558614,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2005,both,5.12970135174107,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2006,both,5.05818783738208,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2007,both,4.98504284543788,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2008,both,5.00398186740559,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2009,both,5.39620236757125,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2010,both,5.23236913570303,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2011,both,5.21143655360603,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2012,both,5.24703247945604,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2013,both,5.29659210643022,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2014,both,5.36406257742792,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2015,both,5.48299870915982,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2016,both,5.50339135013004,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2017,both,5.57972222307067,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2018,both,5.51345732628541,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2019,both,5.60816286910953,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2020,both,5.8494453074072,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2021,both,5.71249292992225,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2022,both,5.95034133181565,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,UMC,Upper middle income,2023,both,6.0413492945925,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2000,both,12.49002075,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2001,both,13.16817093,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2002,both,13.99535275,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2003,both,14.50557518,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2004,both,14.55123138,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2005,both,14.57946205,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2006,both,14.70878792,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2007,both,14.91832542,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2008,both,15.20723629,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2009,both,16.20067596,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2010,both,16.19722366,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2011,both,16.14000511,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2012,both,16.11975479,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2013,both,15.95227051,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2014,both,16.1415844,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2015,both,16.40155411,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2016,both,16.69203949,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2017,both,16.63827515,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2018,both,16.51312637,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2019,both,16.54486084,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2020,both,18.51597404,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2021,both,17.35207748,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2022,both,16.52875137,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,USA,United States,2023,both,16.69414902,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2000,both,8.60047796448668,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2001,both,8.98669805661323,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2002,both,9.33304326263169,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2003,both,9.48254660035279,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2004,both,9.37456805162795,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2005,both,9.30493157332253,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2006,both,9.21922617412957,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2007,both,9.05877007772008,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2008,both,9.05444921266242,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2009,both,9.78720427630433,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2010,both,9.45322811532614,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2011,both,9.31161104990118,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2012,both,9.32361659254147,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2013,both,9.29032296221062,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2014,both,9.39433129675668,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2015,both,9.66498309470511,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2016,both,9.78596013948253,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2017,both,9.66567188284731,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2018,both,9.57530680594516,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2019,both,9.69075766722247,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2020,both,10.7456485237635,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2021,both,10.2930274941778,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2022,both,10.00575627569,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,WLD,World,2023,both,10.0604465994699,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2000,both,4.66606569,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2001,both,4.94514799,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2002,both,4.83237982,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2003,both,5.75758314,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2004,both,5.5144043,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2005,both,5.20585251,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2006,both,5.52930164,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2007,both,5.82077599,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2008,both,5.76191616,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2009,both,5.98619986,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2010,both,5.15932894,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2011,both,4.7695322,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2012,both,5.19593525,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2013,both,4.96083164,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2014,both,5.8377471,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2015,both,6.49017286,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2016,both,7.71249437,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2017,both,8.14723873,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2018,both,9.08948231,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2019,both,10.97374439,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2020,both,11.6478138,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2021,both,9.44125366,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2022,both,8.81763458,,,% of GDP,2026-12-11T19:40:54Z
+health_spending,world_bank,SH.XPD.CHEX.GD.ZS,YEM,"Yemen, Rep.",2023,both,9.69559193,,,% of GDP,2026-12-11T19:40:54Z

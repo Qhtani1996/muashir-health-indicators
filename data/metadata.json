@@ -1,6 +1,7 @@
 {
-  "built_at": "2026-12-11T17:51:43Z",
-  "rows": 17152,
+  "built_at": "2026-12-11T19:40:54Z",
+  "rows": 24382,
+  "failed_calls": [],
   "indicators": {
     "life_expectancy": {
       "name": "Life expectancy at birth",
@@ -41,6 +42,38 @@
     "crude_death_rate": {
       "name": "Crude death rate",
       "unit": "per 1,000 people"
+    },
+    "suicide_rate": {
+      "name": "Suicide mortality rate",
+      "unit": "per 100,000 population"
+    },
+    "road_traffic_deaths": {
+      "name": "Road traffic death rate",
+      "unit": "per 100,000 population"
+    },
+    "uhc_index": {
+      "name": "UHC service coverage index",
+      "unit": "index (0-100)"
+    },
+    "physicians_density": {
+      "name": "Medical doctors per 10,000 population",
+      "unit": "per 10,000 population"
+    },
+    "hospital_beds": {
+      "name": "Hospital beds per 1,000 people",
+      "unit": "per 1,000 people"
+    },
+    "health_spending": {
+      "name": "Current health expenditure (% of GDP)",
+      "unit": "% of GDP"
+    },
+    "measles_immunization": {
+      "name": "Measles immunisation (% of children 12-23 months)",
+      "unit": "% of children"
+    },
+    "skilled_birth_attendance": {
+      "name": "Births attended by skilled health personnel",
+      "unit": "% of births"
     }
   }
 }

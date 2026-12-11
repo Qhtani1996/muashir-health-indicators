@@ -1,601 +1,601 @@
 indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2000,both,6.46117283219359,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2001,both,6.33999207742352,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2002,both,6.23623810860253,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2003,both,6.25136743006813,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2004,both,6.2671226451883,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2005,both,6.18231788831916,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2006,both,6.02956905700487,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2007,both,5.90976809563247,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2008,both,5.7919046841356,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2009,both,5.64947352731116,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2010,both,5.68661995464932,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2011,both,6.19255854640541,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2012,both,5.72895771797623,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2013,both,5.59650495446039,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2014,both,5.49346165918509,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2015,both,5.48082717395682,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2016,both,5.4088022918749,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2017,both,5.39805245312802,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2018,both,5.28924539210564,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2019,both,5.15505260686536,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2020,both,5.72358247086361,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2021,both,5.90470479510732,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2022,both,5.19978525681961,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2023,both,5.04104897342606,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2024,both,5.01811300404087,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2000,both,2.004,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2001,both,1.801,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2002,both,1.646,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2003,both,1.546,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2004,both,1.49,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2005,both,1.471,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2006,both,1.444,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2007,both,1.34,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2008,both,1.205,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2009,both,1.165,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2010,both,1.073,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2011,both,1.027,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2012,both,1.033,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2013,both,1.033,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2014,both,1.014,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2015,both,1.021,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2016,both,1.007,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2017,both,0.97,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2018,both,0.957,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2019,both,0.958,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2020,both,1.118,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2021,both,1.258,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2022,both,1.18,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2023,both,0.932,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2024,both,0.972,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2000,both,2.646,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2001,both,2.528,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2002,both,2.434,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2003,both,2.37,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2004,both,2.313,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2005,both,2.258,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2006,both,2.203,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2007,both,2.151,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2008,both,2.103,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2009,both,2.058,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2010,both,2.077,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2011,both,2.061,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2012,both,2.022,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2013,both,1.984,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2014,both,2.065,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2015,both,2.084,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2016,both,1.983,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2017,both,1.987,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2018,both,2.035,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2019,both,2.104,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2020,both,2.586,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2021,both,2.804,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2022,both,2.094,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2023,both,2.089,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2024,both,2.21,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2000,both,5.109,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2001,both,5.022,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2002,both,4.88,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2003,both,4.874,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2004,both,4.744,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2005,both,4.731,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2006,both,4.724,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2007,both,4.733,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2008,both,4.72,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2009,both,4.705,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2010,both,4.678,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2011,both,4.658,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2012,both,4.654,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2013,both,4.641,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2014,both,4.646,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2015,both,4.645,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2016,both,4.647,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2017,both,4.66,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2018,both,4.667,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2019,both,4.681,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2020,both,5.988,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2021,both,4.96,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2022,both,4.602,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2023,both,4.641,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2024,both,4.618,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2000,both,6.319,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2001,both,6.235,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2002,both,6.175,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2003,both,6.131,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2004,both,6.101,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2005,both,6.09,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2006,both,6.086,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2007,both,6.092,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2008,both,6.095,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2009,both,6.088,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2010,both,6.076,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2011,both,6.049,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2012,both,5.999,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2013,both,5.966,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2014,both,5.879,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2015,both,5.818,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2016,both,5.707,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2017,both,5.628,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2018,both,5.533,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2019,both,5.477,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2020,both,6.407,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2021,both,7.036,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2022,both,5.675,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2023,both,5.461,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2024,both,5.506,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2000,both,10.3,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2001,both,10.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2002,both,10.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2003,both,10.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2004,both,9.7,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2005,both,9.6,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2006,both,9.4,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2007,both,9.4,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2008,both,9.4,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2009,both,9.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2010,both,8.9,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2011,both,8.7,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2012,both,8.9,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2013,both,9.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2014,both,8.8,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2015,both,9.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2016,both,9.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2017,both,9.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2018,both,9.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2019,both,9.019,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2020,both,10.268,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2021,both,9.784,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2022,both,9.512,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2023,both,9.518,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2024,both,9.701,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2000,both,9.32527412674767,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2001,both,9.29294126185117,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2002,both,9.39034963003755,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2003,both,9.45784170672627,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2004,both,9.17296445733315,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2005,both,9.30754520776166,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2006,both,9.05259469581655,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2007,both,9.01664920838938,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2008,both,9.06705450140668,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2009,both,8.94074546379976,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2010,both,9.00382144947827,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2011,both,8.96040538207408,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2012,both,9.04543321665977,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2013,both,9.01936405908341,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2014,both,8.97729814345606,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2015,both,9.22049100687403,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2016,both,9.15846048801547,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2017,both,9.2641366028313,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2018,both,9.32651385750719,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2019,both,9.28581521752896,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2020,both,10.3756941021588,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2021,both,10.8004844635597,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2022,both,10.3106644382088,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2023,both,9.76151505269229,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2024,both,9.70903173460742,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2000,both,4.957,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2001,both,4.91,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2002,both,4.887,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2003,both,5.225,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2004,both,4.772,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2005,both,4.728,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2006,both,4.673,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2007,both,4.649,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2008,both,4.634,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2009,both,4.623,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2010,both,4.613,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2011,both,4.61,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2012,both,4.609,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2013,both,4.609,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2014,both,4.613,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2015,both,4.617,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2016,both,4.625,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2017,both,4.631,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2018,both,4.645,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2019,both,4.659,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2020,both,6.439,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2021,both,6.387,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2022,both,4.897,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2023,both,4.672,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2024,both,4.754,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2000,both,6.801,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2001,both,6.588,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2002,both,6.359,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2003,both,6.685,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2004,both,6.729,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2005,both,6.606,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2006,both,7.101,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2007,both,6.885,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2008,both,5.953,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2009,both,5.48,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2010,both,5.409,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2011,both,5.299,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2012,both,5.12,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2013,both,5.059,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2014,both,4.855,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2015,both,4.737,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2016,both,5.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2017,both,4.802,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2018,both,4.361,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2019,both,4.36,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2020,both,4.997,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2021,both,4.579,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2022,both,4.164,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2023,both,4.132,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2024,both,4.166,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2000,both,3.731,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2001,both,3.702,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2002,both,3.684,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2003,both,3.667,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2004,both,3.644,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2005,both,3.636,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2006,both,3.486,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2007,both,3.644,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2008,both,3.664,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2009,both,3.693,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2010,both,3.711,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2011,both,3.726,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2012,both,3.772,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2013,both,3.595,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2014,both,3.376,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2015,both,3.171,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2016,both,3.172,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2017,both,3.098,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2018,both,3.051,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2019,both,3.033,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2020,both,3.49,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2021,both,4.068,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2022,both,3.163,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2023,both,3.049,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2024,both,3.121,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2000,both,7.7,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2001,both,7.7,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2002,both,7.8,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2003,both,8.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2004,both,8.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2005,both,8.6,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2006,both,8.6,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2007,both,8.8,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2008,both,9.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2009,both,9.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2010,both,9.5,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2011,both,9.9,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2012,both,10.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2013,both,10.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2014,both,10.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2015,both,10.3,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2016,both,10.5,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2017,both,10.8,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2018,both,11.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2019,both,11.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2020,both,11.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2021,both,11.7,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2022,both,12.9,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2023,both,13.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2024,both,13.3,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2000,both,2.023,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2001,both,2.025,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2002,both,2.034,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2003,both,2.055,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2004,both,2.087,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2005,both,2.088,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2006,both,2.08,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2007,both,2.067,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2008,both,2.039,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2009,both,1.999,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2010,both,1.944,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2011,both,1.864,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2012,both,1.818,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2013,both,1.804,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2014,both,1.798,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2015,both,1.797,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2016,both,1.826,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2017,both,1.861,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2018,both,1.903,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2019,both,1.64463780206516,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2020,both,2.35541151840582,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2021,both,2.59,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2022,both,1.75198239171633,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2023,both,1.53211676064858,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2024,both,1.52,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2000,both,4.527,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2001,both,4.436,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2002,both,4.348,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2003,both,4.262,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2004,both,4.198,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2005,both,4.158,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2006,both,4.393,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2007,both,4.121,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2008,both,4.163,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2009,both,4.168,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2010,both,4.203,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2011,both,4.213,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2012,both,4.208,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2013,both,4.049,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2014,both,4.272,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2015,both,4.509,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2016,both,4.718,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2017,both,4.984,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2018,both,5.195,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2019,both,5.458,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2020,both,6.407,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2021,both,8.421,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2022,both,5.769,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2023,both,5.962,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2024,both,6.035,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2000,both,6.458,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2001,both,6.379,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2002,both,6.32,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2003,both,6.282,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2004,both,6.27,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2005,both,6.195,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2006,both,6.155,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2007,both,6.097,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2008,both,6.047,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2009,both,6.01,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2010,both,5.984,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2011,both,5.91,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2012,both,5.847,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2013,both,5.771,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2014,both,5.716,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2015,both,5.686,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2016,both,5.672,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2017,both,5.63,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2018,both,5.616,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2019,both,5.629,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2020,both,6.479,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2021,both,6.422,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2022,both,5.572,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2023,both,5.638,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2024,both,5.726,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2000,both,4.431,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2001,both,4.359,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2002,both,4.278,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2003,both,4.257,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2004,both,4.225,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2005,both,4.187,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2006,both,4.165,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2007,both,4.175,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2008,both,4.212,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2009,both,4.271,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2010,both,4.334,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2011,both,4.401,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2012,both,4.478,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2013,both,4.607,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2014,both,4.749,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2015,both,4.864,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2016,both,4.915,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2017,both,4.931,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2018,both,4.946,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2019,both,4.98,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2020,both,5.034,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2021,both,6.201,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2022,both,5.547,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2023,both,5.158,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2024,both,5.273,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2000,both,3.155,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2001,both,3.062,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2002,both,2.98,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2003,both,2.909,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2004,both,2.802,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2005,both,2.766,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2006,both,2.727,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2007,both,2.709,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2008,both,2.621,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2009,both,2.549,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2010,both,2.456,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2011,both,2.182,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2012,both,2.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2013,both,2.192,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2014,both,2.113,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2015,both,2.057,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2016,both,2.017,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2017,both,1.993,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2018,both,1.992,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2019,both,2.001,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2020,both,2.444,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2021,both,2.785,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2022,both,2.13,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2023,both,1.901,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2024,both,1.904,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2000,both,1.854,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2001,both,1.831,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2002,both,1.798,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2003,both,1.758,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2004,both,1.722,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2005,both,1.634,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2006,both,1.461,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2007,both,1.391,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2008,both,1.371,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2009,both,1.287,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2010,both,1.188,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2011,both,1.148,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2012,both,1.132,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2013,both,1.104,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2014,both,1.047,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2015,both,0.97,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2016,both,0.92,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2017,both,0.901,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2018,both,0.877,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2019,both,0.841,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2020,both,1.053,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2021,both,1.053,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2022,both,0.932,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2023,both,0.93,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2024,both,1.051,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2000,both,3.234,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2001,both,3.103,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2002,both,2.992,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2003,both,2.899,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2004,both,2.827,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2005,both,2.777,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2006,both,2.741,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2007,both,2.721,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2008,both,2.701,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2009,both,2.693,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2010,both,2.668,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2011,both,2.642,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2012,both,2.593,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2013,both,2.506,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2014,both,2.392,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2015,both,2.266,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2016,both,2.178,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2017,both,2.174,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2018,both,2.228,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2019,both,2.295,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2020,both,2.46,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2021,both,2.615,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2022,both,2.57,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2023,both,2.34,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2024,both,2.337,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2000,both,5.028,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2001,both,5.067,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2002,both,5.095,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2003,both,5.136,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2004,both,5.186,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2005,both,5.246,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2006,both,5.309,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2007,both,5.38,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2008,both,5.448,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2009,both,5.523,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2010,both,5.604,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2011,both,5.719,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2012,both,5.791,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2013,both,5.871,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2014,both,5.931,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2015,both,5.996,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2016,both,6.041,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2017,both,6.068,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2018,both,6.087,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2019,both,6.099,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2020,both,6.648,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2021,both,8.348,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2022,both,6.159,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2023,both,6.071,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2024,both,6.128,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2000,both,5.822,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2001,both,5.791,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2002,both,5.766,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2003,both,5.774,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2004,both,5.794,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2005,both,5.832,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2006,both,5.875,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2007,both,5.905,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2008,both,5.973,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2009,both,5.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2010,both,5.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2011,both,5.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2012,both,5.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2013,both,4.9,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2014,both,5.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2015,both,5.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2016,both,5.3,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2017,both,5.3,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2018,both,5.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2019,both,5.3,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2020,both,6.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2021,both,6.7,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2022,both,5.9,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2023,both,6.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2024,both,5.7,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2000,both,6.65303541099972,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2001,both,6.6357706933376,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2002,both,6.63028382309547,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2003,both,6.65007873485298,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2004,both,6.73553361004504,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2005,both,6.69662815774247,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2006,both,6.85198251717209,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2007,both,6.90268252773565,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2008,both,6.94013043772829,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2009,both,6.91420494881256,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2010,both,6.89160382207887,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2011,both,6.8835132100121,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2012,both,6.85365181382748,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2013,both,6.84225110573575,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2014,both,6.8335944639682,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2015,both,6.7993121074213,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2016,both,6.81359250769186,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2017,both,6.81134315181219,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2018,both,6.84159043955487,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2019,both,6.86948132842467,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2020,both,7.38418049229456,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2021,both,7.96196674604955,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2022,both,7.23730297073983,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2023,both,7.34340427379759,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2024,both,7.30665175809158,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2000,both,8.5,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2001,both,8.5,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2002,both,8.5,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2003,both,8.4,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2004,both,8.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2005,both,8.3,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2006,both,8.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2007,both,8.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2008,both,8.1,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2009,both,7.9,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2010,both,7.995,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2011,both,8.073,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2012,both,8.102,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2013,both,8.215,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2014,both,8.237,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2015,both,8.44,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2016,both,8.493,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2017,both,8.638,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2018,both,8.678,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2019,both,8.697,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2020,both,10.27,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2021,both,10.4,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2022,both,9.8,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2023,both,9.2,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2024,both,9.0,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2000,both,8.51155625493986,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2001,both,8.42822044229306,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2002,both,8.36112377457594,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2003,both,8.28914591000193,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2004,both,8.19365280168498,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2005,both,8.13871868031213,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2006,both,8.06363735436202,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2007,both,8.00540469125587,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2008,both,7.98417519737267,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2009,both,7.90098593890559,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2010,both,7.81971464630986,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2011,both,7.76162151146208,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2012,both,7.6891465005044,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2013,both,7.62677448242537,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2014,both,7.58282331702091,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2015,both,7.58281572695444,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2016,both,7.53742665553239,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2017,both,7.52649450759098,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2018,both,7.4939220648592,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2019,both,7.46946655243651,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2020,both,8.0128021370251,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2021,both,8.71376672373529,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2022,both,7.70966159942046,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2023,both,7.58905193782761,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2024,both,7.55065418868631,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2000,both,7.905,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2001,both,7.597,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2002,both,7.302,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2003,both,7.004,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2004,both,6.755,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2005,both,6.503,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2006,both,6.292,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2007,both,6.08,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2008,both,5.892,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2009,both,5.748,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2010,both,5.586,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2011,both,5.474,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2012,both,5.425,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2013,both,5.294,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2014,both,5.29,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2015,both,5.773,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2016,both,5.647,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2017,both,5.644,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2018,both,6.114,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2019,both,5.859,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2020,both,5.832,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2021,both,5.953,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2022,both,5.232,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2023,both,4.792,,,"per 1,000 people",2026-12-11T17:51:43Z
-crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2024,both,4.734,,,"per 1,000 people",2026-12-11T17:51:43Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2000,both,6.46117283219359,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2001,both,6.33999207742352,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2002,both,6.23623810860253,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2003,both,6.25136743006813,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2004,both,6.2671226451883,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2005,both,6.18231788831916,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2006,both,6.02956905700487,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2007,both,5.90976809563247,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2008,both,5.7919046841356,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2009,both,5.64947352731116,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2010,both,5.68661995464932,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2011,both,6.19255854640541,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2012,both,5.72895771797623,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2013,both,5.59650495446039,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2014,both,5.49346165918509,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2015,both,5.48082717395682,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2016,both,5.4088022918749,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2017,both,5.39805245312802,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2018,both,5.28924539210564,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2019,both,5.15505260686536,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2020,both,5.72358247086361,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2021,both,5.90470479510732,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2022,both,5.19978525681961,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2023,both,5.04104897342606,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARB,Arab World,2024,both,5.01811300404087,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2000,both,2.004,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2001,both,1.801,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2002,both,1.646,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2003,both,1.546,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2004,both,1.49,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2005,both,1.471,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2006,both,1.444,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2007,both,1.34,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2008,both,1.205,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2009,both,1.165,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2010,both,1.073,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2011,both,1.027,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2012,both,1.033,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2013,both,1.033,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2014,both,1.014,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2015,both,1.021,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2016,both,1.007,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2017,both,0.97,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2018,both,0.957,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2019,both,0.958,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2020,both,1.118,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2021,both,1.258,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2022,both,1.18,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2023,both,0.932,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,ARE,United Arab Emirates,2024,both,0.972,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2000,both,2.646,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2001,both,2.528,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2002,both,2.434,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2003,both,2.37,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2004,both,2.313,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2005,both,2.258,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2006,both,2.203,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2007,both,2.151,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2008,both,2.103,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2009,both,2.058,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2010,both,2.077,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2011,both,2.061,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2012,both,2.022,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2013,both,1.984,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2014,both,2.065,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2015,both,2.084,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2016,both,1.983,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2017,both,1.987,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2018,both,2.035,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2019,both,2.104,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2020,both,2.586,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2021,both,2.804,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2022,both,2.094,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2023,both,2.089,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,BHR,Bahrain,2024,both,2.21,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2000,both,5.109,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2001,both,5.022,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2002,both,4.88,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2003,both,4.874,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2004,both,4.744,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2005,both,4.731,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2006,both,4.724,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2007,both,4.733,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2008,both,4.72,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2009,both,4.705,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2010,both,4.678,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2011,both,4.658,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2012,both,4.654,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2013,both,4.641,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2014,both,4.646,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2015,both,4.645,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2016,both,4.647,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2017,both,4.66,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2018,both,4.667,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2019,both,4.681,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2020,both,5.988,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2021,both,4.96,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2022,both,4.602,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2023,both,4.641,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,DZA,Algeria,2024,both,4.618,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2000,both,6.319,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2001,both,6.235,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2002,both,6.175,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2003,both,6.131,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2004,both,6.101,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2005,both,6.09,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2006,both,6.086,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2007,both,6.092,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2008,both,6.095,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2009,both,6.088,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2010,both,6.076,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2011,both,6.049,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2012,both,5.999,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2013,both,5.966,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2014,both,5.879,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2015,both,5.818,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2016,both,5.707,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2017,both,5.628,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2018,both,5.533,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2019,both,5.477,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2020,both,6.407,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2021,both,7.036,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2022,both,5.675,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2023,both,5.461,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,EGY,"Egypt, Arab Rep.",2024,both,5.506,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2000,both,10.3,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2001,both,10.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2002,both,10.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2003,both,10.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2004,both,9.7,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2005,both,9.6,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2006,both,9.4,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2007,both,9.4,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2008,both,9.4,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2009,both,9.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2010,both,8.9,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2011,both,8.7,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2012,both,8.9,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2013,both,9.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2014,both,8.8,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2015,both,9.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2016,both,9.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2017,both,9.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2018,both,9.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2019,both,9.019,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2020,both,10.268,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2021,both,9.784,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2022,both,9.512,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2023,both,9.518,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,GBR,United Kingdom,2024,both,9.701,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2000,both,9.32527412674767,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2001,both,9.29294126185117,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2002,both,9.39034963003755,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2003,both,9.45784170672627,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2004,both,9.17296445733315,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2005,both,9.30754520776166,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2006,both,9.05259469581655,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2007,both,9.01664920838938,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2008,both,9.06705450140668,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2009,both,8.94074546379976,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2010,both,9.00382144947827,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2011,both,8.96040538207408,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2012,both,9.04543321665977,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2013,both,9.01936405908341,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2014,both,8.97729814345606,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2015,both,9.22049100687403,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2016,both,9.15846048801547,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2017,both,9.2641366028313,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2018,both,9.32651385750719,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2019,both,9.28581521752896,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2020,both,10.3756941021588,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2021,both,10.8004844635597,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2022,both,10.3106644382088,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2023,both,9.76151505269229,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,HIC,High income,2024,both,9.70903173460742,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2000,both,4.957,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2001,both,4.91,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2002,both,4.887,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2003,both,5.225,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2004,both,4.772,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2005,both,4.728,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2006,both,4.673,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2007,both,4.649,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2008,both,4.634,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2009,both,4.623,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2010,both,4.613,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2011,both,4.61,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2012,both,4.609,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2013,both,4.609,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2014,both,4.613,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2015,both,4.617,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2016,both,4.625,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2017,both,4.631,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2018,both,4.645,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2019,both,4.659,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2020,both,6.439,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2021,both,6.387,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2022,both,4.897,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2023,both,4.672,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRN,"Iran, Islamic Rep.",2024,both,4.754,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2000,both,6.801,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2001,both,6.588,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2002,both,6.359,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2003,both,6.685,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2004,both,6.729,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2005,both,6.606,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2006,both,7.101,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2007,both,6.885,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2008,both,5.953,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2009,both,5.48,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2010,both,5.409,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2011,both,5.299,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2012,both,5.12,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2013,both,5.059,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2014,both,4.855,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2015,both,4.737,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2016,both,5.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2017,both,4.802,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2018,both,4.361,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2019,both,4.36,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2020,both,4.997,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2021,both,4.579,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2022,both,4.164,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2023,both,4.132,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,IRQ,Iraq,2024,both,4.166,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2000,both,3.731,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2001,both,3.702,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2002,both,3.684,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2003,both,3.667,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2004,both,3.644,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2005,both,3.636,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2006,both,3.486,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2007,both,3.644,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2008,both,3.664,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2009,both,3.693,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2010,both,3.711,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2011,both,3.726,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2012,both,3.772,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2013,both,3.595,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2014,both,3.376,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2015,both,3.171,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2016,both,3.172,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2017,both,3.098,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2018,both,3.051,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2019,both,3.033,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2020,both,3.49,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2021,both,4.068,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2022,both,3.163,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2023,both,3.049,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JOR,Jordan,2024,both,3.121,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2000,both,7.7,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2001,both,7.7,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2002,both,7.8,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2003,both,8.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2004,both,8.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2005,both,8.6,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2006,both,8.6,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2007,both,8.8,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2008,both,9.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2009,both,9.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2010,both,9.5,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2011,both,9.9,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2012,both,10.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2013,both,10.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2014,both,10.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2015,both,10.3,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2016,both,10.5,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2017,both,10.8,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2018,both,11.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2019,both,11.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2020,both,11.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2021,both,11.7,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2022,both,12.9,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2023,both,13.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,JPN,Japan,2024,both,13.3,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2000,both,2.023,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2001,both,2.025,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2002,both,2.034,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2003,both,2.055,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2004,both,2.087,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2005,both,2.088,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2006,both,2.08,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2007,both,2.067,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2008,both,2.039,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2009,both,1.999,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2010,both,1.944,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2011,both,1.864,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2012,both,1.818,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2013,both,1.804,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2014,both,1.798,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2015,both,1.797,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2016,both,1.826,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2017,both,1.861,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2018,both,1.903,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2019,both,1.64463780206516,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2020,both,2.35541151840582,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2021,both,2.59,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2022,both,1.75198239171633,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2023,both,1.53211676064858,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,KWT,Kuwait,2024,both,1.52,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2000,both,4.527,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2001,both,4.436,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2002,both,4.348,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2003,both,4.262,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2004,both,4.198,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2005,both,4.158,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2006,both,4.393,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2007,both,4.121,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2008,both,4.163,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2009,both,4.168,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2010,both,4.203,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2011,both,4.213,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2012,both,4.208,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2013,both,4.049,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2014,both,4.272,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2015,both,4.509,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2016,both,4.718,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2017,both,4.984,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2018,both,5.195,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2019,both,5.458,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2020,both,6.407,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2021,both,8.421,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2022,both,5.769,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2023,both,5.962,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,LBN,Lebanon,2024,both,6.035,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2000,both,6.458,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2001,both,6.379,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2002,both,6.32,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2003,both,6.282,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2004,both,6.27,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2005,both,6.195,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2006,both,6.155,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2007,both,6.097,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2008,both,6.047,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2009,both,6.01,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2010,both,5.984,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2011,both,5.91,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2012,both,5.847,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2013,both,5.771,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2014,both,5.716,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2015,both,5.686,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2016,both,5.672,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2017,both,5.63,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2018,both,5.616,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2019,both,5.629,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2020,both,6.479,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2021,both,6.422,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2022,both,5.572,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2023,both,5.638,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MAR,Morocco,2024,both,5.726,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2000,both,4.431,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2001,both,4.359,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2002,both,4.278,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2003,both,4.257,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2004,both,4.225,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2005,both,4.187,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2006,both,4.165,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2007,both,4.175,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2008,both,4.212,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2009,both,4.271,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2010,both,4.334,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2011,both,4.401,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2012,both,4.478,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2013,both,4.607,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2014,both,4.749,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2015,both,4.864,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2016,both,4.915,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2017,both,4.931,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2018,both,4.946,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2019,both,4.98,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2020,both,5.034,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2021,both,6.201,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2022,both,5.547,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2023,both,5.158,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,MYS,Malaysia,2024,both,5.273,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2000,both,3.155,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2001,both,3.062,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2002,both,2.98,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2003,both,2.909,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2004,both,2.802,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2005,both,2.766,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2006,both,2.727,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2007,both,2.709,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2008,both,2.621,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2009,both,2.549,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2010,both,2.456,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2011,both,2.182,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2012,both,2.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2013,both,2.192,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2014,both,2.113,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2015,both,2.057,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2016,both,2.017,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2017,both,1.993,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2018,both,1.992,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2019,both,2.001,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2020,both,2.444,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2021,both,2.785,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2022,both,2.13,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2023,both,1.901,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,OMN,Oman,2024,both,1.904,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2000,both,1.854,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2001,both,1.831,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2002,both,1.798,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2003,both,1.758,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2004,both,1.722,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2005,both,1.634,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2006,both,1.461,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2007,both,1.391,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2008,both,1.371,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2009,both,1.287,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2010,both,1.188,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2011,both,1.148,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2012,both,1.132,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2013,both,1.104,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2014,both,1.047,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2015,both,0.97,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2016,both,0.92,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2017,both,0.901,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2018,both,0.877,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2019,both,0.841,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2020,both,1.053,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2021,both,1.053,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2022,both,0.932,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2023,both,0.93,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,QAT,Qatar,2024,both,1.051,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2000,both,3.234,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2001,both,3.103,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2002,both,2.992,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2003,both,2.899,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2004,both,2.827,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2005,both,2.777,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2006,both,2.741,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2007,both,2.721,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2008,both,2.701,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2009,both,2.693,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2010,both,2.668,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2011,both,2.642,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2012,both,2.593,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2013,both,2.506,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2014,both,2.392,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2015,both,2.266,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2016,both,2.178,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2017,both,2.174,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2018,both,2.228,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2019,both,2.295,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2020,both,2.46,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2021,both,2.615,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2022,both,2.57,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2023,both,2.34,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,SAU,Saudi Arabia,2024,both,2.337,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2000,both,5.028,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2001,both,5.067,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2002,both,5.095,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2003,both,5.136,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2004,both,5.186,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2005,both,5.246,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2006,both,5.309,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2007,both,5.38,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2008,both,5.448,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2009,both,5.523,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2010,both,5.604,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2011,both,5.719,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2012,both,5.791,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2013,both,5.871,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2014,both,5.931,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2015,both,5.996,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2016,both,6.041,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2017,both,6.068,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2018,both,6.087,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2019,both,6.099,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2020,both,6.648,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2021,both,8.348,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2022,both,6.159,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2023,both,6.071,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUN,Tunisia,2024,both,6.128,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2000,both,5.822,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2001,both,5.791,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2002,both,5.766,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2003,both,5.774,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2004,both,5.794,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2005,both,5.832,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2006,both,5.875,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2007,both,5.905,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2008,both,5.973,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2009,both,5.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2010,both,5.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2011,both,5.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2012,both,5.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2013,both,4.9,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2014,both,5.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2015,both,5.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2016,both,5.3,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2017,both,5.3,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2018,both,5.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2019,both,5.3,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2020,both,6.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2021,both,6.7,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2022,both,5.9,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2023,both,6.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,TUR,Turkiye,2024,both,5.7,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2000,both,6.65303541099972,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2001,both,6.6357706933376,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2002,both,6.63028382309547,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2003,both,6.65007873485298,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2004,both,6.73553361004504,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2005,both,6.69662815774247,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2006,both,6.85198251717209,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2007,both,6.90268252773565,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2008,both,6.94013043772829,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2009,both,6.91420494881256,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2010,both,6.89160382207887,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2011,both,6.8835132100121,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2012,both,6.85365181382748,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2013,both,6.84225110573575,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2014,both,6.8335944639682,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2015,both,6.7993121074213,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2016,both,6.81359250769186,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2017,both,6.81134315181219,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2018,both,6.84159043955487,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2019,both,6.86948132842467,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2020,both,7.38418049229456,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2021,both,7.96196674604955,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2022,both,7.23730297073983,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2023,both,7.34340427379759,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,UMC,Upper middle income,2024,both,7.30665175809158,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2000,both,8.5,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2001,both,8.5,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2002,both,8.5,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2003,both,8.4,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2004,both,8.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2005,both,8.3,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2006,both,8.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2007,both,8.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2008,both,8.1,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2009,both,7.9,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2010,both,7.995,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2011,both,8.073,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2012,both,8.102,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2013,both,8.215,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2014,both,8.237,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2015,both,8.44,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2016,both,8.493,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2017,both,8.638,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2018,both,8.678,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2019,both,8.697,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2020,both,10.27,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2021,both,10.4,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2022,both,9.8,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2023,both,9.2,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,USA,United States,2024,both,9.0,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2000,both,8.51155625493986,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2001,both,8.42822044229306,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2002,both,8.36112377457594,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2003,both,8.28914591000193,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2004,both,8.19365280168498,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2005,both,8.13871868031213,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2006,both,8.06363735436202,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2007,both,8.00540469125587,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2008,both,7.98417519737267,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2009,both,7.90098593890559,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2010,both,7.81971464630986,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2011,both,7.76162151146208,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2012,both,7.6891465005044,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2013,both,7.62677448242537,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2014,both,7.58282331702091,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2015,both,7.58281572695444,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2016,both,7.53742665553239,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2017,both,7.52649450759098,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2018,both,7.4939220648592,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2019,both,7.46946655243651,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2020,both,8.0128021370251,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2021,both,8.71376672373529,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2022,both,7.70966159942046,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2023,both,7.58905193782761,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,WLD,World,2024,both,7.55065418868631,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2000,both,7.905,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2001,both,7.597,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2002,both,7.302,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2003,both,7.004,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2004,both,6.755,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2005,both,6.503,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2006,both,6.292,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2007,both,6.08,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2008,both,5.892,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2009,both,5.748,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2010,both,5.586,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2011,both,5.474,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2012,both,5.425,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2013,both,5.294,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2014,both,5.29,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2015,both,5.773,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2016,both,5.647,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2017,both,5.644,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2018,both,6.114,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2019,both,5.859,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2020,both,5.832,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2021,both,5.953,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2022,both,5.232,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2023,both,4.792,,,"per 1,000 people",2026-12-11T19:40:54Z
+crude_death_rate,world_bank,SP.DYN.CDRT.IN,YEM,"Yemen, Rep.",2024,both,4.734,,,"per 1,000 people",2026-12-11T19:40:54Z

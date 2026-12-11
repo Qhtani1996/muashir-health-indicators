@@ -1,0 +1,505 @@
+indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2000,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2001,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2002,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2003,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2004,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2005,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2006,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2007,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2008,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2009,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2010,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2011,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2012,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2013,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2014,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2015,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2016,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2017,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2018,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2019,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2020,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2021,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2022,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,ARE,United Arab Emirates,2023,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2000,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2001,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2002,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2003,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2004,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2005,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2006,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2007,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2008,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2009,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2010,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2011,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2012,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2013,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2014,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2015,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2016,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2017,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2018,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2019,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2020,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2021,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2022,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,BHR,Bahrain,2023,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2000,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2001,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2002,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2003,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2004,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2005,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2006,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2007,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2008,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2009,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2010,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2011,both,62.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2012,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2013,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2014,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2015,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2016,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2017,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2018,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2019,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2020,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2021,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2022,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,DZA,Algeria,2023,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2000,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2001,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2002,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2003,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2004,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2005,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2006,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2007,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2008,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2009,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2010,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2011,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2012,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2013,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2014,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2015,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2016,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2017,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2018,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2019,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2020,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2021,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2022,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,EGY,"Egypt, Arab Rep.",2023,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2000,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2001,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2002,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2003,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2004,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2005,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2006,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2007,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2008,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2009,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2010,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2011,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2012,both,85.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2013,both,85.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2014,both,86.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2015,both,86.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2016,both,86.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2017,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2018,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2019,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2020,both,88.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2021,both,88.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2022,both,88.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,GBR,United Kingdom,2023,both,88.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2000,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2001,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2002,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2003,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2004,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2005,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2006,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2007,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2008,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2009,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2010,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2011,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2012,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2013,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2014,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2015,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2016,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2017,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2018,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2019,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2020,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2021,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2022,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRN,"Iran, Islamic Rep.",2023,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2000,both,61.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2001,both,61.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2002,both,62.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2003,both,62.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2004,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2005,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2006,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2007,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2008,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2009,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2010,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2011,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2012,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2013,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2014,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2015,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2016,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2017,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2018,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2019,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2020,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2021,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2022,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,IRQ,Iraq,2023,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2000,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2001,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2002,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2003,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2004,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2005,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2006,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2007,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2008,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2009,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2010,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2011,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2012,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2013,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2014,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2015,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2016,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2017,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2018,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2019,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2020,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2021,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2022,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JOR,Jordan,2023,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2000,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2001,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2002,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2003,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2004,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2005,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2006,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2007,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2008,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2009,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2010,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2011,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2012,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2013,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2014,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2015,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2016,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2017,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2018,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2019,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2020,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2021,both,85.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2022,both,85.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,JPN,Japan,2023,both,86.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2000,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2001,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2002,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2003,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2004,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2005,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2006,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2007,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2008,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2009,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2010,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2011,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2012,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2013,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2014,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2015,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2016,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2017,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2018,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2019,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2020,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2021,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2022,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,KWT,Kuwait,2023,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2000,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2001,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2002,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2003,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2004,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2005,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2006,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2007,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2008,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2009,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2010,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2011,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2012,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2013,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2014,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2015,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2016,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2017,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2018,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2019,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2020,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2021,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2022,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,LBN,Lebanon,2023,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2000,both,55.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2001,both,55.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2002,both,56.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2003,both,56.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2004,both,57.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2005,both,58.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2006,both,59.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2007,both,60.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2008,both,61.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2009,both,62.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2010,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2011,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2012,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2013,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2014,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2015,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2016,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2017,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2018,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2019,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2020,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2021,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2022,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MAR,Morocco,2023,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2000,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2001,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2002,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2003,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2004,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2005,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2006,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2007,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2008,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2009,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2010,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2011,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2012,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2013,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2014,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2015,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2016,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2017,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2018,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2019,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2020,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2021,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2022,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,MYS,Malaysia,2023,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2000,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2001,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2002,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2003,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2004,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2005,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2006,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2007,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2008,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2009,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2010,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2011,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2012,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2013,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2014,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2015,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2016,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2017,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2018,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2019,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2020,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2021,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2022,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,OMN,Oman,2023,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2000,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2001,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2002,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2003,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2004,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2005,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2006,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2007,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2008,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2009,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2010,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2011,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2012,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2013,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2014,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2015,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2016,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2017,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2018,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2019,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2020,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2021,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2022,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,QAT,Qatar,2023,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2000,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2001,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2002,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2003,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2004,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2005,both,78.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2006,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2007,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2008,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2009,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2010,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2011,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2012,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2013,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2014,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2015,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2016,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2017,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2018,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2019,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2020,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2021,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2022,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,SAU,Saudi Arabia,2023,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2000,both,61.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2001,both,61.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2002,both,62.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2003,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2004,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2005,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2006,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2007,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2008,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2009,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2010,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2011,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2012,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2013,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2014,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2015,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2016,both,73.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2017,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2018,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2019,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2020,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2021,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2022,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUN,Tunisia,2023,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2000,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2001,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2002,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2003,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2004,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2005,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2006,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2007,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2008,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2009,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2010,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2011,both,72.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2012,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2013,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2014,both,74.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2015,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2016,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2017,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2018,both,75.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2019,both,76.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2020,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2021,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2022,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,TUR,Turkiye,2023,both,77.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2000,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2001,both,79.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2002,both,80.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2003,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2004,both,81.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2005,both,82.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2006,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2007,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2008,both,83.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2009,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2010,both,84.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2011,both,85.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2012,both,86.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2013,both,86.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2014,both,86.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2015,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2016,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2017,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2018,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2019,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2020,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2021,both,87.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2022,both,88.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,USA,United States,2023,both,88.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2000,both,54.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2001,both,54.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2002,both,55.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2003,both,55.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2004,both,56.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2005,both,57.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2006,both,59.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2007,both,60.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2008,both,61.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2009,both,62.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2010,both,63.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2011,both,64.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2012,both,65.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2013,both,66.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2014,both,67.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2015,both,68.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2016,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2017,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2018,both,69.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2019,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2020,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2021,both,70.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2022,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,WLD,World,2023,both,71.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2000,both,41.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2001,both,41.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2002,both,41.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2003,both,42.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2004,both,42.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2005,both,43.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2006,both,43.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2007,both,43.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2008,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2009,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2010,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2011,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2012,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2013,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2014,both,45.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2015,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2016,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2017,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2018,both,45.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2019,both,45.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2020,both,44.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2021,both,45.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2022,both,45.0,,,index (0-100),2026-12-11T19:40:54Z
+uhc_index,un_sdg,SH_ACS_UNHC_25,YEM,"Yemen, Rep.",2023,both,43.0,,,index (0-100),2026-12-11T19:40:54Z

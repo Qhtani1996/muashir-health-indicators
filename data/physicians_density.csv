@@ -1,0 +1,365 @@
+indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2000,both,16.16,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2001,both,17.59,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2002,both,17.61,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2003,both,18.38,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2004,both,17.62,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2005,both,14.94,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2006,both,14.07,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2007,both,15.41,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2008,both,18.45,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2009,both,17.92,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2010,both,17.49,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2011,both,17.86,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2012,both,18.01,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2013,both,20.45,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2014,both,22.32,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2015,both,23.61,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2016,both,24.58,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2017,both,25.02,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2018,both,26.05,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2019,both,27.1,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2020,both,28.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2021,both,27.86,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2022,both,29.15,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,ARE,United Arab Emirates,2023,both,29.92,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2000,both,10.13,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2001,both,10.6,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2002,both,10.53,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2003,both,10.06,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2004,both,9.22,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2005,both,9.95,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2006,both,9.77,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2007,both,9.95,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2008,both,9.84,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2009,both,9.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2010,both,9.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2011,both,10.01,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2012,both,10.23,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2013,both,9.98,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2014,both,9.74,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2015,both,9.27,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2016,both,8.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2017,both,7.6,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2018,both,7.29,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2019,both,6.87,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,BHR,Bahrain,2020,both,7.41,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2002,both,11.14,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2003,both,11.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2004,both,11.56,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2005,both,10.26,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2006,both,11.74,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2007,both,11.95,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2010,both,15.53,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2011,both,16.16,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2012,both,16.88,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2013,both,17.24,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2014,both,17.62,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2015,both,18.35,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2016,both,18.34,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2017,both,18.91,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2018,both,19.23,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2019,both,19.44,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2020,both,19.01,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,DZA,Algeria,2022,both,16.6,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2003,both,4.94,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2014,both,7.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2015,both,7.63,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2016,both,7.63,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2017,both,7.43,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2018,both,7.16,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2019,both,6.97,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2020,both,11.11,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,EGY,"Egypt, Arab Rep.",2021,both,11.8,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2000,both,19.87,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2001,both,20.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2002,both,21.07,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2003,both,21.94,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2004,both,23.24,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2005,both,24.0,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2006,both,24.5,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2007,both,24.81,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2008,both,25.59,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2009,both,26.42,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2010,both,26.45,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2011,both,26.82,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2012,both,26.9,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2013,both,27.02,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2014,both,27.38,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2015,both,27.67,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2016,both,27.73,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2017,both,28.02,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2018,both,28.28,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2019,both,29.32,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2020,both,30.28,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2021,both,31.6,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2022,both,32.31,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,GBR,United Kingdom,2023,both,33.54,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2004,both,8.65,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2005,both,8.61,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2006,both,5.15,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2014,both,14.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2015,both,10.95,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2017,both,10.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2018,both,15.05,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRN,"Iran, Islamic Rep.",2023,both,18.11,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2010,both,6.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2014,both,8.23,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2015,both,7.18,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2016,both,7.07,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2017,both,8.0,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2018,both,6.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2019,both,8.81,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2020,both,9.23,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2021,both,9.83,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2022,both,10.22,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,IRQ,Iraq,2023,both,10.64,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2000,both,17.78,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2001,both,19.33,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2002,both,20.86,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2003,both,21.55,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2004,both,19.38,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2005,both,21.41,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2006,both,21.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2007,both,22.38,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2008,both,20.85,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2009,both,20.55,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2010,both,22.22,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2013,both,23.4,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2014,both,22.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2015,both,27.26,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2017,both,22.22,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2019,both,27.09,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2021,both,27.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2022,both,28.51,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2023,both,29.57,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JOR,Jordan,2024,both,32.62,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2000,both,19.31,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2002,both,19.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2004,both,20.29,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2006,both,20.82,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2008,both,21.46,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2010,both,22.12,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2012,both,22.83,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2014,both,23.54,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2016,both,24.23,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2018,both,24.85,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2020,both,25.92,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,JPN,Japan,2022,both,26.49,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2000,both,18.56,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2001,both,18.66,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2002,both,19.22,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2003,both,20.12,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2004,both,20.61,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2005,both,22.02,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2006,both,22.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2007,both,22.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2008,both,23.75,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2009,both,24.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2010,both,24.7,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2011,both,24.84,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2012,both,24.75,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2013,both,25.47,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2014,both,26.7,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2015,both,26.47,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2016,both,25.55,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2017,both,26.63,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2018,both,26.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2019,both,26.87,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2020,both,31.28,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2021,both,31.43,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,KWT,Kuwait,2022,both,29.69,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2001,both,26.14,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2006,both,24.75,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2007,both,23.09,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2010,both,22.98,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2011,both,26.75,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2013,both,23.15,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2014,both,20.45,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2015,both,21.23,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2016,both,21.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2017,both,22.42,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2018,both,24.12,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2019,both,26.11,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,LBN,Lebanon,2020,both,26.8,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2000,both,4.38,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2001,both,4.5,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2002,both,4.78,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2003,both,5.51,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2004,both,5.6,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2005,both,5.66,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2006,both,5.94,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2007,both,5.4,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2008,both,5.62,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2009,both,5.54,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2010,both,6.08,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2011,both,6.0,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2012,both,4.78,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2013,both,5.07,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2014,both,6.12,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2016,both,6.37,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2017,both,6.59,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2018,both,6.52,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2019,both,6.89,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2020,both,6.99,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2021,both,7.55,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2022,both,7.61,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MAR,Morocco,2023,both,7.93,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2000,both,6.8,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2001,both,6.86,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2002,both,7.24,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2003,both,7.37,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2004,both,7.22,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2005,both,7.78,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2006,both,8.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2007,both,8.79,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2008,both,9.11,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2009,both,10.86,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2010,both,11.51,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2011,both,12.55,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2012,both,13.05,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2013,both,15.55,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2014,both,14.84,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2015,both,14.89,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2016,both,15.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2017,both,17.87,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2018,both,18.58,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2019,both,20.21,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2020,both,21.83,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2021,both,22.68,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2022,both,22.9,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2023,both,23.41,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,MYS,Malaysia,2024,both,22.72,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2000,both,14.28,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2001,both,14.7,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2002,both,15.13,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2003,both,15.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2004,both,16.1,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2005,both,17.0,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2006,both,18.21,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2007,both,19.1,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2008,both,19.78,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2009,both,20.72,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2010,both,21.26,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2011,both,20.57,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2012,both,19.89,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2013,both,20.01,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2014,both,21.62,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2015,both,21.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2016,both,19.64,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2017,both,20.13,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2018,both,21.04,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2019,both,20.91,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2020,both,20.03,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2021,both,20.06,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2022,both,19.92,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,OMN,Oman,2024,both,21.37,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2005,both,26.05,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2006,both,23.78,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2008,both,32.31,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2009,both,32.32,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2010,both,40.48,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2014,both,24.79,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2015,both,23.31,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2016,both,27.51,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2017,both,23.89,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2018,both,25.04,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2019,both,27.32,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2023,both,30.22,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,QAT,Qatar,2024,both,31.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2000,both,9.24,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2001,both,8.49,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2008,both,19.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2009,both,19.37,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2010,both,22.44,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2011,both,22.7,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2012,both,22.73,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2013,both,24.26,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2014,both,23.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2015,both,24.44,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2016,both,24.66,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2017,both,26.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2018,both,28.99,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2019,both,30.96,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2020,both,30.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2021,both,32.0,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2022,both,34.82,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,SAU,Saudi Arabia,2023,both,34.06,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2000,both,7.62,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2001,both,7.87,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2002,both,7.99,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2003,both,8.13,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2004,both,9.65,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2005,both,9.19,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2006,both,9.33,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2007,both,9.66,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2008,both,10.94,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2009,both,11.69,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2010,both,12.07,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2011,both,12.57,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2013,both,12.66,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2014,both,12.53,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2015,both,12.72,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2016,both,12.14,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2017,both,12.78,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2018,both,12.87,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2019,both,12.99,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2020,both,13.15,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2021,both,13.15,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2022,both,12.46,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUN,Tunisia,2023,both,12.38,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2000,both,13.03,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2001,both,13.56,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2002,both,13.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2003,both,13.93,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2004,both,14.16,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2005,both,14.55,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2006,both,14.92,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2007,both,15.32,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2008,both,15.81,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2009,both,16.37,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2010,both,16.83,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2011,both,16.98,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2012,both,17.26,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2013,both,17.51,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2014,both,17.38,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2015,both,17.65,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2016,both,17.74,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2017,both,18.05,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2018,both,18.14,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2019,both,18.84,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2020,both,19.89,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2021,both,21.18,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2022,both,22.36,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,TUR,Turkiye,2023,both,23.4,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2000,both,23.0,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2001,both,23.53,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2002,both,23.51,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2003,both,23.87,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2004,both,23.92,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2005,both,24.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2006,both,24.21,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2007,both,24.26,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2008,both,24.29,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2009,both,24.34,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2010,both,24.19,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2011,both,24.44,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2012,both,24.74,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2013,both,25.3,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2014,both,25.39,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2015,both,25.37,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2016,both,25.4,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2017,both,25.56,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2018,both,25.42,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2019,both,25.65,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2020,both,25.71,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2021,both,26.04,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,USA,United States,2022,both,26.54,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,WLD,World,2023,both,18.3962,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,YEM,"Yemen, Rep.",2004,both,3.05,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,YEM,"Yemen, Rep.",2008,both,2.75,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,YEM,"Yemen, Rep.",2009,both,2.75,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,YEM,"Yemen, Rep.",2014,both,2.7,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,YEM,"Yemen, Rep.",2020,both,1.76,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,YEM,"Yemen, Rep.",2021,both,1.74,,,"per 10,000 population",2026-12-11T19:40:54Z
+physicians_density,un_sdg,SH_MED_DEN,YEM,"Yemen, Rep.",2022,both,1.65,,,"per 10,000 population",2026-12-11T19:40:54Z
