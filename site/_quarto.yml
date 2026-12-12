@@ -100,8 +100,4 @@ format:
     - assets/theme.scss
     css: assets/styles.css
     toc: false
-    page-layout: article
-    grid:
-      body-width: 1100px
-      margin-width: 220px
-      sidebar-width: 220px
+    page-layout: full

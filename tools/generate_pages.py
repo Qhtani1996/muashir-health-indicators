@@ -27,6 +27,8 @@ site = FileAttachment("../data/site.json").json()
 raw = FileAttachment("../data/{ind}.csv").csv({{typed: true}})
 meta = site.indicators["{ind}"]
 focus = site.focus
+paneW = width >= 1200 ? Math.floor((width - 36) * 1.55 / 2.55) : width
+sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 ```
 
 ```{{ojs}}
@@ -60,6 +62,10 @@ viewof compare = {{
 }}
 ```
 
+::: {{.mu-two}}
+::: {{.mu-pane}}
+### Trend over time
+
 ```{{ojs}}
 //| echo: false
 rows = raw.filter(d => d.source === source && d.sex === sex && (d.iso3 === focus || compare.includes(d.country)))
@@ -74,10 +80,12 @@ html`<div class="mu-legend">
 
 ```{{ojs}}
 //| echo: false
-trendChart(Plot, d3, rows, {{focus, highlight: site.gcc, unit: meta.unit, decimals: meta.decimals, width}})
+trendChart(Plot, d3, rows, {{focus, highlight: site.gcc, unit: meta.unit, decimals: meta.decimals, width: paneW, height: 440}})
 ```
 
-## Latest year compared
+:::
+::: {{.mu-pane}}
+### Latest year compared
 
 ```{{ojs}}
 //| echo: false
@@ -89,10 +97,14 @@ md`All countries in ${{latest}}, ${{meta.unit}}, ${{meta.better === "lower" ? "l
 
 ```{{ojs}}
 //| echo: false
-rankChart(Plot, bySource.filter(d => d.year === latest), {{focus, better: meta.better, unit: meta.unit, decimals: meta.decimals, width}})
+rankChart(Plot, bySource.filter(d => d.year === latest), {{focus, better: meta.better, unit: meta.unit, decimals: meta.decimals, width: sideW}})
 ```
 
+:::
+:::
 
+::: {{.mu-two .mu-two-even}}
+::: {{.mu-pane}}
 ## Use this data
 
 ::: {{.mu-use}}
@@ -149,6 +161,8 @@ Cite the original source as well; licences are listed below.
 :::
 :::
 
+:::
+::: {{.mu-pane}}
 ## About this indicator
 
 ```{{ojs}}
@@ -170,6 +184,8 @@ Inputs.table(rows, {{columns: ["country", "year", "sex", "value", "lower", "uppe
 ```
 
 </details>
+:::
+:::
 '''
 
 COUNTRY = '''---

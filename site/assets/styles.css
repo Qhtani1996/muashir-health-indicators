@@ -53,7 +53,7 @@ body.mu-embed .page-columns { display: block !important; }
 .mu-hero a { color: #d8b44a; text-decoration-color: rgba(216,180,74,.6); }
 
 /* ---- Round 4: full-width layout ---- */
-.mu-wrap { max-width: 1400px; margin: 0 auto; padding: 0 28px; }
+.mu-wrap { max-width: none; margin: 0; padding: 0; }
 .mu-section { font-size: 1.35rem; color: #0e3b2e; margin: 30px 0 10px; border: 0; padding: 0; }
 .mu-hero-wide { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 32px; align-items: center; padding: 40px 40px 36px; margin-top: 8px; }
 .mu-hero-wide h1 { color: #fff; font-size: 2.2rem; line-height: 1.2; margin: 0 0 10px; font-weight: 700; }
@@ -68,7 +68,7 @@ body.mu-embed .page-columns { display: block !important; }
 .mu-hero-stats div { background: rgba(255,255,255,.07); border: 1px solid rgba(216,180,74,.35); border-radius: 12px; padding: 14px 16px; }
 .mu-hero-stats b { display: block; font-size: 1.6rem; color: #d8b44a; line-height: 1.1; }
 .mu-hero-stats span { font-size: .85rem; opacity: .85; }
-.mu-tiles-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.mu-tiles.mu-tiles-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .mu-split { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: start; }
 .mu-side .mu-section:first-child { margin-top: 30px; }
 /* Scoreboard */
@@ -106,7 +106,19 @@ thead .mu-sc-focus { background: #0e3b2e !important; color: #fff !important; }
 .mu-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
 .mu-col h3 { font-size: 1rem; color: #4c5a54; text-transform: uppercase; letter-spacing: .05em; margin: 0 0 8px; }
 @media (max-width: 1100px) {
-  .mu-tiles-5 { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
-  .mu-split, .mu-hero-wide { grid-template-columns: 1fr; }
+  .mu-tiles.mu-tiles-5 { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .mu-split, .mu-hero-wide { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) { .mu-wrap { padding: 0 12px; } .mu-hero-wide { padding: 26px 20px; } .mu-hero-wide h1 { font-size: 1.6rem; } }
+
+/* ---- Round 5: fill wide screens ---- */
+#quarto-content main.content { max-width: 1800px; width: 100%; margin-left: auto; margin-right: auto; padding-left: clamp(14px, 3vw, 48px); padding-right: clamp(14px, 3vw, 48px); }
+#quarto-content.page-columns { display: block; }
+#title-block-header { max-width: none; }
+.mu-two { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 36px; align-items: start; margin-top: 8px; }
+.mu-two-even { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.mu-pane > h2:first-child, .mu-pane > h3:first-child { margin-top: 18px; }
+.mu-pane h3 { font-size: 1.15rem; color: #0e3b2e; }
+.mu-tiles { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+@media (min-width: 1600px) { .mu-split { grid-template-columns: minmax(0, 1fr) 380px; } .mu-hero-wide h1 { font-size: 2.5rem; } }
+@media (max-width: 1200px) { .mu-two, .mu-two-even { grid-template-columns: minmax(0, 1fr); gap: 0; } }
