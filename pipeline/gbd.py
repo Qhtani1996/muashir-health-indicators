@@ -49,7 +49,7 @@ def tidy(df: pd.DataFrame) -> pd.DataFrame:
         "country": df["location_name"],
         "measure": df["measure_name"].map(MEASURES),
         "metric": df["metric_name"].map(METRICS),
-        "age": df["age_name"].map(AGES),
+        "age": df["age_name"].map(lambda a: AGES.get(a, a)),
         "sex": df["sex_name"].map(SEXES),
         "cause_id": df["cause_id"].astype(int),
         "cause": df["cause_name"],

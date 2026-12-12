@@ -269,51 +269,112 @@ html`<div class="mu-embed-foot">Source: ${{site.sources[source]}}, compiled by <
 
 
 CAUSES = '''---
-title: "Causes of death and disability"
-subtitle: "What people in the GCC die from, and what costs them healthy years, from the Global Burden of Disease study."
+title: "Burden of disease"
+subtitle: "Deaths and healthy years lost (DALYs) in Saudi Arabia and the GCC, from the Global Burden of Disease study."
 ---
 
 ```{ojs}
 //| echo: false
 import {trendChart, fmt, COLORS} from "./assets/mu.js"
 gbd = FileAttachment("data/gbd.csv").csv({typed: true})
-gmeta = FileAttachment("data/gbd.json").json()
 site = FileAttachment("data/site.json").json()
-```
-
-```{ojs}
-//| echo: false
 measureLabels = ({deaths: "Deaths", dalys: "DALYs (healthy years lost)"})
-ageLabels = ({age_standardized: "Age-standardised rate", all_ages: "All-ages rate"})
 sexLabels = ({both: "Both sexes", female: "Female", male: "Male"})
 countryNames = Array.from(new Map(gbd.map(d => [d.iso3, d.country])).entries())
   .sort((a, b) => (a[0] === "SAU" ? -1 : b[0] === "SAU" ? 1 : a[1].localeCompare(b[1])))
-viewof countryName = Inputs.select(countryNames.map(d => d[1]), {label: "Country", value: countryNames[0][1]})
-iso = countryNames.find(d => d[1] === countryName)[0]
 measures = ["deaths", "dalys"].filter(m => gbd.some(d => d.measure === m))
+sexes = ["both", "female", "male"].filter(s => gbd.some(d => d.sex === s))
+nCountries = countryNames.length
+causeList = [...new Set(gbd.filter(d => d.cause !== "All causes").map(d => d.cause))]
+```
+
+```{ojs}
+//| echo: false
+viewof countryName = Inputs.select(countryNames.map(d => d[1]), {label: "Country", value: countryNames[0][1], disabled: nCountries < 2})
+iso = countryNames.find(d => d[1] === countryName)[0]
 viewof measureLabel = Inputs.radio(measures.map(m => measureLabels[m]), {label: "Measure", value: measureLabels[measures[0]]})
 measure = measures.find(m => measureLabels[m] === measureLabel)
-ages = ["age_standardized", "all_ages"].filter(a => gbd.some(d => d.metric === "rate" && d.age === a))
-viewof ageLabel = Inputs.radio(ages.map(a => ageLabels[a]), {label: "Rate", value: ageLabels[ages[0]]})
-age = ages.find(a => ageLabels[a] === ageLabel)
-sexes = ["both", "female", "male"].filter(s => gbd.some(d => d.sex === s))
 viewof sexLabel = Inputs.radio(sexes.map(s => sexLabels[s]), {label: "Sex", value: sexLabels[sexes[0]]})
 sex = sexes.find(s => sexLabels[s] === sexLabel)
-rates = gbd.filter(d => d.metric === "rate" && d.measure === measure && d.age === age && d.sex === sex)
-years = [...new Set(rates.filter(d => d.iso3 === iso).map(d => d.year))].sort()
-viewof year = Inputs.range([years[0], years.at(-1)], {label: "Year", step: 1, value: years.at(-1)})
+rows = gbd.filter(d => d.metric === "rate" && d.measure === measure && d.sex === sex)
+allc = rows.filter(d => d.cause === "All causes")
 ```
 
 ```{ojs}
 //| echo: false
-top = rates.filter(d => d.iso3 === iso && d.year === year).sort((a, b) => b.value - a.value).slice(0, 12)
-html`<h3>Leading causes in ${countryName}, ${year}</h3>
-<p class="mu-note">${measureLabels[measure]} per 100,000 people (${ageLabels[age].toLowerCase()}, ${sexLabels[sex].toLowerCase()}). Lines show the 95% uncertainty interval.</p>`
+ts = allc.filter(d => d.age === "age_standardized")
+mine = ts.filter(d => d.iso3 === iso).sort((a, b) => a.year - b.year)
+first = mine[0]
+last = mine.at(-1)
+change = last && first ? (last.value / first.value - 1) * 100 : null
+html`<h3>All causes, age-standardised rate</h3>
+${last ? html`<p class="mu-headline">In <b>${last.year}</b>, ${countryName} had <b>${fmt(last.value, 0)}</b> ${measure === "deaths" ? "deaths" : "DALYs"} per 100,000 people (age-standardised), <b>${fmt(Math.abs(change), 0)}% ${change < 0 ? "lower" : "higher"}</b> than in ${first.year} (${fmt(first.value, 0)}).</p>` : ""}`
 ```
 
 ```{ojs}
 //| echo: false
-Plot.plot({
+trendChart(Plot, d3, ts, {focus: iso, highlight: site.gcc, unit: "per 100,000", decimals: 0, width})
+```
+
+```{ojs}
+//| echo: false
+{
+  const has = c => ts.some(c);
+  return html`<div class="mu-legend"><span><i style="background:${COLORS.focus};height:4px"></i>${countryName}</span>
+  ${has(d => d.iso3 !== iso && site.gcc.includes(d.iso3)) ? html`<span><i style="background:${COLORS.gcc}"></i>Other GCC</span>` : ""}
+  ${has(d => d.iso3 !== iso && d.iso3 !== "WLD" && !site.gcc.includes(d.iso3)) ? html`<span><i style="background:${COLORS.context}"></i>Other countries</span>` : ""}
+  ${has(d => d.iso3 === "WLD") ? html`<span><i style="border-top:2px dashed ${COLORS.world};height:0"></i>Global</span>` : ""}
+  <span><i style="background:${COLORS.focus};opacity:.15;height:10px"></i>95% uncertainty interval</span></div>
+  ${mine.some(d => d.year === 2020) ? html`<p class="mu-note">The rise in 2020 and 2021 reflects deaths from the COVID-19 pandemic.</p>` : ""}`;
+}
+```
+
+```{ojs}
+//| echo: false
+ageOrder = ["<5 years", "5-9 years", "10-14 years", "15-19 years", "20-24 years", "25-29 years", "30-34 years",
+  "35-39 years", "40-44 years", "45-49 years", "50-54 years", "55-59 years", "60-64 years", "65-69 years",
+  "70-74 years", "75-79 years", "80-84 years", "85-89 years", "90-94 years", "95+ years"]
+byAge = allc.filter(d => d.iso3 === iso && ageOrder.includes(d.age))
+ageYears = [...new Set(byAge.map(d => d.year))].sort()
+viewof ageYear = Inputs.range([ageYears[0], ageYears.at(-1)], {label: "Year", step: 1, value: ageYears.at(-1)})
+baseYear = ageYears.includes(1990) ? 1990 : ageYears[0]
+html`<h3>By age, ${ageYear}</h3><p class="mu-note">All-cause ${measure === "deaths" ? "death" : "DALY"} rate per 100,000 people in each age group (log scale). Bars show ${ageYear}; the dark ticks show ${baseYear} for comparison.</p>`
+```
+
+```{ojs}
+//| echo: false
+{
+  const cur = byAge.filter(d => d.year === ageYear);
+  const base = byAge.filter(d => d.year === baseYear);
+  const ages = ageOrder.filter(a => cur.some(d => d.age === a));
+  return Plot.plot({
+    width, height: 380, marginLeft: 60, marginBottom: 50,
+    x: {domain: ages, label: null, tickRotate: -35},
+    y: {type: "log", label: "per 100,000 (log scale)", grid: true},
+    marks: [
+      Plot.barY(cur, {x: "age", y1: d => Math.min(...cur.map(c => c.value)) / 2, y2: "value", fill: COLORS.focus, rx: 3, inset: 2}),
+      Plot.tickY(base.filter(d => ages.includes(d.age)), {x: "age", y: "value", stroke: COLORS.world, strokeWidth: 2.5}),
+      Plot.tip(cur, Plot.pointerX({x: "age", y: "value", title: d => {
+        const b = base.find(x => x.age === d.age);
+        return `${d.age}\\n${ageYear}: ${fmt(d.value, 1)} per 100,000\\n95% UI ${fmt(d.lower, 1)} to ${fmt(d.upper, 1)}` + (b ? `\\n${baseYear}: ${fmt(b.value, 1)}` : "");
+      }}))
+    ]
+  });
+}
+```
+
+<div class="mu-legend"><span><i style="background:#0b7a55;height:10px"></i>Selected year</span><span><i style="background:#17201c;height:3px"></i>Comparison year</span></div>
+
+```{ojs}
+//| echo: false
+top = causeList.length ? rows.filter(d => d.iso3 === iso && d.age === "age_standardized" && d.cause !== "All causes" && d.year === last?.year)
+  .sort((a, b) => b.value - a.value).slice(0, 12) : []
+causeList.length ? html`<h3>Leading causes in ${countryName}, ${last?.year}</h3><p class="mu-note">Age-standardised rate per 100,000. Lines show the 95% uncertainty interval.</p>` : html`<div class="callout callout-style-simple callout-note"><div class="callout-body"><p><b>Coming next: leading causes.</b> The current export covers all causes combined. A breakdown by cause (heart disease, cancers, road injuries and others) will appear here when the cause-level export is added.</p></div></div>`
+```
+
+```{ojs}
+//| echo: false
+top.length ? Plot.plot({
   width, height: 34 * top.length + 40, marginLeft: 260, marginRight: 60,
   x: {label: "per 100,000", grid: true, nice: true},
   y: {label: null, domain: top.map(d => d.cause)},
@@ -321,50 +382,29 @@ Plot.plot({
     Plot.barX(top, {x: "value", y: "cause", fill: COLORS.focus, rx: 4, insetTop: 6, insetBottom: 6}),
     Plot.ruleY(top, {x1: "lower", x2: "upper", y: "cause", stroke: "#17201c", strokeOpacity: 0.5}),
     Plot.text(top, {x: "upper", y: "cause", text: d => fmt(d.value, 1), dx: 6, textAnchor: "start", fill: "#3b4a44"}),
-    Plot.tip(top, Plot.pointerY({x: "value", y: "cause", title: d => `${d.cause}\n${fmt(d.value, 1)} per 100,000\n95% UI ${fmt(d.lower, 1)} to ${fmt(d.upper, 1)}`})),
+    Plot.tip(top, Plot.pointerY({x: "value", y: "cause", title: d => `${d.cause}\\n${fmt(d.value, 1)} per 100,000\\n95% UI ${fmt(d.lower, 1)} to ${fmt(d.upper, 1)}`})),
     Plot.ruleX([0])
   ]
-})
+}) : html``
 ```
-
-```{ojs}
-//| echo: false
-causes = [...new Set(rates.map(d => d.cause))].sort()
-viewof cause = Inputs.select(causes, {label: "Trend for cause", value: top[0]?.cause})
-html`<h3>${cause}: ${countryName} compared with the region</h3>`
-```
-
-```{ojs}
-//| echo: false
-trendChart(Plot, d3, rates.filter(d => d.cause === cause).map(d => ({...d, country: d.country})),
-  {focus: iso, highlight: site.gcc, unit: "per 100,000", decimals: 1, width})
-```
-
-<div class="mu-legend"><span><i style="background:#0b7a55;height:4px"></i>Selected country</span><span><i style="background:#8c8c8c"></i>Other GCC</span><span><i style="background:#c9c9c9"></i>Other countries</span><span><i style="border-top:2px dashed #17201c;height:0"></i>Global</span><span><i style="background:#0b7a55;opacity:.15;height:10px"></i>Uncertainty interval</span></div>
 
 ## Use this data
 
-The full table is at [`api/v1/gbd.csv`](api/v1/gbd.csv) (one row per country, cause, year, sex, age and measure).
+The full table is at [`api/v1/gbd.csv`](api/v1/gbd.csv), with one row per country, cause, year, sex, age group, measure and metric (number or rate per 100,000).
 
 ```python
 import pandas as pd
 gbd = pd.read_csv("https://muashir.org/api/v1/gbd.csv")
+asr = gbd.query("cause == 'All causes' and measure == 'deaths' and metric == 'rate' and age == 'age_standardized'")
 ```
 
 ## About these estimates
 
-GBD figures are **modelled estimates**, not counts from death registration. They fill gaps in national data with statistical models, so they come with uncertainty intervals and can change when IHME releases a new round. Rates per 100,000 are shown; age-standardised rates are the fair way to compare countries with different age structures.
+GBD figures are **modelled estimates**, not counts from death registration. IHME combines vital registration, surveys and other sources with statistical models, so every value has an uncertainty interval and figures can change when a new GBD round is released. Age-standardised rates remove the effect of different age structures, so they are the fair way to compare years and countries. DALYs add years of life lost to early death and years lived with disability.
 
 ::: {.callout-note appearance="simple"}
 **Source and licence.** Global Burden of Disease Collaborative Network. Global Burden of Disease Study 2023 (GBD 2023) Results. Seattle, United States: Institute for Health Metrics and Evaluation (IHME), 2025. Available from https://vizhub.healthdata.org/gbd-results/. Used under the IHME Free-of-Charge Non-commercial User Agreement. Mu'ashir is a free, non-commercial site; reuse of these data is limited to non-commercial purposes.
 :::
-
-```{ojs}
-//| echo: false
-Inputs.table(rates.filter(d => d.iso3 === iso && d.year === year).sort((a, b) => b.value - a.value),
-  {columns: ["cause", "value", "lower", "upper"], header: {cause: "Cause", value: "Rate", lower: "Lower 95%", upper: "Upper 95%"},
-   format: {value: v => fmt(v, 1), lower: v => fmt(v, 1), upper: v => fmt(v, 1)}})
-```
 '''
 
 
@@ -422,7 +462,7 @@ def main():
         {"text": "Indicators", "menu": menu},
         {"text": "Countries", "menu": [{"href": f"countries/{c.lower()}.qmd", "text": names[c]}
                                        for c in countries["groups"]["gcc"]]},
-        *([{"href": "causes.qmd", "text": "Causes of death"}] if has_gbd else []),
+        *([{"href": "causes.qmd", "text": "Burden of disease"}] if has_gbd else []),
         {"href": "api.qmd", "text": "Use the data"},
         {"href": "methods.qmd", "text": "Methods"},
         {"href": "about.qmd", "text": "About"},
