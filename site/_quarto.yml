@@ -46,6 +46,24 @@ website:
         text: NCD mortality 30-70
       - href: indicators/crude-death-rate.qmd
         text: Crude death rate
+      - href: indicators/suicide-rate.qmd
+        text: Suicide mortality
+      - href: indicators/road-traffic-deaths.qmd
+        text: Road traffic deaths
+      - text: '---'
+      - text: Health system
+      - href: indicators/uhc-index.qmd
+        text: UHC coverage index
+      - href: indicators/physicians-density.qmd
+        text: Doctors per 10,000
+      - href: indicators/hospital-beds.qmd
+        text: Hospital beds
+      - href: indicators/health-spending.qmd
+        text: Health spending
+      - href: indicators/measles-immunization.qmd
+        text: Measles immunisation
+      - href: indicators/skilled-birth-attendance.qmd
+        text: Skilled birth attendance
     - text: Countries
       menu:
       - href: countries/sau.qmd
@@ -60,6 +78,8 @@ website:
         text: Oman
       - href: countries/qat.qmd
         text: Qatar
+    - href: causes.qmd
+      text: Burden of disease
     - href: api.qmd
       text: Use the data
     - href: methods.qmd
@@ -81,3 +101,7 @@ format:
     css: assets/styles.css
     toc: false
     page-layout: article
+    grid:
+      body-width: 1100px
+      margin-width: 220px
+      sidebar-width: 220px
