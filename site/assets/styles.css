@@ -149,3 +149,26 @@ thead .mu-sc-focus { background: #0e3b2e !important; color: #fff !important; }
 .mu-btn-outline { border: 1px solid #0e3b2e; color: #0e3b2e !important; }
 .mu-btn-outline:hover { background: #f6f1e4; }
 @media (max-width: 1100px) { .mu-chapter, .mu-chapter:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 16px; } .mu-chapter:nth-of-type(even) .mu-chapter-text { order: 0; } }
+
+/* ---- Identity layer: applies the brand tokens everywhere ---- */
+/* Charts: Plex Sans, brand ink, transparent on paper */
+svg[class^="plot-"], figure svg[class^="plot-"] { font-family: "IBM Plex Sans", sans-serif !important; font-size: 12px !important; background: transparent !important; color: #3b4a44; }
+svg.mu-spark, .mu-tile svg { font-size: 10px !important; }
+svg[class^="plot-"] text { font-variant-numeric: tabular-nums; }
+.observablehq form, .observablehq input, .observablehq select, .observablehq label { font-family: "IBM Plex Sans", sans-serif; }
+/* Labels and kickers in Plex Mono */
+.mu-tile-name, .mu-sc-cat td, .mu-promo-kicker, .mu-col h3, .mu-sc thead th, .mu-ch-num, .mu-src { font-family: "IBM Plex Mono", monospace !important; }
+.mu-tile-name { letter-spacing: .02em; font-weight: 500; }
+/* Big numbers in the headline serif */
+.mu-tile-value, .mu-big b, .mu-hero-stats b { font-family: "IBM Plex Serif", serif; font-variant-numeric: tabular-nums lining-nums; }
+/* Cards on paper */
+.mu-tile, .mu-card, .mu-list, .mu-sc-wrap, .mu-use { border-color: var(--mu-line); }
+.mu-tile, .mu-card, .mu-list, .mu-sc-wrap { background: var(--mu-card); box-shadow: 0 1px 0 rgba(14,59,46,.04); }
+.mu-use { background: #fff; }
+.mu-hero-wide h1, .mu-story-hero h1 { font-family: "IBM Plex Serif", serif; }
+.mu-story-hero .mu-hero-ar { color: var(--mu-sand-deep); }
+.mu-story-hero, .mu-chapter { border-color: var(--mu-line); }
+.mu-chapter h2::before, .mu-story-end h2::before { display: none; }
+.mu-section { font-family: "IBM Plex Serif", serif; }
+.mu-sc thead th { font-size: .74rem; letter-spacing: .02em; }
+.mu-legend { font-family: "IBM Plex Sans", sans-serif; }

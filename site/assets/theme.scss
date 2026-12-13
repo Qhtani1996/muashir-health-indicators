@@ -1,28 +1,53 @@
 /*-- scss:defaults --*/
-// Mu'ashir identity: deep green (trust, health, Saudi), warm sand (the region), ink.
+// Mu'ashir visual identity
+// Colours: ink green (trust, health), Mu'ashir green (data focus), sand gold (the region), warm paper.
+// Type: IBM Plex Serif for headlines, IBM Plex Sans for text and charts, IBM Plex Mono for labels and code,
+//       IBM Plex Sans Arabic for Arabic. One family, two scripts.
+$mu-ink-green: #0e3b2e;
 $mu-green: #0b7a55;
-$mu-green-dark: #0e3b2e;
 $mu-sand: #d8b44a;
-$mu-sand-light: #f6f1e4;
-$mu-ink: #17201c;
+$mu-sand-deep: #a87d1e;
+$mu-sand-light: #f3ecdc;
+$mu-paper: #faf7f0;
+$mu-ink: #1d2622;
+$mu-muted: #5f6b66;
 
 $primary: $mu-green;
+$body-bg: $mu-paper;
 $body-color: $mu-ink;
 $link-color: $mu-green;
-$navbar-bg: $mu-green-dark;
+$navbar-bg: $mu-ink-green;
 $navbar-fg: #ffffff;
 $navbar-hl: $mu-sand;
-$footer-bg: $mu-sand-light;
+$footer-bg: $mu-ink-green;
+$footer-fg: #e9e4d6;
 $font-family-sans-serif: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+$headings-font-family: "IBM Plex Serif", "IBM Plex Sans Arabic", Georgia, serif;
 $headings-font-weight: 600;
-$headings-color: $mu-green-dark;
+$headings-color: $mu-ink-green;
 
 /*-- scss:rules --*/
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap");
-.navbar-title { font-weight: 700; letter-spacing: .01em; }
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Serif:wght@500;600;700&display=swap");
+
+:root {
+  --mu-ink-green: #{$mu-ink-green}; --mu-green: #{$mu-green}; --mu-sand: #{$mu-sand}; --mu-sand-deep: #{$mu-sand-deep};
+  --mu-sand-light: #{$mu-sand-light}; --mu-paper: #{$mu-paper}; --mu-ink: #{$mu-ink}; --mu-muted: #{$mu-muted};
+  --mu-line: #e6dfcf; --mu-card: #ffffff; --mu-clay: #e07a1f;
+}
+body { font-feature-settings: "tnum" 1; }
+.navbar { border-bottom: 3px solid $mu-sand; }
+.navbar-title { font-family: "IBM Plex Serif", "IBM Plex Sans Arabic", serif; font-weight: 700; letter-spacing: .01em; }
 .navbar-brand img { max-height: 30px; }
+.navbar .nav-link { font-weight: 500; }
 .navbar .nav-link.active, .navbar .nav-link:hover { color: $mu-sand !important; }
-h1.title { font-size: 2rem; }
-.quarto-title .subtitle { color: #4c5a54; font-size: 1.05rem; font-weight: 400; }
-h2 { border-bottom: 2px solid $mu-sand-light; }
-.nav-footer { border-top: 3px solid $mu-sand; }
+h1, h2, h3, .h1, .h2, .h3 { letter-spacing: -.005em; }
+h1.title { font-size: 2.3rem; }
+.quarto-title .subtitle { color: $mu-muted; font-family: "IBM Plex Sans", sans-serif; font-size: 1.1rem; font-weight: 400; }
+h2 { border-bottom: 0 !important; position: relative; padding-top: 12px; }
+h2::before { content: ""; position: absolute; top: 0; left: 0; width: 36px; height: 3px; background: $mu-sand; border-radius: 2px; }
+h4, h5, h6 { font-family: "IBM Plex Sans", sans-serif; }
+code, pre, .mu-url { font-family: "IBM Plex Mono", monospace; }
+.nav-footer { border-top: 3px solid $mu-sand; color: #e9e4d6; }
+.nav-footer a { color: $mu-sand !important; }
+.callout { background: #fff; }
