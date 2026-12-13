@@ -1,0 +1,113 @@
+---
+title: ""
+pagetitle: "Dashboard | Mu'ashir"
+
+---
+
+```{ojs}
+//| echo: false
+import {tile, fmt} from "./assets/mu.js"
+site = FileAttachment("data/site.json").json()
+slug = k => k.replaceAll("_", "-")
+nInd = Object.keys(site.indicators).length
+```
+
+::: {.mu-wrap}
+
+```{ojs}
+//| echo: false
+html`<section class="mu-hero mu-hero-wide">
+  <div class="mu-hero-text">
+    <div class="mu-hero-ar">مؤشر · مؤشرات صحية مفتوحة</div>
+    <h1>Open health indicators for Saudi Arabia and the GCC</h1>
+    <p>Life expectancy, mortality, burden of disease and health system indicators from WHO, the World Bank, the UN and IHME, compared across the Gulf, the Arab region and global benchmarks. Free, citable and updated every month.</p>
+    <div class="mu-hero-actions">
+      <a class="mu-btn mu-btn-sand" href="indicators/index.html">Explore indicators</a>
+      <a class="mu-btn mu-btn-ghost" href="api.html">Use the data API</a>
+    </div>
+  </div>
+  <div class="mu-hero-stats">
+    <div><b>${nInd}</b><span>indicators</span></div>
+    <div><b>${Object.keys(site.countries).length}</b><span>countries and regions</span></div>
+    <div><b>${Object.keys(site.sources).length + 1}</b><span>international sources</span></div>
+    <div><b>${site.built_at.slice(0, 10)}</b><span>last update</span></div>
+  </div>
+</section>`
+```
+
+<h2 class="mu-section">Saudi Arabia at a glance</h2>
+
+```{ojs}
+//| echo: false
+html`<div class="mu-tiles mu-tiles-5">${Object.entries(site.indicators).filter(([k, m]) => m.headline).map(([k, m]) =>
+  tile(Plot, html, site.headlines[site.focus][k], m, {href: `indicators/${slug(k)}.html`, sources: site.sources}))}</div>`
+```
+
+::: {.mu-split}
+
+::: {.mu-main}
+<h2 class="mu-section">GCC scoreboard</h2>
+<p class="mu-note">Latest value for each country, with its rank among the six GCC countries (1 is best). Green cells rank in the top two, sand cells in the bottom two. Indicators where higher or lower is not simply better are not ranked.</p>
+
+```{ojs}
+//| echo: false
+{
+  const gcc = [site.focus, ...site.gcc.filter(c => c !== site.focus)];
+  const cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)));
+  const cell = (k, m, c) => {
+    const h = site.headlines[c]?.[k];
+    if (!h) return html`<td class="mu-sc-na">–</td>`;
+    const r = h.rank, n = h.rank_of;
+    const cls = !r ? "" : r <= 2 ? "mu-sc-top" : r > n - 2 ? "mu-sc-low" : "mu-sc-mid";
+    return html`<td class="${cls} ${c === site.focus ? "mu-sc-focus" : ""}" title="${site.countries[c].name}: ${fmt(h.value, m.decimals)} ${m.unit} (${h.year})">
+      <span class="mu-sc-v">${fmt(h.value, m.decimals)}</span>${r ? html`<span class="mu-sc-r">#${r}</span>` : ""}</td>`;
+  };
+  return html`<div class="mu-sc-wrap"><table class="mu-sc">
+    <thead><tr><th>Indicator</th>${gcc.map(c => html`<th class="${c === site.focus ? "mu-sc-focus" : ""}"><a href="countries/${c.toLowerCase()}.html">${site.countries[c].name.replace("United Arab Emirates", "UAE")}</a></th>`)}</tr></thead>
+    <tbody>${cats.flatMap(cat => [
+      html`<tr class="mu-sc-cat"><td colspan="${gcc.length + 1}">${cat}</td></tr>`,
+      ...Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
+        html`<tr><th><a href="indicators/${slug(k)}.html">${m.short}</a><small>${m.unit}</small></th>${gcc.map(c => cell(k, m, c))}</tr>`)
+    ])}</tbody></table></div>`;
+}
+```
+:::
+
+::: {.mu-side}
+<h2 class="mu-section">Countries</h2>
+
+```{ojs}
+//| echo: false
+html`<div class="mu-list">${site.gcc.map(c => html`<a class="mu-list-item" href="countries/${c.toLowerCase()}.html"><b>${site.countries[c].name}</b><span>${site.headlines[c]?.life_expectancy ? `Life expectancy ${fmt(site.headlines[c].life_expectancy.value, 1)} →` : "→"}</span></a>`)}</div>`
+```
+
+<a class="mu-promo" href="causes.html">
+<span class="mu-promo-kicker">New</span>
+<b>Burden of disease</b>
+<span>Deaths and healthy years lost in Saudi Arabia since 1980, by age, from the Global Burden of Disease study.</span>
+</a>
+
+<a class="mu-promo mu-promo-light" href="api.html">
+<span class="mu-promo-kicker">For analysts</span>
+<b>Use the data directly</b>
+<span>Read any indicator straight into Python, R, Excel, Power BI or a web page, or embed a live chart.</span>
+</a>
+:::
+
+:::
+
+<h2 class="mu-section">Explore by indicator</h2>
+
+```{ojs}
+//| echo: false
+cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)))
+html`<div class="mu-cols">${cats.map(cat => html`<div class="mu-col"><h3>${cat}</h3><div class="mu-list">${Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
+  html`<a class="mu-list-item" href="indicators/${slug(k)}.html"><b>${m.short}</b><span>${m.unit}</span></a>`)}</div></div>`)}</div>`
+```
+
+```{ojs}
+//| echo: false
+md`<p class="mu-note">Download [everything as one CSV](api/v1/all.csv), or see [methods and sources](methods.html) for definitions, licences and why sources differ.</p>`
+```
+
+:::

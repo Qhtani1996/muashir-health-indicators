@@ -122,3 +122,30 @@ thead .mu-sc-focus { background: #0e3b2e !important; color: #fff !important; }
 .mu-tiles { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 @media (min-width: 1600px) { .mu-split { grid-template-columns: minmax(0, 1fr) 380px; } .mu-hero-wide h1 { font-size: 2.5rem; } }
 @media (max-width: 1200px) { .mu-two, .mu-two-even { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+
+/* ---- Round 6: story landing page ---- */
+.mu-story-hero { padding: 48px 0 30px; border-bottom: 1px solid #e3ddd0; margin-bottom: 10px; }
+.mu-story-hero .mu-hero-ar { color: #b8932a; font-family: "IBM Plex Sans Arabic", sans-serif; font-weight: 600; }
+.mu-story-hero h1 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); color: #0e3b2e; font-weight: 700; line-height: 1.08; margin: 6px 0 14px; letter-spacing: -.01em; }
+.mu-story-dek { font-size: clamp(1.1rem, 1.6vw, 1.35rem); color: #3b4a44; max-width: 60ch; line-height: 1.5; }
+.mu-byline { display: flex; align-items: center; gap: 12px; margin-top: 20px; }
+.mu-byline b { display: block; color: #0e3b2e; }
+.mu-byline span { font-size: .9rem; color: #5f6b66; }
+.mu-avatar { width: 44px; height: 44px; border-radius: 50%; background: #0e3b2e; color: #d8b44a !important; display: grid; place-items: center; font-weight: 700; font-size: 1.2rem !important; flex: none; }
+.mu-chapter { display: grid; grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr); gap: 48px; align-items: center; padding: 44px 0; border-bottom: 1px solid #efe9dc; }
+.mu-chapter:nth-of-type(even) { grid-template-columns: minmax(0, 0.58fr) minmax(0, 0.42fr); }
+.mu-chapter:nth-of-type(even) .mu-chapter-text { order: 2; }
+.mu-ch-num { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #d8b44a; color: #0e3b2e; font-weight: 700; display: grid; place-items: center; margin-bottom: 10px; }
+.mu-chapter h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); color: #0e3b2e; line-height: 1.2; border: 0; margin: 0 0 12px; }
+.mu-big { font-size: 1rem; color: #3b4a44; margin: 0 0 10px; }
+.mu-big b { font-size: 2.6rem; color: #0b7a55; font-weight: 700; margin-right: 4px; }
+.mu-chapter p { font-size: 1.05rem; line-height: 1.6; }
+.mu-src { font-size: .82rem !important; color: #6b746f; }
+.mu-story-end { max-width: 900px; padding: 44px 0 20px; }
+.mu-story-end h2 { color: #0e3b2e; border: 0; }
+.mu-story-end p { font-size: 1.1rem; line-height: 1.6; }
+.mu-btn-green { background: #0e3b2e; color: #fff !important; }
+.mu-btn-green:hover { background: #0b7a55; }
+.mu-btn-outline { border: 1px solid #0e3b2e; color: #0e3b2e !important; }
+.mu-btn-outline:hover { background: #f6f1e4; }
+@media (max-width: 1100px) { .mu-chapter, .mu-chapter:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 16px; } .mu-chapter:nth-of-type(even) .mu-chapter-text { order: 0; } }

@@ -475,6 +475,7 @@ def main():
                  for k, v in indicators.items() if v.get("category", "Other") == cat]
     cfg["website"]["navbar"]["left"] = [
         {"href": "index.qmd", "text": "Home"},
+        {"href": "dashboard.qmd", "text": "Dashboard"},
         {"text": "Indicators", "menu": menu},
         {"text": "Countries", "menu": [{"href": f"countries/{c.lower()}.qmd", "text": names[c]}
                                        for c in countries["groups"]["gcc"]]},

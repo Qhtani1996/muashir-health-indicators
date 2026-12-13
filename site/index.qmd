@@ -1,113 +1,158 @@
 ---
 title: ""
-pagetitle: "Mu'ashir | Open health indicators for Saudi Arabia and the GCC"
-
+pagetitle: "Mu'ashir | Saudi health in five charts"
 ---
 
 ```{ojs}
 //| echo: false
-import {tile, fmt} from "./assets/mu.js"
+import {storyLine, storyBars, fmt, COLORS} from "./assets/mu.js"
 site = FileAttachment("data/site.json").json()
-slug = k => k.replaceAll("_", "-")
-nInd = Object.keys(site.indicators).length
+le = FileAttachment("data/life_expectancy.csv").csv({typed: true})
+u5 = FileAttachment("data/under5_mortality.csv").csv({typed: true})
+ncd = FileAttachment("data/ncd_mortality.csv").csv({typed: true})
+rtd = FileAttachment("data/road_traffic_deaths.csv").csv({typed: true})
+gbd = FileAttachment("data/gbd.csv").csv({typed: true})
+gcc = site.gcc
+pick = (rows, source) => rows.filter(d => d.source === source && d.sex === "both" && gcc.includes(d.iso3))
+sau = rows => rows.filter(d => d.iso3 === "SAU").sort((a, b) => a.year - b.year)
+latestGcc = rows => { const y = sau(rows).at(-1).year; return rows.filter(d => d.year === y); }
+rankOf = (rows, better) => { const l = latestGcc(rows).sort((a, b) => better === "lower" ? a.value - b.value : b.value - a.value); return l.findIndex(d => d.iso3 === "SAU") + 1; }
+chartW = width >= 1100 ? Math.floor(width * 0.58) : width
+LE = pick(le, "who_gho"); U5 = pick(u5, "world_bank"); NCD = pick(ncd, "who_gho"); RTD = pick(rtd, "who_gho")
+ASR = gbd.filter(d => d.iso3 === "SAU" && d.cause === "All causes" && d.measure === "deaths" && d.metric === "rate" && d.age === "age_standardized" && d.sex === "both").sort((a, b) => a.year - b.year)
 ```
-
-::: {.mu-wrap}
 
 ```{ojs}
 //| echo: false
-html`<section class="mu-hero mu-hero-wide">
-  <div class="mu-hero-text">
-    <div class="mu-hero-ar">مؤشر · مؤشرات صحية مفتوحة</div>
-    <h1>Open health indicators for Saudi Arabia and the GCC</h1>
-    <p>Life expectancy, mortality, burden of disease and health system indicators from WHO, the World Bank, the UN and IHME, compared across the Gulf, the Arab region and global benchmarks. Free, citable and updated every month.</p>
-    <div class="mu-hero-actions">
-      <a class="mu-btn mu-btn-sand" href="indicators/index.html">Explore indicators</a>
-      <a class="mu-btn mu-btn-ghost" href="api.html">Use the data API</a>
-    </div>
-  </div>
-  <div class="mu-hero-stats">
-    <div><b>${nInd}</b><span>indicators</span></div>
-    <div><b>${Object.keys(site.countries).length}</b><span>countries and regions</span></div>
-    <div><b>${Object.keys(site.sources).length + 1}</b><span>international sources</span></div>
-    <div><b>${site.built_at.slice(0, 10)}</b><span>last update</span></div>
-  </div>
+html`<section class="mu-story-hero">
+  <div class="mu-hero-ar">مؤشر · قصة الصحة في السعودية</div>
+  <h1>Saudi health in five charts</h1>
+  <p class="mu-story-dek">Saudis are living longer and far fewer children die than a generation ago. But chronic disease and road injuries keep the Kingdom behind its Gulf neighbours. Here is the story the open data tells.</p>
+  <div class="mu-byline"><span class="mu-avatar">M</span><div><b>Analysis by Meshal Al-Qahtani</b><span>Healthcare biostatistician and data scientist · <a href="about.html">About</a></span></div></div>
 </section>`
 ```
 
-<h2 class="mu-section">Saudi Arabia at a glance</h2>
-
-```{ojs}
-//| echo: false
-html`<div class="mu-tiles mu-tiles-5">${Object.entries(site.indicators).filter(([k, m]) => m.headline).map(([k, m]) =>
-  tile(Plot, html, site.headlines[site.focus][k], m, {href: `indicators/${slug(k)}.html`, sources: site.sources}))}</div>`
-```
-
-::: {.mu-split}
-
-::: {.mu-main}
-<h2 class="mu-section">GCC scoreboard</h2>
-<p class="mu-note">Latest value for each country, with its rank among the six GCC countries (1 is best). Green cells rank in the top two, sand cells in the bottom two. Indicators where higher or lower is not simply better are not ranked.</p>
-
+::: {.mu-chapter}
+::: {.mu-chapter-text}
 ```{ojs}
 //| echo: false
 {
-  const gcc = [site.focus, ...site.gcc.filter(c => c !== site.focus)];
-  const cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)));
-  const cell = (k, m, c) => {
-    const h = site.headlines[c]?.[k];
-    if (!h) return html`<td class="mu-sc-na">–</td>`;
-    const r = h.rank, n = h.rank_of;
-    const cls = !r ? "" : r <= 2 ? "mu-sc-top" : r > n - 2 ? "mu-sc-low" : "mu-sc-mid";
-    return html`<td class="${cls} ${c === site.focus ? "mu-sc-focus" : ""}" title="${site.countries[c].name}: ${fmt(h.value, m.decimals)} ${m.unit} (${h.year})">
-      <span class="mu-sc-v">${fmt(h.value, m.decimals)}</span>${r ? html`<span class="mu-sc-r">#${r}</span>` : ""}</td>`;
-  };
-  return html`<div class="mu-sc-wrap"><table class="mu-sc">
-    <thead><tr><th>Indicator</th>${gcc.map(c => html`<th class="${c === site.focus ? "mu-sc-focus" : ""}"><a href="countries/${c.toLowerCase()}.html">${site.countries[c].name.replace("United Arab Emirates", "UAE")}</a></th>`)}</tr></thead>
-    <tbody>${cats.flatMap(cat => [
-      html`<tr class="mu-sc-cat"><td colspan="${gcc.length + 1}">${cat}</td></tr>`,
-      ...Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
-        html`<tr><th><a href="indicators/${slug(k)}.html">${m.short}</a><small>${m.unit}</small></th>${gcc.map(c => cell(k, m, c))}</tr>`)
-    ])}</tbody></table></div>`;
+  const s = sau(LE), a = s[0], b = s.at(-1);
+  return html`<div class="mu-ch-num">1</div>
+  <h2>Saudis live ${fmt(b.value - a.value, 1)} years longer than in ${a.year}, but still the shortest lives in the GCC</h2>
+  <p class="mu-big"><b>${fmt(b.value, 1)}</b> years</p>
+  <p>Life expectancy at birth rose from ${fmt(a.value, 1)} in ${a.year} to ${fmt(b.value, 1)} in ${b.year}. The other Gulf states rose faster, so Saudi Arabia now ranks <b>${rankOf(LE, "higher")} of 6</b>. Vision 2030 aims for a life expectancy of 80 years by 2030.</p>
+  <p class="mu-src">Source: WHO Global Health Observatory. <a href="indicators/life-expectancy.html">Explore the data</a></p>`;
 }
 ```
 :::
-
-::: {.mu-side}
-<h2 class="mu-section">Countries</h2>
-
+::: {.mu-chapter-chart}
 ```{ojs}
 //| echo: false
-html`<div class="mu-list">${site.gcc.map(c => html`<a class="mu-list-item" href="countries/${c.toLowerCase()}.html"><b>${site.countries[c].name}</b><span>${site.headlines[c]?.life_expectancy ? `Life expectancy ${fmt(site.headlines[c].life_expectancy.value, 1)} →` : "→"}</span></a>`)}</div>`
+storyLine(Plot, d3, LE, {gcc, unit: "years", width: chartW})
 ```
-
-<a class="mu-promo" href="causes.html">
-<span class="mu-promo-kicker">New</span>
-<b>Burden of disease</b>
-<span>Deaths and healthy years lost in Saudi Arabia since 1980, by age, from the Global Burden of Disease study.</span>
-</a>
-
-<a class="mu-promo mu-promo-light" href="api.html">
-<span class="mu-promo-kicker">For analysts</span>
-<b>Use the data directly</b>
-<span>Read any indicator straight into Python, R, Excel, Power BI or a web page, or embed a live chart.</span>
-</a>
+:::
 :::
 
+::: {.mu-chapter}
+::: {.mu-chapter-text}
+```{ojs}
+//| echo: false
+{
+  const s = sau(U5), a = s[0], b = s.at(-1);
+  return html`<div class="mu-ch-num">2</div>
+  <h2>Child deaths fell by ${fmt((1 - b.value / a.value) * 100, 0)}%</h2>
+  <p class="mu-big"><b>${fmt(b.value, 1)}</b> per 1,000 births</p>
+  <p>In ${a.year}, ${fmt(a.value, 0)} of every 1,000 Saudi children died before their fifth birthday. By ${b.year} it was ${fmt(b.value, 0)}. That puts the Kingdom among the best in the Gulf (rank <b>${rankOf(U5, "lower")} of 6</b>) and far below the world average.</p>
+  <p class="mu-src">Source: World Bank WDI (UN IGME estimates). <a href="indicators/under5-mortality.html">Explore the data</a></p>`;
+}
+```
+:::
+::: {.mu-chapter-chart}
+```{ojs}
+//| echo: false
+storyLine(Plot, d3, U5, {gcc, unit: "deaths per 1,000 live births", decimals: 1, width: chartW})
+```
+:::
 :::
 
-<h2 class="mu-section">Explore by indicator</h2>
-
+::: {.mu-chapter}
+::: {.mu-chapter-text}
 ```{ojs}
 //| echo: false
-cats = Array.from(new Set(Object.values(site.indicators).map(m => m.category)))
-html`<div class="mu-cols">${cats.map(cat => html`<div class="mu-col"><h3>${cat}</h3><div class="mu-list">${Object.entries(site.indicators).filter(([k, m]) => m.category === cat).map(([k, m]) =>
-  html`<a class="mu-list-item" href="indicators/${slug(k)}.html"><b>${m.short}</b><span>${m.unit}</span></a>`)}</div></div>`)}</div>`
+{
+  const s = sau(NCD), a = s[0], b = s.at(-1);
+  return html`<div class="mu-ch-num">3</div>
+  <h2>Chronic disease is the stubborn problem</h2>
+  <p class="mu-big"><b>${fmt(b.value, 1)}%</b> chance of dying aged 30 to 70</p>
+  <p>The risk of dying early from heart disease, cancer, diabetes or chronic lung disease was ${fmt(a.value, 1)}% in ${a.year} and ${fmt(b.value, 1)}% in ${b.year}: no real progress. It is the highest in the GCC, about twice the level in the UAE or Qatar. This is where most of the remaining life-expectancy gap comes from.</p>
+  <p class="mu-src">Source: WHO Global Health Observatory (SDG 3.4.1). <a href="indicators/ncd-mortality.html">Explore the data</a></p>`;
+}
 ```
-
+:::
+::: {.mu-chapter-chart}
 ```{ojs}
 //| echo: false
-md`<p class="mu-note">Download [everything as one CSV](api/v1/all.csv), or see [methods and sources](methods.html) for definitions, licences and why sources differ.</p>`
+storyBars(Plot, latestGcc(NCD), {unit: "% probability of dying aged 30–70", better: "lower", width: chartW})
 ```
+:::
+:::
 
+::: {.mu-chapter}
+::: {.mu-chapter-text}
+```{ojs}
+//| echo: false
+{
+  const s = sau(RTD), a = s[0], b = s.at(-1);
+  return html`<div class="mu-ch-num">4</div>
+  <h2>Road deaths more than halved, yet remain the Gulf's highest</h2>
+  <p class="mu-big"><b>${fmt(b.value, 1)}</b> per 100,000 people</p>
+  <p>Road traffic deaths fell from ${fmt(a.value, 1)} to ${fmt(b.value, 1)} per 100,000 between ${a.year} and ${b.year}, a period of much stricter traffic enforcement. Even so, the rate is about twice that of most neighbours, ranking <b>${rankOf(RTD, "lower")} of 6</b>.</p>
+  <p class="mu-src">Source: WHO Global Health Observatory (SDG 3.6.1). <a href="indicators/road-traffic-deaths.html">Explore the data</a></p>`;
+}
+```
+:::
+::: {.mu-chapter-chart}
+```{ojs}
+//| echo: false
+storyLine(Plot, d3, RTD, {gcc, unit: "deaths per 100,000", width: chartW})
+```
+:::
+:::
+
+::: {.mu-chapter}
+::: {.mu-chapter-text}
+```{ojs}
+//| echo: false
+{
+  const a = ASR[0], b = ASR.at(-1), covid = ASR.find(d => d.year === 2020);
+  return html`<div class="mu-ch-num">5</div>
+  <h2>The long view: the death rate is down ${fmt((1 - b.value / a.value) * 100, 0)}% since ${a.year}</h2>
+  <p class="mu-big"><b>${fmt(b.value, 0)}</b> deaths per 100,000 (age-standardised)</p>
+  <p>Taking out the effect of a changing age structure, Saudis today die at a little over half the rate of ${a.year}. Progress stalled in the 2000s, and COVID-19 caused a sharp spike in 2020${covid ? ` (${fmt(covid.value, 0)})` : ""}, but the long-run trend is clearly down.</p>
+  <p class="mu-src">Source: IHME Global Burden of Disease 2023 (non-commercial use). <a href="causes.html">Explore the data</a></p>`;
+}
+```
+:::
+::: {.mu-chapter-chart}
+```{ojs}
+//| echo: false
+storyLine(Plot, d3, ASR, {gcc: [], unit: "deaths per 100,000", decimals: 0, width: chartW,
+  notes: [{year: 2020, y: ASR.find(d => d.year === 2020)?.value ?? 0, text: "COVID-19"}]})
+```
+:::
+:::
+
+::: {.mu-story-end}
+## What it adds up to
+
+Saudi Arabia has won the battles of the last generation, like child survival and infectious disease. The next gains depend on preventing and managing chronic disease and making roads safer. These are the two areas where the Kingdom is furthest behind its neighbours.
+
+<div class="mu-hero-actions">
+<a class="mu-btn mu-btn-green" href="dashboard.html">Open the full dashboard</a>
+<a class="mu-btn mu-btn-outline" href="indicators/index.html">All 18 indicators</a>
+<a class="mu-btn mu-btn-outline" href="api.html">Use the data</a>
+</div>
+
+<p class="mu-src">Figures update automatically each month from WHO, the World Bank, the UN SDG database and IHME. Numbers in the text are calculated from the latest data. See <a href="methods.html">methods and sources</a>.</p>
 :::

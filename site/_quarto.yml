@@ -18,6 +18,8 @@ website:
     left:
     - href: index.qmd
       text: Home
+    - href: dashboard.qmd
+      text: Dashboard
     - text: Indicators
       menu:
       - href: indicators/index.qmd

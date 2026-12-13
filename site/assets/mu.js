@@ -125,3 +125,46 @@ export function tile(Plot, html, h, meta, {href = null, sources = {}} = {}) {
   </div>`;
   return href ? html`<a class="mu-tile-link" href=${href}>${body}</a>` : body;
 }
+
+// ---- Story charts (landing page) ----
+// Focus country line against the range of the other GCC countries.
+export function storyLine(Plot, d3, rows, {focus = "SAU", gcc = [], unit = "", decimals = 1, width = 640, height = 360, notes = []} = {}) {
+  const mine = rows.filter(d => d.iso3 === focus).sort((a, b) => a.year - b.year);
+  const others = rows.filter(d => gcc.includes(d.iso3) && d.iso3 !== focus);
+  // median of the other GCC countries: robust to one country's odd year
+  const med = d3.rollups(others, v => d3.median(v, d => d.value), d => d.year)
+    .map(([year, value]) => ({year, value})).filter(d => d.year >= mine[0].year).sort((a, b) => a.year - b.year);
+  const ends = [mine[0], mine.at(-1)];
+  return Plot.plot({
+    width, height, marginRight: 175, marginLeft: 48, marginTop: 34,
+    x: {label: null, tickFormat: "d", ticks: 6},
+    y: {label: unit, grid: true, nice: true},
+    marks: [
+      med.length ? Plot.lineY(med, {x: "year", y: "value", stroke: COLORS.gcc, strokeWidth: 2, curve: "monotone-x"}) : null,
+      med.length ? Plot.text([med.at(-1)], {x: "year", y: "value", text: d => `Other GCC (median) ${fmt(d.value, decimals)}`, dx: 8, textAnchor: "start", fill: "#5f6b66", fontSize: 11}) : null,
+      Plot.lineY(mine, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 3, curve: "monotone-x"}),
+      Plot.dot(ends, {x: "year", y: "value", r: 5, fill: COLORS.focus, stroke: "#fff", strokeWidth: 2}),
+      Plot.text([ends[0]], {x: "year", y: "value", text: d => fmt(d.value, decimals), dy: -14, dx: 4, textAnchor: "start", fill: "#0e3b2e", fontWeight: 700, fontSize: 13}),
+      Plot.text([ends[1]], {x: "year", y: "value", text: d => `Saudi Arabia ${fmt(d.value, decimals)}`, dx: 10, textAnchor: "start", fill: "#0b7a55", fontWeight: 700, fontSize: 12}),
+      ...notes.map(n => Plot.text([n], {x: "year", y: "y", text: "text", fill: "#5f6b66", fontSize: 11, textAnchor: n.anchor ?? "middle", dy: n.dy ?? -12})),
+      Plot.tip(mine, Plot.pointerX({x: "year", y: "value", title: d => `Saudi Arabia, ${d.year}: ${fmt(d.value, decimals)} ${unit}`}))
+    ].filter(Boolean)
+  });
+}
+
+// Latest-year horizontal bars for the GCC, focus highlighted.
+export function storyBars(Plot, rows, {focus = "SAU", unit = "", decimals = 1, better = "lower", width = 640, height = 260} = {}) {
+  const data = [...rows].sort((a, b) => better === "lower" ? a.value - b.value : b.value - a.value)
+    .map(d => ({...d, name: d.country.replace("United Arab Emirates", "UAE")}));
+  return Plot.plot({
+    width, height, marginLeft: 100, marginRight: 50,
+    x: {label: unit, grid: true, nice: true},
+    y: {label: null, domain: data.map(d => d.name)},
+    marks: [
+      Plot.barX(data, {x: "value", y: "name", fill: d => d.iso3 === focus ? COLORS.focus : "#c9c9c9", rx: 4, insetTop: 5, insetBottom: 5}),
+      Plot.text(data.filter(d => d.iso3 !== focus), {x: "value", y: "name", text: d => fmt(d.value, decimals), dx: 6, textAnchor: "start", fill: "#3b4a44"}),
+      Plot.text(data.filter(d => d.iso3 === focus), {x: "value", y: "name", text: d => fmt(d.value, decimals), dx: 6, textAnchor: "start", fill: "#0e3b2e", fontWeight: 700}),
+      Plot.ruleX([0])
+    ]
+  });
+}
