@@ -434,19 +434,30 @@ subtitle: "Hospitals, beds, health workforce and services across the Kingdom's 1
 import {fmt, COLORS} from "./assets/mu.js"
 odp = FileAttachment("data/odp.csv").csv({typed: true})
 ometa = FileAttachment("data/odp.json").json()
-themes = [...new Set(Object.values(ometa.indicators).map(m => m.theme))]
-viewof theme = Inputs.radio(themes, {label: "Theme", value: themes[0]})
+themeLabels = ({hospitals_beds: "Hospitals and beds", workforce: "Health workforce", primary_care: "Primary care", activity: "Hospital activity", births: "Births", insurance: "Health insurance", emergency_services: "Red Crescent", registered_practitioners: "Registered practitioners", communicable_disease: "Infectious diseases", prevention: "Prevention", finance: "Health spending", hajj: "Hajj health"})
+themeOrder = Object.keys(themeLabels)
+themes = [...new Set(Object.values(ometa.indicators).map(m => m.theme))].sort((a, b) => (themeOrder.indexOf(a) + 99) % 99 - (themeOrder.indexOf(b) + 99) % 99)
+viewof themeLabel = Inputs.select(themes.map(t => themeLabels[t] ?? t), {label: "Theme", value: themeLabels[themes[0]] ?? themes[0]})
+theme = themes.find(t => (themeLabels[t] ?? t) === themeLabel)
 inds = Object.entries(ometa.indicators).filter(([k, m]) => m.theme === theme)
 viewof indName = Inputs.select(inds.map(([k, m]) => m.name), {label: "Indicator"})
 ind = inds.find(([k, m]) => m.name === indName)[0]
 m = ometa.indicators[ind]
 sectorLabels = ({total: "All sectors", moh: "Ministry of Health", other_gov: "Other government", private: "Private"})
-viewof sectorLabel = m.sectors.length > 1 ? Inputs.radio(m.sectors.map(s => sectorLabels[s] ?? s), {label: "Sector", value: sectorLabels[m.sectors.includes("total") ? "total" : m.sectors[0]] ?? m.sectors[0]}) : Inputs.input(sectorLabels[m.sectors[0]] ?? m.sectors[0])
+viewof sectorLabel = m.sectors.length > 1 ? Inputs.radio(m.sectors.map(s => sectorLabels[s] ?? s), {label: "Sector", value: sectorLabels[defSector] ?? defSector}) : Inputs.input(sectorLabels[m.sectors[0]] ?? m.sectors[0])
 sector = m.sectors.find(s => (sectorLabels[s] ?? s) === sectorLabel)
-rows = odp.filter(d => d.indicator_id === ind && d.sector === sector && d.sex === (m.sexes.includes("both") ? "both" : m.sexes[0]) && d.nationality === (m.nationalities.includes("all") ? "all" : m.nationalities[0]))
+natLabels = ({all: "All", saudi: "Saudi", non_saudi: "Non-Saudi"})
+viewof natLabel = m.nationalities.length > 1 ? Inputs.radio(m.nationalities.map(s => natLabels[s] ?? s), {label: "Nationality", value: natLabels[m.nationalities.includes("all") ? "all" : m.nationalities[0]]}) : Inputs.input(natLabels[m.nationalities[0]] ?? m.nationalities[0])
+nationality = m.nationalities.find(s => (natLabels[s] ?? s) === natLabel)
+rows = odp.filter(d => d.indicator_id === ind && d.sector === sector && d.sex === (m.sexes.includes("both") ? "both" : m.sexes[0]) && d.nationality === nationality)
 nat = rows.filter(d => d.geography_level === "national").sort((a, b) => a.year - b.year)
 reg = rows.filter(d => d.geography_level === "region")
 regYears = [...new Set(reg.map(d => d.year))].sort()
+unitText = ({count: "", persons: "people"})[m.unit] ?? m.unit
+yLabel = m.unit === "count" ? "number" : m.unit
+yearTicks = rs => { const ys = [...new Set(rs.map(d => d.year))].sort(); return ys.length > 12 ? undefined : ys; }
+defSector = regSectors.includes("total") ? "total" : regSectors.length ? regSectors[0] : m.sectors.includes("total") ? "total" : m.sectors[0]
+regSectors = m.sectors.filter(sc => odp.some(d => d.indicator_id === ind && d.sector === sc && d.geography_level === "region"))
 paneW = width >= 1200 ? Math.floor((width - 36) * 1.55 / 2.55) : width
 sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 ```
@@ -455,7 +466,7 @@ sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 //| echo: false
 {
   const last = nat.at(-1), first = nat[0];
-  return html`<p class="mu-headline">${last ? html`<b>${m.name}</b>, Saudi Arabia, ${last.year}: <b>${fmt(last.value, last.value < 100 ? 1 : 0)}</b> ${m.unit}${first && first.year !== last.year ? html`, compared with ${fmt(first.value, first.value < 100 ? 1 : 0)} in ${first.year}` : ""}.` : html`<b>${m.name}</b> (${m.unit}), ${m.years[0]}–${m.years[1]}.`}</p>`;
+  return html`<p class="mu-headline">${last ? html`<b>${m.name}</b>${m.sectors.length > 1 ? ` (${(sectorLabels[sector] ?? sector).toLowerCase()})` : ""}, Saudi Arabia, ${last.year}: <b>${fmt(last.value, last.value < 100 ? 1 : 0)}</b>${unitText ? " " + unitText : ""}${first && first.year !== last.year ? html`, compared with ${fmt(first.value, first.value < 100 ? 1 : 0)} in ${first.year}` : ""}.` : html`<b>${m.name}</b>, ${m.years[0]}–${m.years[1]}.`}</p>`;
 }
 ```
 
@@ -464,14 +475,14 @@ sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 ```{ojs}
 //| echo: false
 viewof regYear = regYears.length ? Inputs.range([regYears[0], regYears.at(-1)], {label: "Year", step: 1, value: regYears.at(-1)}) : Inputs.input(null)
-html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time"}</h3>`
+html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time, Saudi Arabia"}</h3>${!regYears.length && regSectors.length ? html`<p class="mu-note">Regional figures exist for: ${regSectors.map(sc => sectorLabels[sc] ?? sc).join(", ")}. Choose one above to see them.</p>` : ""}`
 ```
 
 ```{ojs}
 //| echo: false
 {
   if (!regYears.length) {
-    return Plot.plot({width: paneW, height: 380, marginLeft: 60, y: {label: m.unit, grid: true, nice: true}, x: {tickFormat: "d", label: null},
+    return Plot.plot({width: paneW, height: 380, marginLeft: 70, y: {label: yLabel, grid: true, nice: true, zero: true}, x: {tickFormat: "d", label: null, ticks: yearTicks(nat)},
       marks: [Plot.lineY(nat, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 3}), Plot.dot(nat, {x: "year", y: "value", fill: COLORS.focus, r: 3}),
               Plot.tip(nat, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${m.unit}`}))]});
   }
@@ -479,7 +490,7 @@ html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time"}</h3>`
   const natV = nat.find(d => d.year === regYear);
   return Plot.plot({
     width: paneW, height: 34 * cur.length + 50, marginLeft: 130, marginRight: 60,
-    x: {label: m.unit, grid: true, nice: true}, y: {label: null, domain: cur.map(d => d.region_en)},
+    x: {label: yLabel, grid: true, nice: true}, y: {label: null, domain: cur.map(d => d.region_en)},
     marks: [
       Plot.barX(cur, {x: "value", y: "region_en", fill: COLORS.focus, rx: 4, insetTop: 6, insetBottom: 6}),
       Plot.text(cur, {x: "value", y: "region_en", text: d => fmt(d.value, d.value < 100 ? 1 : 0), dx: 6, textAnchor: "start", fill: "#3b4a44"}),
@@ -496,14 +507,14 @@ html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time"}</h3>`
 ```{ojs}
 //| echo: false
 regions = [...new Set(reg.map(d => d.region_en))].sort()
-viewof region = regions.length ? Inputs.select(["Saudi Arabia (national)", ...regions], {label: "Trend for"}) : Inputs.input("Saudi Arabia (national)")
+viewof region = regions.length ? Inputs.select([...(nat.length ? ["Saudi Arabia (national)"] : []), ...regions], {label: "Trend for"}) : Inputs.input("Saudi Arabia (national)")
 trend = region === "Saudi Arabia (national)" ? nat : reg.filter(d => d.region_en === region).sort((a, b) => a.year - b.year)
-html`<h3>${region}: trend</h3>`
+regYears.length ? html`<h3>${region}: trend</h3>` : html``
 ```
 
 ```{ojs}
 //| echo: false
-trend.length > 1 ? Plot.plot({width: sideW, height: 320, marginLeft: 60, y: {label: m.unit, grid: true, nice: true, zero: true}, x: {tickFormat: "d", label: null},
+!regYears.length ? html`` : trend.length > 1 ? Plot.plot({width: sideW, height: 320, marginLeft: 70, y: {label: yLabel, grid: true, nice: true, zero: true}, x: {tickFormat: "d", label: null, ticks: yearTicks(trend)},
   marks: [Plot.lineY(trend, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 3}), Plot.dot(trend, {x: "year", y: "value", fill: COLORS.focus, r: 3.5}),
           Plot.tip(trend, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${m.unit}`}))]})
   : html`<p class="mu-note">Only one year is available for this selection.</p>`

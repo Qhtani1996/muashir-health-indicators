@@ -80,6 +80,8 @@ website:
         text: Oman
       - href: countries/qat.qmd
         text: Qatar
+    - href: regions.qmd
+      text: Saudi regions
     - href: causes.qmd
       text: Burden of disease
     - href: api.qmd
@@ -92,7 +94,9 @@ website:
     logo-alt: Mu'ashir logo
   page-footer:
     left: 'Mu''ashir · Data: WHO Global Health Observatory, World Bank WDI, UN SDG
-      Global Database. Not endorsed by WHO, the World Bank or the UN.'
+      Global Database, IHME Global Burden of Disease (non-commercial), and the [Saudi
+      Open Data Platform](https://open.data.gov.sa) under the [Saudi Open Data License](https://open.data.gov.sa/en/pages/policies/license).
+      Not endorsed by any data provider.'
     right: Free and non-commercial · [Data API](/api.html) · [Code on GitHub](https://github.com/Qhtani1996/muashir-health-indicators)
   favicon: favicon.svg
 format:
