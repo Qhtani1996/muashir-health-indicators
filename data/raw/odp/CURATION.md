@@ -1,0 +1,631 @@
+# Curated health indicators from the Saudi Open Data Platform
+
+Built by `build_indicators.py` from the raw downloads in `../files/` (listed in `../manifest.csv`). Neither of those was changed. Re-run `python -I -X utf8 curated/build_indicators.py` then `python -I -X utf8 curated/make_curation_md.py` from the `muashir_odp` folder to rebuild.
+
+**odp_indicators.csv**: 4,016 rows, 130 indicators, years 2017–2026, all 13 administrative regions. It is UTF-8 in long format: one row per indicator × geography × year × sector × sex × nationality.
+
+## How the file was built
+
+- **Editions combined.** MOH republishes each 'last five years' table every year, so the same year appears in 2–4 files. All editions were read. For each data point the value from the most recently updated dataset is kept. Where editions differ by more than 0.5%, the row's `notes` says so, and the larger disagreements are listed under caveats below.
+- **Regions.** MOH tables use 20 health regions/branches. These were summed into the 13 administrative regions: Makkah = Holy Capital + Jeddah + Taif + Qunfudah; Eastern Province = Eastern + Al-Ahsa + Hafr Al-Batin; Asir = Asir + Bishah; Al Jawf = Al Jouf + Qurayyat. Such rows carry the note 'Sum of MOH health regions…'. If a file lacks one of the parts, that administrative region is left out rather than under-counted. Rates (per 10,000 etc.) are never summed and are national only.
+- **Numbers.** Thousands separators, % signs and Arabic digits were removed. '-', 'N/A' and blank cells were dropped (not turned into 0). Values are as published (no rounding or rescaling).
+- **Duplicates.** Combined categories ('Physicians & Dentists', 'Total Nurses and Midwives', 'Total Physicians and Dentists') were dropped because they can be derived. Total rows are kept only as `geography_level=national` or `sector=total`.
+- **Blank fields.** `sector` is blank where it does not apply. `sex=both` and `nationality=all` unless the row is a split.
+
+## Sanity checks
+
+- No negative values. No percentage above 100.
+- Sector parts (MOH + other government + private) equal the published total for every count indicator and year.
+- Saudi + non-Saudi equal the total wherever both are present.
+- Every series has one value per year. Years increase within each series.
+- Regional sums vs national totals: these match except in the cases below, which were kept as published and not fixed:
+  - `phc_visits` 2020: regions sum to 36,179,419, national 43,499,174.
+  - `leprosy_cases` 2022: regions sum to 22, national 28.
+  - `chi_subscribers_private` 2024: regions sum to 12,254,783, national 13,160,633.
+  - MOH workforce 2024: 10 regions only (see the workforce caveat), so the regions do not add up to the national MOH total.
+- Large year-on-year jumps flagged for review (all are in the sources):
+  - `moh_hospital_outpatient_visits` (region Al Baha, moh): 339,008 (2019) → 126,761 (2020)
+  - `srca_road_traffic_reports` (national): 202,514 (2024) → 53,727 (2025)
+  - `hospital_beds` (region Al Baha, private): 130 (2020) → 30 (2021)
+  - `workforce_allied_health` (national, private, saudi): 21,072 (2023) → 65,624 (2024)
+- 68 data points had editions that disagree by more than 0.5%. The large ones are listed under caveats.
+
+## Indicators
+
+Columns: years covered · regional coverage · sectors · breakdowns · source dataset ids (first 8 characters; the full id and page link are in each CSV row).
+
+### Activity
+
+- **`blood_bank_investigations_moh`**: Blood bank investigations (MOH) / الفحوصات في بنوك دم الوزارة. Unit: count.
+  - Laboratory investigations performed by MOH blood banks.
+  - Years: 2017–2024 · national only · sectors: moh
+  - Sources: bfcf6606, d8b063e2
+- **`blood_units_transfused_moh`**: Blood units transfused (MOH blood banks) / وحدات الدم المنقولة (بنوك دم الوزارة). Unit: count.
+  - Blood units transfused in MOH blood banks.
+  - Years: 2017–2024 · national only · sectors: moh
+  - Sources: bfcf6606, d8b063e2
+- **`inpatient_admissions`**: Inpatient admissions / المنومون (حالات الدخول). Unit: count.
+  - Inpatient admissions (cases admitted) in hospitals, by sector.
+  - Years: 2019–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 1a536287, 515b8842
+- **`inpatient_admissions_per_100`**: Inpatient admissions per 100 population / حالات التنويم لكل 100 من السكان. Unit: per 100 population.
+  - Average admissions per 100 population (MOH figure).
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 1a536287, 515b8842
+- **`moh_hospital_outpatient_visits`**: Outpatient (OPD) visits to MOH hospitals / زيارات العيادات الخارجية بمستشفيات الوزارة. Unit: count.
+  - Outpatient department (OPD) visits to MOH hospitals.
+  - Years: 2017–2023 · 13 regions · sectors: moh
+  - Sources: 21a313cc, b0ae51f4
+  - ⚠ Same 2017 header problem as phc_visits. Al Baha falls from 339k (2019) to 127k (2020) (COVID year; as published).
+- **`outpatient_encounters`**: Outpatient encounters (all health facilities) / المراجعات (الزيارات). Unit: count.
+  - Encounters (visits) to health facilities of each sector: PHC, outpatient and emergency visits combined as published.
+  - Years: 2019–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 2df12c1f, a48c8ad2
+- **`outpatient_encounters_per_person`**: Encounters per person per year / متوسط عدد المراجعات للفرد سنوياً. Unit: per person per year.
+  - Average encounters per person per year (MOH figure).
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 2df12c1f, a48c8ad2
+- **`phc_visits`**: Visits to MOH primary health care centres / زيارات مراكز الرعاية الصحية الأولية. Unit: count.
+  - Visits (encounters) to MOH primary health care centres.
+  - Years: 2017–2023 · 13 regions · sectors: moh
+  - Sources: 21a313cc, b0ae51f4
+  - ⚠ The 2024-10 edition (21a313cc) labels a column 2017 but its values are about 3x the 2017 values elsewhere (probably a multi-year sum or header error); the 2025-12 edition (b0ae51f4) is used for every year. In 2020 the regions add up to 36.2M but the published total is 43.5M; both are kept as published.
+
+### Insurance
+
+- **`chi_active_policies`**: Active private health insurance policies (CHI) / عدد الوثائق الصحية النشطة. Unit: policies.
+  - Active health insurance policies in CHI's policy systems.
+  - Years: 2020–2026 · national only · sectors: private
+  - Sources: 16f9368e, 2db640b9, 2f764182, a7232f15, a839610e, e5b64ef5
+- **`chi_insured_private`**: Insured individuals in private health insurance (CHI) / عدد المؤمن لهم في التأمين الصحي الخاص. Unit: persons.
+  - Insured individuals covered by active private health insurance policies (CHI). One point per year: the latest month or quarter published for that year.
+  - Years: 2020–2026 · national only · sectors: private · splits: both/non_saudi, both/saudi
+  - Sources: 16f9368e, 2db640b9, 2f764182, 658cf198, a7232f15, a839610e, e5b64ef5
+  - ⚠ 2020-2021 come from KPI comparison files labelled 'insured' (later files distinguish insured from subscribers). 2022 is Q3 2022 (no Q4 published); 2026 is Q2 2026. Saudi/non-Saudi split only for Dec 2024.
+- **`chi_subscribers_private`**: Subscribers (members) in private health insurance policies (CHI) / عدد المشتركين في وثائق التأمين الصحي الخاص. Unit: persons.
+  - Subscribers (members) in active private health insurance policies (CHI). One point per year; regional rows are Q1 2024 only.
+  - Years: 2020–2026 · 13 regions · sectors: private · splits: both/non_saudi, both/saudi
+  - Sources: 16f9368e, 2db640b9, 2f764182, 45366345, a7232f15, a839610e, e5b64ef5, f95d1cd6
+  - ⚠ Regional rows are a Q1 2024 snapshot (sum 12.25M), while the national 2024 row is Dec 2024 (13.16M); do not compare them directly. The 2026 point is Q2 2026.
+
+### Workforce
+
+- **`dentists_per_10k`**: Dentists per 10,000 population / أطباء الأسنان لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Health workers per 10,000 population, all sectors, as published by MOH in 'Health Resources Indicators per 10,000 population'.
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+- **`midwives_per_10k`**: Midwives per 10,000 population / القابلات لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Health workers per 10,000 population, all sectors, as published by MOH in 'Health Resources Indicators per 10,000 population'.
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+- **`moh_hospital_workforce_allied_health`**: Allied health personnel in MOH hospitals / الفئات الطبية المساعدة في مستشفيات وزارة الصحة. Unit: count.
+  - Staff of this category working in MOH hospitals, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 1bb3f24d
+- **`moh_hospital_workforce_dentists`**: Dentists in MOH hospitals / أطباء الأسنان في مستشفيات وزارة الصحة. Unit: count.
+  - Staff of this category working in MOH hospitals, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 1bb3f24d
+- **`moh_hospital_workforce_midwives`**: Midwives in MOH hospitals / القابلات في مستشفيات وزارة الصحة. Unit: count.
+  - Staff of this category working in MOH hospitals, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 1bb3f24d
+- **`moh_hospital_workforce_nurses`**: Nurses in MOH hospitals / التمريض في مستشفيات وزارة الصحة. Unit: count.
+  - Staff of this category working in MOH hospitals, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 1bb3f24d
+- **`moh_hospital_workforce_pharmacists`**: Pharmacists in MOH hospitals / الصيادلة في مستشفيات وزارة الصحة. Unit: count.
+  - Staff of this category working in MOH hospitals, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 1bb3f24d
+- **`moh_hospital_workforce_physicians`**: Physicians in MOH hospitals / الأطباء في مستشفيات وزارة الصحة. Unit: count.
+  - Staff of this category working in MOH hospitals, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 1bb3f24d
+- **`nurses_midwives_per_10k`**: Nurses incl. midwives per 10,000 population / التمريض شاملاً القابلات لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Health workers per 10,000 population, all sectors, as published by MOH in 'Health Resources Indicators per 10,000 population'.
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+- **`nurses_per_10k`**: Nurses per 10,000 population / التمريض لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Health workers per 10,000 population, all sectors, as published by MOH in 'Health Resources Indicators per 10,000 population'.
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+- **`pharmacists_per_10k`**: Pharmacists per 10,000 population / الصيادلة لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Health workers per 10,000 population, all sectors, as published by MOH in 'Health Resources Indicators per 10,000 population'.
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+- **`phc_workforce_allied_health`**: Allied health personnel in MOH primary health care centres / الفئات الطبية المساعدة في مراكز الرعاية الأولية. Unit: count.
+  - Staff of this category working in MOH primary health care centres, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 4d1caf0d
+- **`phc_workforce_dentists`**: Dentists in MOH primary health care centres / أطباء الأسنان في مراكز الرعاية الأولية. Unit: count.
+  - Staff of this category working in MOH primary health care centres, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 4d1caf0d
+- **`phc_workforce_midwives`**: Midwives in MOH primary health care centres / القابلات في مراكز الرعاية الأولية. Unit: count.
+  - Staff of this category working in MOH primary health care centres, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 4d1caf0d
+- **`phc_workforce_nurses`**: Nurses in MOH primary health care centres / التمريض في مراكز الرعاية الأولية. Unit: count.
+  - Staff of this category working in MOH primary health care centres, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 4d1caf0d
+- **`phc_workforce_pharmacists`**: Pharmacists in MOH primary health care centres / الصيادلة في مراكز الرعاية الأولية. Unit: count.
+  - Staff of this category working in MOH primary health care centres, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 4d1caf0d
+- **`phc_workforce_physicians`**: Physicians in MOH primary health care centres / الأطباء في مراكز الرعاية الأولية. Unit: count.
+  - Staff of this category working in MOH primary health care centres, by nationality.
+  - Years: 2019–2023 · national only · sectors: moh · splits: both/non_saudi, both/saudi
+  - Sources: 4d1caf0d
+- **`physicians_dentists_per_10k`**: Physicians incl. dentists per 10,000 population / الأطباء شاملاً أطباء الأسنان لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Health workers per 10,000 population, all sectors, as published by MOH in 'Health Resources Indicators per 10,000 population'.
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+- **`physicians_per_10k`**: Physicians per 10,000 population / الأطباء لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Health workers per 10,000 population, all sectors, as published by MOH in 'Health Resources Indicators per 10,000 population'.
+  - Years: 2019–2024 · national only · sectors: total
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+- **`workforce_allied_health`**: Allied health personnel (health workforce) / الفئات الطبية المساعدة (القوى العاملة الصحية). Unit: count.
+  - Head count of the health worker category. National rows by sector (and Saudi/non-Saudi for MOH, other government and private); regional rows for MOH and private sector in 2024, by sex and nationality.
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total · splits: both/non_saudi, both/saudi, female/all, female/non_saudi, female/saudi, male/all, male/non_saudi, male/saudi
+  - Sources: 15c24861, 28a89209, 2d65e2c9, 480da49f, 481e306f, 4d39d257, 5a49030d, 883fca59, bdbee141, ca930cd0, f751b3e8
+  - ⚠ Private-sector allied health jumps from 38,114 (2023) to 87,306 (2024), and the Saudi share from 55.3% to 75.2%: probably a coverage or definition change in 2024.
+- **`workforce_allied_health_saudi_pct`**: Allied health personnel: Saudi share / الفئات الطبية المساعدة: نسبة السعوديين. Unit: percent.
+  - Share of the category who are Saudi nationals (%), by sector, from 'Health Manpower in KSA Health Sectors'.
+  - Years: 2017–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 28a89209, 481e306f, 883fca59
+- **`workforce_dentists`**: Dentists (health workforce) / أطباء الأسنان (القوى العاملة الصحية). Unit: count.
+  - Head count of the health worker category. National rows by sector (and Saudi/non-Saudi for MOH, other government and private); regional rows for MOH and private sector in 2024, by sex and nationality.
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total · splits: both/non_saudi, both/saudi, female/all, female/non_saudi, female/saudi, male/all, male/non_saudi, male/saudi
+  - Sources: 15c24861, 28a89209, 2d65e2c9, 480da49f, 481e306f, 4d39d257, 5a49030d, 883fca59, bdbee141, ca930cd0, f751b3e8
+  - ⚠ MOH regional rows (2024) come from a file titled '2025G' that repeats 2024 data. It omits Tabuk, Najran and Qunfudah, so Tabuk, Najran and Makkah have no MOH regional rows and the regions do not add up to the national MOH total. Private regional rows (2024) do add up to the national private total.
+- **`workforce_dentists_saudi_pct`**: Dentists: Saudi share / أطباء الأسنان: نسبة السعوديين. Unit: percent.
+  - Share of the category who are Saudi nationals (%), by sector, from 'Health Manpower in KSA Health Sectors'.
+  - Years: 2017–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 28a89209, 481e306f, 883fca59
+- **`workforce_midwives`**: Midwives (health workforce) / القابلات (القوى العاملة الصحية). Unit: count.
+  - Head count of the health worker category. National rows by sector (and Saudi/non-Saudi for MOH, other government and private); regional rows for MOH and private sector in 2024, by sex and nationality.
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total · splits: both/non_saudi, both/saudi, female/all, female/non_saudi, female/saudi, male/all, male/non_saudi, male/saudi
+  - Sources: 15c24861, 28a89209, 2d65e2c9, 480da49f, 481e306f, 4d39d257, 5a49030d, 883fca59, bdbee141, ca930cd0, f751b3e8
+  - ⚠ MOH regional rows (2024) come from a file titled '2025G' that repeats 2024 data. It omits Tabuk, Najran and Qunfudah, so Tabuk, Najran and Makkah have no MOH regional rows and the regions do not add up to the national MOH total. Private regional rows (2024) do add up to the national private total.
+- **`workforce_midwives_saudi_pct`**: Midwives: Saudi share / القابلات: نسبة السعوديين. Unit: percent.
+  - Share of the category who are Saudi nationals (%), by sector, from 'Health Manpower in KSA Health Sectors'.
+  - Years: 2017–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 28a89209, 481e306f, 883fca59
+- **`workforce_nurses`**: Nurses (health workforce) / التمريض (القوى العاملة الصحية). Unit: count.
+  - Head count of the health worker category. National rows by sector (and Saudi/non-Saudi for MOH, other government and private); regional rows for MOH and private sector in 2024, by sex and nationality.
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total · splits: both/non_saudi, both/saudi, female/all, female/non_saudi, female/saudi, male/all, male/non_saudi, male/saudi
+  - Sources: 15c24861, 28a89209, 2d65e2c9, 480da49f, 481e306f, 4d39d257, 5a49030d, 883fca59, bdbee141, ca930cd0, f751b3e8
+  - ⚠ MOH regional rows (2024) come from a file titled '2025G' that repeats 2024 data. It omits Tabuk, Najran and Qunfudah, so Tabuk, Najran and Makkah have no MOH regional rows and the regions do not add up to the national MOH total. Private regional rows (2024) do add up to the national private total.
+- **`workforce_nurses_saudi_pct`**: Nurses: Saudi share / التمريض: نسبة السعوديين. Unit: percent.
+  - Share of the category who are Saudi nationals (%), by sector, from 'Health Manpower in KSA Health Sectors'.
+  - Years: 2017–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 28a89209, 481e306f, 883fca59
+- **`workforce_pharmacists`**: Pharmacists (health workforce) / الصيادلة (القوى العاملة الصحية). Unit: count.
+  - Head count of the health worker category. National rows by sector (and Saudi/non-Saudi for MOH, other government and private); regional rows for MOH and private sector in 2024, by sex and nationality.
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total · splits: both/non_saudi, both/saudi, female/all, female/non_saudi, female/saudi, male/all, male/non_saudi, male/saudi
+  - Sources: 15c24861, 28a89209, 2d65e2c9, 480da49f, 481e306f, 4d39d257, 5a49030d, 883fca59, bdbee141, ca930cd0, f751b3e8
+  - ⚠ MOH regional rows (2024) come from a file titled '2025G' that repeats 2024 data. It omits Tabuk, Najran and Qunfudah, so Tabuk, Najran and Makkah have no MOH regional rows and the regions do not add up to the national MOH total. Private regional rows (2024) do add up to the national private total.
+- **`workforce_pharmacists_saudi_pct`**: Pharmacists: Saudi share / الصيادلة: نسبة السعوديين. Unit: percent.
+  - Share of the category who are Saudi nationals (%), by sector, from 'Health Manpower in KSA Health Sectors'.
+  - Years: 2017–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 28a89209, 481e306f, 883fca59
+- **`workforce_physicians`**: Physicians (health workforce) / الأطباء (القوى العاملة الصحية). Unit: count.
+  - Head count of the health worker category. National rows by sector (and Saudi/non-Saudi for MOH, other government and private); regional rows for MOH and private sector in 2024, by sex and nationality.
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total · splits: both/non_saudi, both/saudi, female/all, female/non_saudi, female/saudi, male/all, male/non_saudi, male/saudi
+  - Sources: 15c24861, 28a89209, 2d65e2c9, 480da49f, 481e306f, 4d39d257, 5a49030d, 883fca59, bdbee141, ca930cd0, f751b3e8
+  - ⚠ MOH regional rows (2024) come from a file titled '2025G' that repeats 2024 data. It omits Tabuk, Najran and Qunfudah, so Tabuk, Najran and Makkah have no MOH regional rows and the regions do not add up to the national MOH total. Private regional rows (2024) do add up to the national private total.
+- **`workforce_physicians_saudi_pct`**: Physicians: Saudi share / الأطباء: نسبة السعوديين. Unit: percent.
+  - Share of the category who are Saudi nationals (%), by sector, from 'Health Manpower in KSA Health Sectors'.
+  - Years: 2017–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 28a89209, 481e306f, 883fca59
+
+### Finance
+
+- **`government_budget_bn_sar`**: Total government budget appropriation / إجمالي ميزانية الدولة المعتمدة. Unit: billion SAR.
+  - Total government budget appropriation, billion SAR (as given in the MOH table).
+  - Years: 2018–2024 · national only · sectors: –
+  - Sources: 9599abe3, a6579097
+- **`moh_budget_bn_sar`**: MOH budget appropriation / ميزانية وزارة الصحة المعتمدة. Unit: billion SAR.
+  - MOH budget appropriation, billion SAR.
+  - Years: 2018–2024 · national only · sectors: –
+  - Sources: 9599abe3, a6579097
+  - ⚠ The 2024 edition gives 111.7 bn for 2022, the 2026 edition 106.4 bn (and 105.0 vs 104.3 for 2023). Likely appropriation vs actual or a revision; the newest edition is kept.
+- **`moh_budget_share_pct`**: MOH budget as share of government budget / نسبة ميزانية وزارة الصحة من ميزانية الدولة. Unit: percent.
+  - MOH budget as a percentage of the government budget.
+  - Years: 2018–2024 · national only · sectors: –
+  - Sources: 9599abe3, a6579097
+  - ⚠ Follows the moh_budget_bn_sar revision (11.2% vs 10.7% for 2022).
+
+### Hajj
+
+- **`hajj_heat_exhaustion_cases`**: Heat exhaustion cases among Hajj pilgrims / حالات الإجهاد الحراري بين الحجاج. Unit: count.
+  - Count during the Hajj season (all Hajj sites), national total; the year is the Gregorian equivalent the source gives for the Hijri Hajj year.
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 00c6cb1c, ac3fd94b, ddac414c
+- **`hajj_heat_stroke_cases`**: Heat stroke cases among Hajj pilgrims / حالات ضربات الشمس بين الحجاج. Unit: count.
+  - Count during the Hajj season (all Hajj sites), national total; the year is the Gregorian equivalent the source gives for the Hijri Hajj year.
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 0681e3ba, 4951b188, b924bb8a, fecada64
+  - ⚠ Editions disagree strongly: 2023 (1444H) = 1,120 in the 2024-11/2025-07 editions vs 10,555 in the 2025-09/11 editions; 2019 = 30 vs 157; 2021 = 0 vs 46. The newest edition is kept. Treat this series with caution.
+- **`hajj_pilgrim_deaths`**: Deaths among Hajj pilgrims (Hajj season) / الوفيات بين الحجاج (موسم الحج). Unit: count.
+  - Count during the Hajj season (all Hajj sites), national total; the year is the Gregorian equivalent the source gives for the Hijri Hajj year.
+  - Years: 2019–2023 · national only · sectors: –
+  - Sources: dc8302c7
+
+### Hospitals Beds
+
+- **`hospital_beds`**: Hospital beds / أسرة المستشفيات. Unit: count.
+  - Number of hospital beds at year end. National rows by sector; regional rows for MOH and private beds only (other-government beds are not published by region).
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total
+  - Sources: 217b14c5, 4f5af065, 5b28af93, 61da4ece, 92925d63, bf0696ad
+- **`hospital_beds_per_10k`**: Hospital beds per 10,000 population / الأسرة لكل 10,000 من السكان. Unit: per 10,000 population.
+  - Hospital beds per 10,000 population, as computed and published by MOH (national only, by sector).
+  - Years: 2019–2024 · national only · sectors: moh, other_gov, private, total
+  - Sources: 5b28af93, 5e4a0391, 61da4ece, a04f10ef, a5bcc321
+  - ⚠ Editions disagree slightly for 2023 (24.0 in the 2024 edition vs 23.6/23.7 later); the newest edition is kept.
+- **`hospitals`**: Hospitals / المستشفيات. Unit: count.
+  - Number of hospitals at year end. National rows by sector (MOH, other government, private, total); regional rows for MOH and private hospitals only.
+  - Years: 2017–2024 · 13 regions · sectors: moh, other_gov, private, total
+  - Sources: 217b14c5, 4f5af065, 5b28af93, 61da4ece, 92925d63, bf0696ad
+  - ⚠ Other-government hospitals have no regional breakdown in the sources. Private hospitals in Al Baha drop from 2 (130 beds) in 2020 to 1 (30 beds) in 2021, as published.
+- **`private_medical_complexes`**: Private medical complexes (polyclinics) / المجمعات الطبية الخاصة. Unit: count.
+  - Private medical complexes (polyclinics), by MOH health region aggregated to administrative region.
+  - Years: 2018–2024 · 13 regions · sectors: private
+  - Sources: 92925d63, bf0696ad
+
+### Prevention
+
+- **`immunization_coverage_bcg`**: Basic immunization coverage: BCG vaccine / تغطية التطعيمات الأساسية: لقاح الدرن (BCG). Unit: percent.
+  - Basic immunization coverage (%) for the vaccine, national.
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 77efdcc1, 99e98d0e, b019a95d
+- **`immunization_coverage_hexavalent`**: Basic immunization coverage: Hexavalent vaccine / تغطية التطعيمات الأساسية: اللقاح السداسي. Unit: percent.
+  - Basic immunization coverage (%) for the vaccine, national.
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 77efdcc1, 99e98d0e, b019a95d
+- **`immunization_coverage_mmr`**: Basic immunization coverage: MMR vaccine / تغطية التطعيمات الأساسية: لقاح الحصبة والنكاف والحصبة الألمانية. Unit: percent.
+  - Basic immunization coverage (%) for the vaccine, national.
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 77efdcc1, 99e98d0e, b019a95d
+- **`immunization_coverage_opv`**: Basic immunization coverage: Oral polio vaccine (OPV) / تغطية التطعيمات الأساسية: لقاح شلل الأطفال الفموي. Unit: percent.
+  - Basic immunization coverage (%) for the vaccine, national.
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 77efdcc1, 99e98d0e, b019a95d
+- **`immunization_coverage_pcv`**: Basic immunization coverage: Pneumococcal conjugate vaccine (PCV) / تغطية التطعيمات الأساسية: لقاح المكورات الرئوية المقترن. Unit: percent.
+  - Basic immunization coverage (%) for the vaccine, national.
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 77efdcc1, 99e98d0e, b019a95d
+
+### Communicable Disease
+
+- **`leprosy_cases`**: Reported leprosy cases / حالات الجذام المبلغ عنها. Unit: count.
+  - Reported leprosy cases by MOH health region, aggregated to administrative region.
+  - Years: 2018–2024 · 13 regions · sectors: –
+  - Sources: 00bc9bc1, 3864985b, a8cff8d7
+  - ⚠ In 2022 the regions sum to 22 while the published total is 28.
+- **`notifiable_bacillary_dysentery_cases`**: Reported cases: Bacillary dysentery (Shigellosis) / الحالات المبلغ عنها: الزحار العصوي (الشيغيلا). Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_bacillary_dysentery_incidence`**: Incidence: Bacillary dysentery (Shigellosis) / معدل الإصابة: الزحار العصوي (الشيغيلا). Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_brucellosis_cases`**: Reported cases: Brucellosis / الحالات المبلغ عنها: الحمى المالطية (البروسيلا). Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_brucellosis_incidence`**: Incidence: Brucellosis / معدل الإصابة: الحمى المالطية (البروسيلا). Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_chickenpox_cases`**: Reported cases: Chickenpox / الحالات المبلغ عنها: الجديري المائي. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_chickenpox_incidence`**: Incidence: Chickenpox / معدل الإصابة: الجديري المائي. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_cholera_cases`**: Reported cases: Cholera / الحالات المبلغ عنها: الكوليرا. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_cholera_incidence`**: Incidence: Cholera / معدل الإصابة: الكوليرا. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_dengue_fever_cases`**: Reported cases: Dengue fever / الحالات المبلغ عنها: حمى الضنك. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_dengue_fever_incidence`**: Incidence: Dengue fever / معدل الإصابة: حمى الضنك. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_diphtheria_cases`**: Reported cases: Diphtheria / الحالات المبلغ عنها: الدفتيريا. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_diphtheria_incidence`**: Incidence: Diphtheria / معدل الإصابة: الدفتيريا. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_a_cases`**: Reported cases: Hepatitis A / الحالات المبلغ عنها: التهاب الكبد أ. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_a_incidence`**: Incidence: Hepatitis A / معدل الإصابة: التهاب الكبد أ. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_b_cases`**: Reported cases: Hepatitis B / الحالات المبلغ عنها: التهاب الكبد ب. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_b_incidence`**: Incidence: Hepatitis B / معدل الإصابة: التهاب الكبد ب. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_c_antibody_cases`**: Reported cases: Hepatitis C ( HCV-AB) / الحالات المبلغ عنها: التهاب الكبد ج (الأجسام المضادة). Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_c_antibody_incidence`**: Incidence: Hepatitis C ( HCV-AB) / معدل الإصابة: التهاب الكبد ج (الأجسام المضادة). Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_c_pcr_cases`**: Reported cases: Hepatitis C (PCR) / الحالات المبلغ عنها: التهاب الكبد ج (PCR). Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2018–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_hepatitis_c_pcr_incidence`**: Incidence: Hepatitis C (PCR) / معدل الإصابة: التهاب الكبد ج (PCR). Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2018–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_khurma_fever_cases`**: Reported cases: Khurma fever / الحالات المبلغ عنها: حمى الخمرة. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_khurma_fever_incidence`**: Incidence: Khurma fever / معدل الإصابة: حمى الخمرة. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_measles_cases`**: Reported cases: Measles / الحالات المبلغ عنها: الحصبة. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_measles_incidence`**: Incidence: Measles / معدل الإصابة: الحصبة. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningitis_cases`**: Reported cases: Meningitis (other causes) / الحالات المبلغ عنها: التهاب السحايا (أخرى). Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningitis_haemophilus_cases`**: Reported cases: Meningitis, haemophilus / الحالات المبلغ عنها: التهاب السحايا بالمستدمية. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningitis_haemophilus_incidence`**: Incidence: Meningitis, haemophilus / معدل الإصابة: التهاب السحايا بالمستدمية. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningitis_incidence`**: Incidence: Meningitis (other causes) / معدل الإصابة: التهاب السحايا (أخرى). Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningitis_pneumococcal_cases`**: Reported cases: Meningitis pneumococcal / الحالات المبلغ عنها: التهاب السحايا بالمكورات الرئوية. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningitis_pneumococcal_incidence`**: Incidence: Meningitis pneumococcal / معدل الإصابة: التهاب السحايا بالمكورات الرئوية. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningococcal_meningitis_cases`**: Reported cases: Meningococcal meningitis / الحالات المبلغ عنها: التهاب السحايا بالمكورات السحائية. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_meningococcal_meningitis_incidence`**: Incidence: Meningococcal meningitis / معدل الإصابة: التهاب السحايا بالمكورات السحائية. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_mumps_cases`**: Reported cases: Mumps / الحالات المبلغ عنها: النكاف. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_mumps_incidence`**: Incidence: Mumps / معدل الإصابة: النكاف. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_other_infectious_hepatitis_cases`**: Reported cases: Other infectious hepatitis / الحالات المبلغ عنها: التهابات الكبد المعدية الأخرى. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_other_infectious_hepatitis_incidence`**: Incidence: Other infectious hepatitis / معدل الإصابة: التهابات الكبد المعدية الأخرى. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_rabies_cases`**: Reported cases: Rabies / الحالات المبلغ عنها: داء الكلب. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_rabies_incidence`**: Incidence: Rabies / معدل الإصابة: داء الكلب. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_rubella_cases`**: Reported cases: Rubella / الحالات المبلغ عنها: الحصبة الألمانية. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_rubella_incidence`**: Incidence: Rubella / معدل الإصابة: الحصبة الألمانية. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_salmonellosis_cases`**: Reported cases: Salmonella / الحالات المبلغ عنها: السالمونيلا. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_salmonellosis_incidence`**: Incidence: Salmonella / معدل الإصابة: السالمونيلا. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_tb_pulmonary_reported_cases`**: Reported cases: Pulmonary T.B. / الحالات المبلغ عنها: السل الرئوي. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2023 · national only · sectors: –
+  - Sources: 45e14a66
+- **`notifiable_tb_pulmonary_reported_incidence`**: Incidence: Pulmonary T.B. / معدل الإصابة: السل الرئوي. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2023 · national only · sectors: –
+  - Sources: 45e14a66
+- **`notifiable_tetanus_neonatorum_cases`**: Reported cases: Tetanus neonatorum / الحالات المبلغ عنها: كزاز الوليد. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_tetanus_neonatorum_incidence`**: Incidence: Tetanus neonatorum / معدل الإصابة: كزاز الوليد. Unit: per 1,000 live births.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_typhoid_and_paratyphoid_cases`**: Reported cases: Typhoid & Paratyphoid / الحالات المبلغ عنها: التيفوئيد والباراتيفوئيد. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_typhoid_and_paratyphoid_incidence`**: Incidence: Typhoid & Paratyphoid / معدل الإصابة: التيفوئيد والباراتيفوئيد. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_whooping_cough_cases`**: Reported cases: Whooping cough / الحالات المبلغ عنها: السعال الديكي. Unit: count.
+  - Reported cases of the notifiable disease (MOH surveillance).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`notifiable_whooping_cough_incidence`**: Incidence: Whooping cough / معدل الإصابة: السعال الديكي. Unit: per 100,000 population.
+  - Incidence of the notifiable disease as published by MOH (per 100,000 population; neonatal tetanus per 1,000 live births).
+  - Years: 2017–2024 · national only · sectors: –
+  - Sources: 3aca77ac, 45e14a66
+- **`schistosomiasis_cases`**: Reported schistosomiasis (bilharzia) cases / حالات البلهارسيا المبلغ عنها. Unit: count.
+  - Reported schistosomiasis (bilharzia) cases, national.
+  - Years: 2020–2024 · national only · sectors: –
+  - Sources: 431adf63, bd5b3dce
+- **`schistosomiasis_prevalence`**: Schistosomiasis prevalence / معدل انتشار البلهارسيا. Unit: per 100,000 population.
+  - Overall schistosomiasis prevalence per 100,000 population.
+  - Years: 2020–2024 · national only · sectors: –
+  - Sources: 431adf63, bd5b3dce
+- **`tb_incidence_all`**: TB incidence (pulmonary + extra-pulmonary) / معدل الإصابة بالسل (الرئوي وخارج الرئة). Unit: per 100,000 population.
+  - Tuberculosis incidence per 100,000 population (MOH table of immunization-targeted diseases).
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 76ce1c8a, a23cdaa5, ef4f7dad
+  - ⚠ Revised between editions by up to 8% (2021: 7.72 vs 8.37); the newest is kept. The pulmonary and extra-pulmonary series are revised too.
+- **`tb_incidence_extrapulmonary`**: Extra-pulmonary TB incidence / معدل الإصابة بالسل خارج الرئة. Unit: per 100,000 population.
+  - Tuberculosis incidence per 100,000 population (MOH table of immunization-targeted diseases).
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 76ce1c8a, a23cdaa5, ef4f7dad
+- **`tb_incidence_pulmonary`**: Pulmonary TB incidence / معدل الإصابة بالسل الرئوي. Unit: per 100,000 population.
+  - Tuberculosis incidence per 100,000 population (MOH table of immunization-targeted diseases).
+  - Years: 2019–2024 · national only · sectors: –
+  - Sources: 76ce1c8a, a23cdaa5, ef4f7dad
+  - ⚠ Revised between editions (2020-2023 lowered by 2-4% in the 2025-11 edition).
+- **`visceral_leishmaniasis_cases`**: Reported visceral leishmaniasis cases / حالات اللشمانيا الحشوية المبلغ عنها. Unit: count.
+  - Reported visceral leishmaniasis cases. Sources list only regions with cases; unlisted regions are absent rather than zero.
+  - Years: 2017–2024 · 6 regions · sectors: –
+  - Sources: 55939310, d45a6f11, e61ca549
+
+### Births
+
+- **`live_births`**: Live births in hospitals / المواليد الأحياء في المستشفيات. Unit: count.
+  - Live births in hospitals in 2024, by sector (total = all health sectors).
+  - Years: 2024 · 13 regions · sectors: moh, other_gov, private, total
+  - Sources: 02a3e35a, 28bd59a0, 404e1c5b, 8861d0ef
+  - ⚠ 2024 only. Older MOH delivery tables for 2017-2019 on the platform return 'NO DATA FOUND'.
+- **`live_births_caesarean`**: Live births by caesarean section / المواليد الأحياء بولادة قيصرية. Unit: count.
+  - Live births by caesarean section in 2024, by sector.
+  - Years: 2024 · 13 regions · sectors: moh, other_gov, private, total
+  - Sources: 02a3e35a, 28bd59a0, 404e1c5b, 8861d0ef
+- **`moh_caesarean_deliveries`**: Caesarean deliveries in MOH hospitals / الولادات القيصرية في مستشفيات الوزارة. Unit: count.
+  - Caesarean-section deliveries in MOH hospitals (2023).
+  - Years: 2023 · 13 regions · sectors: moh
+  - Sources: fd34ba29
+- **`moh_deliveries`**: Deliveries in MOH hospitals / الولادات في مستشفيات وزارة الصحة. Unit: count.
+  - Total deliveries in MOH hospitals (2023 yearbook table).
+  - Years: 2023 · 13 regions · sectors: moh
+  - Sources: fd34ba29
+
+### Primary Care
+
+- **`phc_centres`**: Primary health care centres (MOH) / مراكز الرعاية الصحية الأولية (وزارة الصحة). Unit: count.
+  - MOH primary health care centres in operation.
+  - Years: 2019–2024 · 13 regions · sectors: moh
+  - Sources: 1a2359ea, 25057d30, dd42bdb8
+- **`phc_centres_per_10k`**: MOH primary health care centres per 10,000 population / مراكز الرعاية الأولية لكل 10,000 من السكان. Unit: per 10,000 population.
+  - MOH primary health care centres per 10,000 population (MOH figure).
+  - Years: 2019–2024 · national only · sectors: moh
+  - Sources: 5e4a0391, a04f10ef, a5bcc321
+
+### Registered Practitioners
+
+- **`scfhs_practitioners_by_field_snapshot`**: SCFHS-registered practitioners (all fields) / الممارسون الصحيون المسجلون (جميع المجالات). Unit: count.
+  - Practitioners registered with SCFHS across all professional fields, by nationality: a single undated snapshot.
+  - Years: 2025 · national only · sectors: – · splits: both/non_saudi, both/saudi
+  - Sources: 9e9b72c5
+- **`scfhs_practitioners_dentistry`**: SCFHS-registered practitioners: Dentistry and related specialties / الممارسون الصحيون المسجلون في الهيئة: طب الأسنان والتخصصات المساندة. Unit: count.
+  - Practitioners registered with the Saudi Commission for Health Specialties in this professional field, summed over all ranks (consultant, specialist, etc.).
+  - Years: 2018–2026 · national only · sectors: –
+  - Sources: 13b03f49
+- **`scfhs_practitioners_health_admin_community`**: SCFHS-registered practitioners: Health administration and community health / الممارسون الصحيون المسجلون في الهيئة: الإدارة الصحية وصحة المجتمع. Unit: count.
+  - Practitioners registered with the Saudi Commission for Health Specialties in this professional field, summed over all ranks (consultant, specialist, etc.).
+  - Years: 2018–2026 · national only · sectors: –
+  - Sources: 13532ced
+- **`scfhs_practitioners_medicine`**: SCFHS-registered practitioners: Medicine and surgery / الممارسون الصحيون المسجلون في الهيئة: الطب البشري. Unit: count.
+  - Practitioners registered with the Saudi Commission for Health Specialties in this professional field, summed over all ranks (consultant, specialist, etc.).
+  - Years: 2018–2026 · national only · sectors: –
+  - Sources: 33beac03
+  - ⚠ The latest year (2026) is probably part-year. SCFHS registration counts differ from MOH 'workforce' head counts (registration vs employment).
+- **`scfhs_practitioners_pharmacy`**: SCFHS-registered practitioners: Pharmacists and pharmacy technicians / الممارسون الصحيون المسجلون في الهيئة: الصيادلة وفنيو الصيدلة. Unit: count.
+  - Practitioners registered with the Saudi Commission for Health Specialties in this professional field, summed over all ranks (consultant, specialist, etc.).
+  - Years: 2018–2026 · national only · sectors: –
+  - Sources: a8d71cf8
+- **`scfhs_practitioners_podiatry`**: SCFHS-registered practitioners: Podiatric medicine and therapy / الممارسون الصحيون المسجلون في الهيئة: طب وعلاج البودياتري. Unit: count.
+  - Practitioners registered with the Saudi Commission for Health Specialties in this professional field, summed over all ranks (consultant, specialist, etc.).
+  - Years: 2018–2026 · national only · sectors: –
+  - Sources: b95047b0
+- **`scfhs_practitioners_therapy_rehabilitation`**: SCFHS-registered practitioners: Therapy and rehabilitation / الممارسون الصحيون المسجلون في الهيئة: العلاج والتأهيل. Unit: count.
+  - Practitioners registered with the Saudi Commission for Health Specialties in this professional field, summed over all ranks (consultant, specialist, etc.).
+  - Years: 2018–2026 · national only · sectors: –
+  - Sources: 2124bac4
+
+### Emergency Services
+
+- **`srca_cases_transported`**: Cases given first aid and transported by Red Crescent ambulances / الحالات التي قدمت لها الإسعافات الأولية ونقلت بإسعاف الهلال الأحمر. Unit: count.
+  - Cases given first aid and transported by Saudi Red Crescent ambulances (MOH Statistical Yearbook table).
+  - Years: 2017–2024 · 13 regions · sectors: –
+  - Sources: 2c70d7ed, e05d634f, f774ae76
+  - ⚠ The 2025-08/09 editions give 840,312 for 2023, while the 2025-12 edition gives 580,957 (every region lower). The newest edition is kept, but 2023 is uncertain.
+- **`srca_emergency_calls`**: Ambulance emergency reports received (Red Crescent) / البلاغات الإسعافية (هيئة الهلال الأحمر). Unit: count.
+  - Ambulance emergency reports received by the Saudi Red Crescent Authority, by region.
+  - Years: 2025 · 13 regions · sectors: –
+  - Sources: a78e6d11
+- **`srca_road_traffic_reports`**: Ambulance reports for road traffic accidents (Red Crescent) / البلاغات الإسعافية للحوادث المرورية. Unit: count.
+  - Ambulance reports for road traffic accidents, by region (Saudi Red Crescent Authority).
+  - Years: 2024–2025 · 13 regions · sectors: –
+  - Sources: 23d1fe79, 65dcd11f
+  - ⚠ 2024 covers all 13 regions (202,514). The 2025 file covers 11 regions only (no Riyadh or Makkah) and totals 53,727, so 2024 and 2025 are NOT comparable nationally.
+
+## Promising datasets skipped (and why)
+
+- **MOH Statistical Yearbook XLS tables 1999–2012 (e.g. 'Health Centres in MOH by Regions', 'Total Manpower in MOH by Category and Regions', 'Inpatients & Selected Indicators … by Region', 'Deliveries in MOH Hospitals by Type of Delivery and Region')**: One file per edition with bilingual, merged-cell layouts, Hijri column years and changing region lists. They would extend PHC, beds, workforce and deliveries back to ~1999, but each needs hand-checked parsing. This is the best next step for long series.
+- **Single-year 2017–2019 CSV yearbook tables (deliveries, home health care, private polyclinic manpower)**: Many return 'NO DATA FOUND' on the platform (e.g. 7637e614, af971fe1, ff9a479c, b2289f5f births by status, bc302ade).
+- **Health Manpower in MoH Branches Offices 2024G VERSION 1 (064e8aca)**: Truncated: only 4 of 20 health regions. Its 2025G replacement (ca930cd0) was used instead.
+- **Health Manpower in the Private Sector … 2025 (213df4f5)**: Repeats the 2024 file (5a49030d), with the same regional totals.
+- **Other-government-sector manpower by agency (8c2607d8, 2789326c)**: Broken down by agency (National Guard, Red Crescent, KFSH…), not by region.
+- **CHI monthly and quarterly breakdown files by age, sex and nationality (9c89f7ab, b1d98689, 0d6561e6, 4427b577, …)**: Only the national totals and one nationality split (Dec 2024) were used. The age and sex splits are available if needed. Some 2021–2022 files use Arabic headers whose count column is last.
+- **CHI 'Saudi Insured distribution by region, city, and district 2020' (39cf2a83)**: The file contains 'NO DATA FOUND'.
+- **SCFHS 'Growth Rate of Practitioners in Nursing and Midwifery' (9047f5b2) and '… Medical Laboratories' (306568d1)**: Both files actually contain a training-centre table (a publisher error), so there is no nursing or laboratory practitioner time series. Undated SCFHS snapshots by field, rank, sex and nationality exist (489aa608, 514f2c90, 02614513 …).
+- **SCFHS training programmes, graduates and exam statistics**: These are not health-system capacity series.
+- **Saudi Health Council cancer tables (age-specific incidence, most common cancers)**: These are single-year age profiles, not multi-year series. They are good candidates for a separate cancer page.
+- **Saudi Red Crescent single-year call-type tables (burns, falls, cardiac arrest, diabetes …, 2023/2025)**: One year each, and several lack Riyadh and Makkah.
+- **Environmental-health incidence tables (e84a519f, 62d9e208, 657b01f9)**: These duplicate the typhoid, shigella, salmonella and hepatitis A rows of the notifiable-disease table.
+- **Notifiable diseases never reported in 2017–2024 (poliomyelitis, plague, yellow fever, Rift Valley fever, echinococcosis)**: These are all-zero series and were dropped.
+- **Hajj tables (PHC, OPD and ER visits, admissions, deliveries, cardiac procedures among pilgrims)**: Only deaths, heat stroke and heat exhaustion were taken. The rest can be added if a Hajj page is wanted.
+- **937 call-centre indicators, CBAHI accreditation, blood-bank donor counts**: These are service-performance metrics, not health-system figures. Donor counts are also defined differently between editions.
