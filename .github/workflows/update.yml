@@ -41,6 +41,7 @@ jobs:
         run: |
           python -m pipeline.site_data --data data --out site/data
           python -m pipeline.gbd --raw data/raw/gbd --out data --site site/data --api site/api
+          python -m pipeline.odp --raw data/raw/odp --out data --site site/data --api site/api
           python tools/generate_pages.py
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Render site

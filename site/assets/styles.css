@@ -172,3 +172,4 @@ svg[class^="plot-"] text { font-variant-numeric: tabular-nums; }
 .mu-section { font-family: "IBM Plex Serif", serif; }
 .mu-sc thead th { font-size: .74rem; letter-spacing: .02em; }
 .mu-legend { font-family: "IBM Plex Sans", sans-serif; }
+.observablehq select { min-width: 320px; max-width: 100%; }

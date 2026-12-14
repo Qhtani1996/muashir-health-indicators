@@ -424,6 +424,111 @@ GBD figures are **modelled estimates**, not counts from death registration. IHME
 '''
 
 
+REGIONS_PAGE = '''---
+title: "Saudi Arabia by region"
+subtitle: "Hospitals, beds, health workforce and services across the Kingdom's 13 regions, from the Saudi Open Data Platform."
+---
+
+```{ojs}
+//| echo: false
+import {fmt, COLORS} from "./assets/mu.js"
+odp = FileAttachment("data/odp.csv").csv({typed: true})
+ometa = FileAttachment("data/odp.json").json()
+themes = [...new Set(Object.values(ometa.indicators).map(m => m.theme))]
+viewof theme = Inputs.radio(themes, {label: "Theme", value: themes[0]})
+inds = Object.entries(ometa.indicators).filter(([k, m]) => m.theme === theme)
+viewof indName = Inputs.select(inds.map(([k, m]) => m.name), {label: "Indicator"})
+ind = inds.find(([k, m]) => m.name === indName)[0]
+m = ometa.indicators[ind]
+sectorLabels = ({total: "All sectors", moh: "Ministry of Health", other_gov: "Other government", private: "Private"})
+viewof sectorLabel = m.sectors.length > 1 ? Inputs.radio(m.sectors.map(s => sectorLabels[s] ?? s), {label: "Sector", value: sectorLabels[m.sectors.includes("total") ? "total" : m.sectors[0]] ?? m.sectors[0]}) : Inputs.input(sectorLabels[m.sectors[0]] ?? m.sectors[0])
+sector = m.sectors.find(s => (sectorLabels[s] ?? s) === sectorLabel)
+rows = odp.filter(d => d.indicator_id === ind && d.sector === sector && d.sex === (m.sexes.includes("both") ? "both" : m.sexes[0]) && d.nationality === (m.nationalities.includes("all") ? "all" : m.nationalities[0]))
+nat = rows.filter(d => d.geography_level === "national").sort((a, b) => a.year - b.year)
+reg = rows.filter(d => d.geography_level === "region")
+regYears = [...new Set(reg.map(d => d.year))].sort()
+paneW = width >= 1200 ? Math.floor((width - 36) * 1.55 / 2.55) : width
+sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
+```
+
+```{ojs}
+//| echo: false
+{
+  const last = nat.at(-1), first = nat[0];
+  return html`<p class="mu-headline">${last ? html`<b>${m.name}</b>, Saudi Arabia, ${last.year}: <b>${fmt(last.value, last.value < 100 ? 1 : 0)}</b> ${m.unit}${first && first.year !== last.year ? html`, compared with ${fmt(first.value, first.value < 100 ? 1 : 0)} in ${first.year}` : ""}.` : html`<b>${m.name}</b> (${m.unit}), ${m.years[0]}–${m.years[1]}.`}</p>`;
+}
+```
+
+::: {.mu-two}
+::: {.mu-pane}
+```{ojs}
+//| echo: false
+viewof regYear = regYears.length ? Inputs.range([regYears[0], regYears.at(-1)], {label: "Year", step: 1, value: regYears.at(-1)}) : Inputs.input(null)
+html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time"}</h3>`
+```
+
+```{ojs}
+//| echo: false
+{
+  if (!regYears.length) {
+    return Plot.plot({width: paneW, height: 380, marginLeft: 60, y: {label: m.unit, grid: true, nice: true}, x: {tickFormat: "d", label: null},
+      marks: [Plot.lineY(nat, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 3}), Plot.dot(nat, {x: "year", y: "value", fill: COLORS.focus, r: 3}),
+              Plot.tip(nat, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${m.unit}`}))]});
+  }
+  const cur = reg.filter(d => d.year === regYear).sort((a, b) => b.value - a.value);
+  const natV = nat.find(d => d.year === regYear);
+  return Plot.plot({
+    width: paneW, height: 34 * cur.length + 50, marginLeft: 130, marginRight: 60,
+    x: {label: m.unit, grid: true, nice: true}, y: {label: null, domain: cur.map(d => d.region_en)},
+    marks: [
+      Plot.barX(cur, {x: "value", y: "region_en", fill: COLORS.focus, rx: 4, insetTop: 6, insetBottom: 6}),
+      Plot.text(cur, {x: "value", y: "region_en", text: d => fmt(d.value, d.value < 100 ? 1 : 0), dx: 6, textAnchor: "start", fill: "#3b4a44"}),
+      natV && /per|%|rate/i.test(m.unit) ? Plot.ruleX([natV.value], {stroke: COLORS.world, strokeDasharray: "4,3"}) : null,
+      natV && /per|%|rate/i.test(m.unit) ? Plot.text([natV], {x: "value", text: d => `Saudi Arabia ${fmt(d.value, 1)}`, frameAnchor: "top", dy: -12, fill: COLORS.world, fontSize: 11}) : null,
+      Plot.tip(cur, Plot.pointerY({x: "value", y: "region_en", title: d => `${d.region_en} (${d.region_ar}), ${d.year}\\n${fmt(d.value, 1)} ${m.unit}`})),
+      Plot.ruleX([0])
+    ].filter(Boolean)
+  });
+}
+```
+:::
+::: {.mu-pane}
+```{ojs}
+//| echo: false
+regions = [...new Set(reg.map(d => d.region_en))].sort()
+viewof region = regions.length ? Inputs.select(["Saudi Arabia (national)", ...regions], {label: "Trend for"}) : Inputs.input("Saudi Arabia (national)")
+trend = region === "Saudi Arabia (national)" ? nat : reg.filter(d => d.region_en === region).sort((a, b) => a.year - b.year)
+html`<h3>${region}: trend</h3>`
+```
+
+```{ojs}
+//| echo: false
+trend.length > 1 ? Plot.plot({width: sideW, height: 320, marginLeft: 60, y: {label: m.unit, grid: true, nice: true, zero: true}, x: {tickFormat: "d", label: null},
+  marks: [Plot.lineY(trend, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 3}), Plot.dot(trend, {x: "year", y: "value", fill: COLORS.focus, r: 3.5}),
+          Plot.tip(trend, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${m.unit}`}))]})
+  : html`<p class="mu-note">Only one year is available for this selection.</p>`
+```
+:::
+:::
+
+```{ojs}
+//| echo: false
+html`<div class="mu-use"><b>Source.</b> Saudi Open Data Platform (open.data.gov.sa), ${m.publishers.join(", ")}. Licensed under the <a href="https://open.data.gov.sa/en/pages/policies/license">Saudi Open Data License</a>. Curated by Mu'ashir from these datasets:
+<ul>${m.sources.map(([id, t, u]) => html`<li><a href="${u}">${t}</a> <span class="mu-src">(${id})</span></li>`)}</ul>
+Download every series as one file: <a href="api/v1/odp.csv">api/v1/odp.csv</a>.</div>`
+```
+
+<details><summary>Data table</summary>
+
+```{ojs}
+//| echo: false
+Inputs.table(rows, {columns: ["region_en", "year", "value", "unit", "sector", "publisher", "notes"], sort: "year", reverse: true})
+```
+
+</details>
+'''
+
+
 def main():
     import json
     cfg = yaml.safe_load((SITE / "_quarto.yml").read_text())
@@ -456,6 +561,12 @@ def main():
     for iso3 in countries["groups"]["gcc"]:
         (SITE / "countries" / f"{iso3.lower()}.qmd").write_text(COUNTRY.format(iso3=iso3, name=names[iso3]))
 
+    has_odp = (SITE / "data" / "odp.json").exists()
+    regions_page = SITE / "regions.qmd"
+    if has_odp:
+        regions_page.write_text(REGIONS_PAGE)
+    elif regions_page.exists():
+        regions_page.unlink()
     has_gbd = (SITE / "data" / "gbd.json").exists()
     causes_page = SITE / "causes.qmd"
     if has_gbd:
@@ -479,6 +590,7 @@ def main():
         {"text": "Indicators", "menu": menu},
         {"text": "Countries", "menu": [{"href": f"countries/{c.lower()}.qmd", "text": names[c]}
                                        for c in countries["groups"]["gcc"]]},
+        *([{"href": "regions.qmd", "text": "Saudi regions"}] if has_odp else []),
         *([{"href": "causes.qmd", "text": "Burden of disease"}] if has_gbd else []),
         {"href": "api.qmd", "text": "Use the data"},
         {"href": "methods.qmd", "text": "Methods"},

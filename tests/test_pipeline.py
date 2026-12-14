@@ -183,3 +183,36 @@ def test_gbd_rejects_foreign_csv(tmp_path):
     pd.DataFrame({"a": [1]}).to_csv(raw / "other.csv", index=False)
     with pytest.raises(ValueError):
         gbd.build(raw, tmp_path / "d", tmp_path / "s", tmp_path / "a")
+
+
+def _odp_rows():
+    rows = []
+    regions = ["Riyadh", "Makkah", "Atlantis"]
+    for year in (2020, 2021, 2022):
+        for i, reg in enumerate(regions):
+            rows.append(dict(indicator_id="beds_per_10k", indicator_en="Hospital beds per 10,000", indicator_ar="أسرة",
+                             theme="Hospitals", unit="per 10,000 population", geography_level="region", region_en=reg,
+                             region_ar="", year=year, sector="", sex="", nationality="", value=20 + i + year - 2020,
+                             publisher="Ministry of Health", dataset_id="abc", dataset_title_en="Beds",
+                             source_url="https://open.data.gov.sa/en/datasets/view/abc", notes=""))
+        rows.append(dict(rows[-1], geography_level="national", region_en="", value=22.0))
+    return rows
+
+
+def test_odp_import(tmp_path):
+    from pipeline import odp
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    pd.DataFrame(_odp_rows()).to_csv(raw / "odp_indicators.csv", index=False)
+    df = odp.build(raw, tmp_path / "d", tmp_path / "s", tmp_path / "a")
+    assert "Atlantis" not in set(df.region_en)
+    assert set(df.sector) == {"total"} and set(df.sex) == {"both"}
+    meta = json.loads((tmp_path / "s/odp.json").read_text())
+    assert meta["indicators"]["beds_per_10k"]["years"] == [2020, 2022]
+    assert meta["indicators"]["beds_per_10k"]["regional"] is True
+
+
+def test_odp_skips_when_absent(tmp_path):
+    from pipeline import odp
+    (tmp_path / "raw").mkdir()
+    assert odp.build(tmp_path / "raw", tmp_path / "d", tmp_path / "s", tmp_path / "a").empty
