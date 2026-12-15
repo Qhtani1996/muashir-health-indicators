@@ -2,7 +2,7 @@
 //| echo: false
 import {entry, dayPage, DAYS, PROMPTS, WEEKS, dayHref, dayNum, weekOf} from "./days.js"
 D = {
-  const [site, odp, le, hale, docs, beds, u5, spend, rtd, neo, uhc, measles, mmr, gbd, pop, gastat] = await Promise.all([
+  const [site, odp, le, hale, docs, beds, u5, spend, rtd, neo, uhc, measles, mmr, gbd, pop, gastat, ncd, suicide] = await Promise.all([
     FileAttachment("../data/site.json").json(),
     FileAttachment("../data/odp.csv").csv({typed: true}),
     FileAttachment("../data/life_expectancy.csv").csv({typed: true}),
@@ -19,8 +19,10 @@ D = {
     FileAttachment("../data/gbd.csv").csv({typed: true}),
     FileAttachment("../data/population.csv").csv({typed: true}),
     FileAttachment("data/population_gastat.csv").csv({typed: true}),
+    FileAttachment("../data/ncd_mortality.csv").csv({typed: true}),
+    FileAttachment("../data/suicide_rate.csv").csv({typed: true}),
   ]);
-  return {site, odp, le, hale, docs, beds, u5, spend, rtd, neo, uhc, measles, mmr, gbd, pop, gastat};
+  return {site, odp, le, hale, docs, beds, u5, spend, rtd, neo, uhc, measles, mmr, gbd, pop, gastat, ncd, suicide};
 }
 lib = ({Plot, d3, html})
 ```

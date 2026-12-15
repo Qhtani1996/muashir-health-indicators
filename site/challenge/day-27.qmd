@@ -1,0 +1,13 @@
+---
+title: ""
+pagetitle: "Day 27 · Animation | Mu'ashir chart challenge"
+css: challenge.css
+---
+
+{{< include _data.qmd >}}
+
+```{ojs}
+//| echo: false
+n = 27
+dayPage(n, D, lib, Math.min(width, 900))
+```

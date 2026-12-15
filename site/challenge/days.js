@@ -685,7 +685,7 @@ function day20(D, {Plot}, width) {
 
 // ---- Day 21 · Historical: forty years of deaths (IHME GBD) -------------------
 function gbdDeaths(D) {
-  const rows = D.gbd.filter(d => d.measure === "deaths" && d.metric === "rate" && d.age === "age_standardized" && d.cause === "All causes" && d.sex === "both").sort((a, b) => a.year - b.year);
+  const rows = D.gbd.filter(d => d.iso3 === "SAU" && d.measure === "deaths" && d.metric === "rate" && d.age === "age_standardized" && d.cause === "All causes" && d.sex === "both").sort((a, b) => a.year - b.year);
   return {rows, first: rows[0], last: rows.at(-1), y2019: rows.find(d => d.year === 2019), y2020: rows.find(d => d.year === 2020)};
 }
 function day21(D, {Plot}, width) {
@@ -813,6 +813,194 @@ function day24(D, {Plot}, width) {
       Plot.barX(bars, {y: "region", x1: "x1", x2: "x2", fill: "fill"}),
       Plot.ruleX([0], {stroke: "white", strokeWidth: 2}),
       Plot.tip(bars, Plot.pointer({y: "region", x: d => (d.x1 + d.x2) / 2, title: d => `${d.region}\n${d.label}: ${fmt(d.v)}`})),
+    ],
+  });
+}
+
+// ---- Day 25 · Space: hospital beds per 10,000 residents ---------------------
+function bedsPer10k(D) {
+  const pop = D.pop.filter(d => String(d.approx).toLowerCase() !== "true");
+  const b = D.odp.filter(d => d.indicator_id === "hospital_beds" && d.geography_level === "region");
+  const year = d3max(pop.filter(d => d.region_en !== "Saudi Arabia").map(d => d.year).filter(y => b.some(x => x.year === y && x.sector === "private")));
+  const regions = Object.keys(TILES).map(r => {
+    const moh = b.find(d => d.region_en === r && d.year === year && d.sector === "moh")?.value ?? 0;
+    const priv = b.find(d => d.region_en === r && d.year === year && d.sector === "private")?.value ?? 0;
+    const p = pop.find(d => d.region_en === r && d.year === year)?.population;
+    return {region: r, col: TILES[r][0], row: TILES[r][1], beds: moh + priv, pop: p, rate: p ? (moh + priv) / p * 1e4 : null};
+  });
+  return {year, regions};
+}
+function day25(D, {html, d3}, width) {
+  const {regions} = bedsPer10k(D);
+  const color = d3.scaleSequential(d3.extent(regions, d => d.rate), t => d3.interpolateRgb("#e7f1ec", "#0b5a40")(t));
+  const cols = 4, th = Math.max(80, Math.min(108, (width / cols) * 0.7));
+  const grid = html`<div class="ch-tiles" style="grid-template-columns: repeat(${cols}, minmax(0, 1fr)); grid-auto-rows: ${th}px;"></div>`;
+  const ext = d3.extent(regions, d => d.rate);
+  for (const d of regions) {
+    const dark = (d.rate - ext[0]) / (ext[1] - ext[0]) > 0.5;
+    grid.append(html`<div class="ch-tile" style="grid-column:${d.col + 1}; grid-row:${d.row + 1}; background:${color(d.rate)}; border-color:${color(d.rate)}; color:${dark ? "white" : INK}"
+      title=${`${d.region}: ${fmt(d.rate, 1)} beds per 10,000 residents (${fmt(d.beds)} beds, ${fmt(d.pop)} people)`}>
+      <div class="ch-tile-name" style="color:inherit">${width < 480 ? d.region.replace("Northern Borders", "N. Borders").replace("Eastern Province", "Eastern") : d.region}</div>
+      <div class="ch-tile-num" style="color:inherit">${fmt(d.rate, 1)}</div>
+      <div class="ch-tile-share" style="color:inherit; opacity:.8">per 10,000</div>
+    </div>`);
+  }
+  const stops = d3.range(0, 1.01, 0.25).map(t => color(ext[0] + t * (ext[1] - ext[0])));
+  return html`<div>${grid}<div class="ch-key"><span>${fmt(ext[0], 0)}</span><span style="display:inline-block;width:140px;height:10px;border-radius:3px;background:linear-gradient(90deg,${stops.join(",")})"></span><span>${fmt(ext[1], 0)} beds per 10,000 residents · tiles sit roughly where each region is on the map</span></div></div>`;
+}
+
+// ---- Day 26 · Trend: NCD mortality and the SDG target ------------------------
+function ncdTarget(D) {
+  const s = D.ncd.filter(d => d.source === "who_gho" && d.sex === "both" && d.iso3 === "SAU").sort((a, b) => a.year - b.year);
+  const base = s.find(d => d.year === 2015), last = s.at(-1);
+  const target = base.value * (2 / 3);
+  const path = [{year: last.year, value: last.value}, {year: 2030, value: target}];
+  const needed = (last.value - target) / (2030 - last.year);
+  return {s, base, last, target, path, needed};
+}
+function day26(D, {Plot}, width) {
+  const {s, base, target, path} = ncdTarget(D);
+  return Plot.plot({
+    width, height: 340, marginLeft: 40, marginRight: 20, marginTop: 24, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", domain: [2000, 2030], ticks: 7}, y: {label: "↑ Probability of dying of an NCD between 30 and 70 (%)", grid: true, domain: [0, 20]},
+    marks: [
+      Plot.ruleY([target], {stroke: SAND_DEEP, strokeDasharray: "4 3"}),
+      Plot.text([target], {x: 2000.3, y: d => d, text: d => `SDG 2030 target: ${fmt(d, 1)}% (a third below 2015)`, textAnchor: "start", dy: -8, fill: SAND_DEEP, fontWeight: 600}),
+      Plot.line(path, {x: "year", y: "value", stroke: SAND_DEEP, strokeDasharray: "2 4", strokeWidth: 2}),
+      Plot.line(s, {x: "year", y: "value", stroke: GREEN, strokeWidth: 2.75}),
+      Plot.dot([base], {x: "year", y: "value", r: 4, fill: "white", stroke: GREEN, strokeWidth: 2}),
+      Plot.text([base], {x: "year", y: "value", text: d => `2015 baseline ${fmt(d.value, 1)}%`, dy: -14, fill: GREEN}),
+      Plot.dot(s.slice(-1), {x: "year", y: "value", r: 5, fill: GREEN}),
+      Plot.ruleY([0]),
+      Plot.tip(s, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)}%`})),
+    ],
+  });
+}
+
+// ---- Day 27 · Animation: GCC under-5 mortality, year by year -----------------
+function u5gcc(D) {
+  const src = D.site.indicators.under5_mortality.primary;
+  const rows = D.u5.filter(d => d.source === src && d.sex === "both" && D.site.gcc.includes(d.iso3) && d.year >= 2000);
+  const years = [...new Set(rows.map(d => d.year))].sort();
+  return {rows, years};
+}
+function day27(D, {Plot, html, d3}, width) {
+  const {rows, years} = u5gcc(D);
+  const max = d3.max(rows, d => d.value);
+  const frame = y => {
+    const r = rows.filter(d => d.year === y).sort((a, b) => b.value - a.value);
+    return Plot.plot({
+      width, height: 260, marginLeft: 96, marginRight: 50, marginTop: 10, style: {fontSize: "12px"},
+      x: {domain: [0, max], grid: true, label: "Under-5 deaths per 1,000 live births →"}, y: {domain: r.map(d => short(d.country)), label: null, tickSize: 0},
+      marks: [
+        Plot.barX(r, {y: d => short(d.country), x: "value", fill: d => (d.iso3 === "SAU" ? GREEN : GREY), rx: 2}),
+        Plot.text(r, {y: d => short(d.country), x: "value", text: d => fmt(d.value, 1), dx: 6, textAnchor: "start", fontWeight: 600}),
+        Plot.text([y], {frameAnchor: "bottom-right", dx: -4, dy: -26, text: d => String(d), fontSize: 44, fontWeight: 600, fill: "#e6dfcf", fontFamily: "IBM Plex Serif"}),
+      ],
+    });
+  };
+  const holder = html`<div></div>`;
+  const btn = html`<button class="ch-play" type="button">▶ Play</button>`;
+  const slider = html`<input type="range" min=${years[0]} max=${years.at(-1)} step="1" value=${years[0]} aria-label="Year">`;
+  const show = y => { holder.replaceChildren(frame(+y)); slider.value = y; };
+  let timer = null;
+  btn.onclick = () => {
+    if (timer) { clearInterval(timer); timer = null; btn.textContent = "▶ Play"; return; }
+    let y = +slider.value >= years.at(-1) ? years[0] : +slider.value;
+    btn.textContent = "❚❚ Pause";
+    timer = setInterval(() => { show(y); y++; if (y > years.at(-1)) { clearInterval(timer); timer = null; btn.textContent = "▶ Replay"; } }, 450);
+  };
+  slider.oninput = () => show(slider.value);
+  show(years.at(-1));
+  return html`<div><div class="ch-anim-controls">${btn}${slider}</div>${holder}</div>`;
+}
+
+// ---- Day 28 · Modeling: life expectancy to 2030 ------------------------------
+function leModel(D) {
+  const s = D.le.filter(d => d.source === "world_bank" && d.sex === "both" && d.iso3 === "SAU" && d.year >= 2000).sort((a, b) => a.year - b.year);
+  const fit = s.filter(d => d.year !== 2020 && d.year !== 2021);
+  const n = fit.length, mx = fit.reduce((a, d) => a + d.year, 0) / n, my = fit.reduce((a, d) => a + d.value, 0) / n;
+  const sxx = fit.reduce((a, d) => a + (d.year - mx) ** 2, 0);
+  const b = fit.reduce((a, d) => a + (d.year - mx) * (d.value - my), 0) / sxx, a0 = my - b * mx;
+  const se = Math.sqrt(fit.reduce((a, d) => a + (d.value - (a0 + b * d.year)) ** 2, 0) / (n - 2));
+  const t = 2.08; // two-sided 95%, about 21 degrees of freedom
+  const proj = [];
+  for (let y = 2000; y <= 2030; y++) {
+    const yhat = a0 + b * y, h = t * se * Math.sqrt(1 + 1 / n + (y - mx) ** 2 / sxx);
+    proj.push({year: y, fit: yhat, lo: yhat - h, hi: yhat + h});
+  }
+  return {s, proj, slope: b, p2030: proj.at(-1), last: s.at(-1)};
+}
+function day28(D, {Plot}, width) {
+  const {s, proj, last} = leModel(D);
+  const future = proj.filter(d => d.year >= last.year);
+  return Plot.plot({
+    width, height: 340, marginLeft: 40, marginRight: 50, marginTop: 24, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", domain: [2000, 2030], ticks: 7}, y: {label: "↑ Life expectancy at birth (years)", grid: true, nice: true},
+    marks: [
+      Plot.areaY(future, {x: "year", y1: "lo", y2: "hi", fill: GREEN, fillOpacity: 0.12}),
+      Plot.line(proj, {x: "year", y: "fit", stroke: SAND_DEEP, strokeDasharray: "4 3"}),
+      Plot.line(s, {x: "year", y: "value", stroke: GREEN, strokeWidth: 2.5}),
+      Plot.dot(s.filter(d => d.year === 2020 || d.year === 2021), {x: "year", y: "value", r: 4, fill: "white", stroke: GREEN}),
+      Plot.dot([proj.at(-1)], {x: "year", y: "fit", r: 5, fill: SAND_DEEP}),
+      Plot.text([proj.at(-1)], {x: "year", y: "fit", text: d => fmt(d.fit, 1), dx: 8, textAnchor: "start", fill: SAND_DEEP, fontWeight: 700}),
+      Plot.ruleX([last.year], {stroke: "#ccc"}),
+      Plot.tip(proj, Plot.pointerX({x: "year", y: "fit", title: d => `${d.year}: trend ${fmt(d.fit, 1)} (${fmt(d.lo, 1)}–${fmt(d.hi, 1)})`})),
+    ],
+  });
+}
+
+// ---- Day 29 · Monochrome: suicide mortality ----------------------------------
+function suicide(D) {
+  const rows = D.suicide.filter(d => d.source === "un_sdg" && D.site.gcc.includes(d.iso3));
+  const year = d3max(rows.map(d => d.year));
+  const out = D.site.gcc.map(iso => {
+    const g = sex => rows.find(d => d.iso3 === iso && d.year === year && d.sex === sex)?.value;
+    const r = rows.find(d => d.iso3 === iso);
+    return r ? {iso3: iso, country: short(r.country), male: g("male"), female: g("female"), both: g("both")} : null;
+  }).filter(d => d && d.both != null).sort((a, b) => b.both - a.both);
+  return {year, rows: out};
+}
+function day29(D, {Plot}, width) {
+  const {rows} = suicide(D);
+  const long = rows.flatMap(d => [["female", "Women", "#8fc3ab"], ["both", "Both sexes", GREEN], ["male", "Men", "#06402c"]].map(([k, l, c]) => ({country: d.country, sex: l, c, v: d[k]})).filter(x => x.v != null));
+  return Plot.plot({
+    width, height: rows.length * 40 + 60, marginLeft: 96, marginRight: 30, marginTop: 40, style: {fontSize: "12px"},
+    x: {axis: "top", grid: true, label: "deaths per 100,000 people (age-standardised)", nice: true}, y: {domain: rows.map(d => d.country), label: null, tickSize: 0},
+    marks: [
+      Plot.link(rows, {y1: "country", y2: "country", x1: "female", x2: "male", stroke: "#cfe3d9", strokeWidth: 6, strokeLinecap: "round"}),
+      Plot.dot(long, {y: "country", x: "v", r: d => (d.sex === "Both sexes" ? 4 : 7), fill: "c", stroke: "white", strokeWidth: 1.5}),
+      Plot.text(rows, {y: "country", x: "male", text: d => fmt(d.male, 1), dx: 12, textAnchor: "start", fill: "#06402c", fontWeight: 700}),
+      Plot.tip(long, Plot.pointer({y: "country", x: "v", title: d => `${d.country}, ${d.sex}\n${fmt(d.v, 1)} per 100,000`})),
+    ],
+  });
+}
+
+// ---- Day 30 · Partner: IHME: the burden of disease, with its uncertainty -----
+function burden(D) {
+  const rows = D.gbd.filter(d => d.measure === "dalys" && d.metric === "rate" && d.age === "age_standardized" && d.cause !== "All causes" && d.sex === "both");
+  const year = d3max(rows.map(d => d.year));
+  const NAME = {"Non-communicable diseases": "Non-communicable diseases", "Injuries": "Injuries", "Communicable, maternal, neonatal, and nutritional diseases": "Communicable, maternal, newborn and nutritional"};
+  const pts = rows.filter(d => d.year === year).map(d => ({...d, group: NAME[d.cause] ?? d.cause, place: d.iso3 === "SAU" ? "Saudi Arabia" : "World"}));
+  const g = (iso, c) => pts.find(d => d.iso3 === iso && d.cause === c);
+  return {year, pts, g};
+}
+function day30(D, {Plot}, width) {
+  const {pts} = burden(D);
+  const order = ["Non-communicable diseases", "Communicable, maternal, newborn and nutritional", "Injuries"];
+  const narrow = width < 560;
+  const lab = narrow ? {"Communicable, maternal, newborn and nutritional": "Communicable", "Non-communicable diseases": "Non-communicable", "Injuries": "Injuries"} : {};
+  return Plot.plot({
+    width, height: 260, marginLeft: narrow ? 104 : 290, marginRight: 46, marginTop: 20, marginBottom: 40, style: {fontSize: "11.5px"},
+    x: {label: "Healthy years lost (DALYs) per 100,000 people, age-standardised →", grid: true, nice: true, zero: true, tickFormat: "s"},
+    y: {domain: order, label: null, tickSize: 0, tickFormat: d => lab[d] ?? d, padding: 0.3},
+    marks: [
+      ...[["SAU", -8, GREEN], ["WLD", 8, GREY]].flatMap(([iso, dy, c]) => [
+        Plot.ruleY(pts.filter(d => d.iso3 === iso), {x1: "lower", x2: "upper", y: "group", dy, stroke: c, strokeWidth: 2.5}),
+        Plot.dot(pts.filter(d => d.iso3 === iso), {x: "value", y: "group", dy, r: 6, fill: c, stroke: "white"}),
+        Plot.text(pts.filter(d => d.iso3 === iso), {x: "upper", y: "group", dy, dx: 8, textAnchor: "start", text: d => fmt(d.value), fill: c, fontWeight: 600}),
+      ]),
+      Plot.tip(pts, Plot.pointer({x: "value", y: "group", title: d => `${d.place}: ${d.group}\n${fmt(d.value)} DALYs per 100,000\n95% interval ${fmt(d.lower)}–${fmt(d.upper)}`})),
     ],
   });
 }
@@ -1099,6 +1287,80 @@ export const DAYS = {
     method: "GASTAT Census 2022 counts by region, sex and nationality, published on the Saudi Open Data Platform. A population pyramid by age is not yet available at this level, so the chart compares sex and nationality instead.",
     source: "GASTAT, via the Saudi Open Data Platform",
     draw: day24,
+  },
+  25: {
+    headline: D => {
+      const {regions} = bedsPer10k(D), r = [...regions].sort((a, b) => b.rate - a.rate);
+      return `${r[0].region} has ${fmt(r[0].rate, 0)} hospital beds for every 10,000 residents; ${r.at(-1).region} has ${fmt(r.at(-1).rate, 0)}`;
+    },
+    sub: D => `Ministry of Health and private hospital beds per 10,000 residents, by region, ${bedsPer10k(D).year}. Darker tiles have more beds per person.`,
+    note: "Day 5 showed where the beds are; this shows how many each resident can count on. Some large regions with many beds have fewer per person than small northern regions, whose hospitals serve thinly spread populations.",
+    method: "MOH and private hospital beds from the Ministry of Health Statistical Yearbook, divided by GASTAT's census-consistent population for the same year. Other government hospitals are not reported by region and are left out, so the true totals are higher.",
+    source: "Ministry of Health and GASTAT, via the Saudi Open Data Platform",
+    draw: day25,
+  },
+  26: {
+    headline: D => {
+      const {last, target, needed} = ncdTarget(D);
+      return `To meet the SDG target, Saudi Arabia must cut premature NCD deaths from ${fmt(last.value, 1)}% to ${fmt(target, 1)}% by 2030, about ${fmt(needed, 1)} points a year`;
+    },
+    sub: D => `Probability that a 30-year-old dies before 70 from heart disease, cancer, diabetes or chronic lung disease, Saudi Arabia, 2000–${ncdTarget(D).last.year}, with the path to the 2030 target.`,
+    note: "The rate fell from 2009 to 2018, jumped during COVID-19, and is now just below its 2015 level. The dotted line shows the steady fall needed from here: about twice as fast as the best sustained stretch in the record.",
+    method: "WHO estimates of SDG indicator 3.4.1. SDG target 3.4 is a one-third reduction in premature NCD mortality from 2015 to 2030. The required path is a straight line from the latest value to the target.",
+    source: "WHO Global Health Observatory",
+    draw: day26,
+  },
+  27: {
+    headline: D => {
+      const {rows, years} = u5gcc(D);
+      const s0 = rows.find(d => d.iso3 === "SAU" && d.year === years[0]), s1 = rows.find(d => d.iso3 === "SAU" && d.year === years.at(-1));
+      const rank = y => rows.filter(d => d.year === y).sort((a, b) => a.value - b.value).findIndex(d => d.iso3 === "SAU") + 1;
+      return `Saudi Arabia went from the GCC's ${ordinal(rank(years[0]))} lowest under-5 mortality in ${years[0]} to the ${ordinal(rank(years.at(-1)))} lowest in ${years.at(-1)}, cutting it from ${fmt(s0.value, 0)} to ${fmt(s1.value, 0)} per 1,000`;
+    },
+    sub: D => `Under-5 mortality per 1,000 live births, GCC, ${u5gcc(D).years[0]}–${u5gcc(D).years.at(-1)}. Press play, or drag the slider to any year.`,
+    note: "Watch the order change: Saudi Arabia starts near the bottom of the group and climbs past several neighbours as its rate falls faster than theirs.",
+    method: "UN IGME under-5 mortality estimates via the World Bank. The animation steps one year every half second.",
+    source: "World Bank / UN IGME",
+    draw: day27,
+  },
+  28: {
+    headline: D => {
+      const {p2030, slope} = leModel(D);
+      return `If the 2000–2024 trend holds, a Saudi newborn in 2030 could expect about ${fmt(p2030.fit, 1)} years, give or take ${fmt((p2030.hi - p2030.lo) / 2, 1)}`;
+    },
+    sub: () => "Life expectancy at birth, Saudi Arabia, with a straight-line trend to 2030 and its 95% prediction interval. Open dots (2020–21) were left out of the fit.",
+    note: "This is a simple trend, not a forecast. It assumes the next six years look like the last twenty. Vision 2030's goal of 80 years sits inside the band, so it is plausible but not assured on the current pace.",
+    method: "Ordinary least squares on World Bank life expectancy, 2000–2024, excluding the COVID-19 years 2020 and 2021. The band is the 95% prediction interval for a single future year.",
+    source: "World Bank / UN World Population Prospects; model by Mu'ashir",
+    draw: day28,
+  },
+  29: {
+    headline: D => {
+      const {rows} = suicide(D), s = rows.find(d => d.iso3 === "SAU");
+      const min = Math.min(...rows.map(d => d.both)), lowest = rows.filter(d => d.both === min);
+      const top = [...rows].filter(d => d.female > 0).sort((a, b) => b.male / b.female - a.male / a.female)[0];
+      const lead = s.both === min ? (lowest.length > 1 ? `Saudi Arabia shares the GCC's lowest recorded suicide rate, ${fmt(s.both, 1)} per 100,000` : `Saudi Arabia has the GCC's lowest recorded suicide rate, ${fmt(s.both, 1)} per 100,000`) : `Saudi Arabia's recorded suicide rate is ${fmt(s.both, 1)} per 100,000`;
+      return `${lead}. Men's rates are higher everywhere, up to ${fmt(top.male / top.female, 0)} times women's in ${top.country}`;
+    },
+    sub: D => `Suicide mortality per 100,000 people, age-standardised, ${suicide(D).year}. Light dot: women; dark dot: men; small dot: both sexes.`,
+    note: "Rates this low may partly reflect under-recording: in many countries suicide is reported under other causes. Comparisons between countries are less reliable than the pattern within each. In Saudi Arabia the gap between men and women is the smallest in the group.",
+    method: "WHO estimates of SDG indicator 3.4.2 via the UN SDG Global Database. One colour, in shades, for every mark.",
+    source: "UN SDG Global Database / WHO",
+    draw: day29,
+  },
+  30: {
+    headline: D => {
+      const {g} = burden(D);
+      const sn = g("SAU", "Non-communicable diseases"), wn = g("WLD", "Non-communicable diseases");
+      const sc = g("SAU", "Communicable, maternal, neonatal, and nutritional diseases"), wc = g("WLD", "Communicable, maternal, neonatal, and nutritional diseases");
+      return `Saudi Arabia loses ${sn.value > wn.value ? "more" : "fewer"} healthy years to non-communicable disease than the world average, but ${pct(1 - sc.value / wc.value)} fewer to infections, mothers' and newborns' conditions`;
+    },
+    sub: D => `Disability-adjusted life years (DALYs) per 100,000 people by cause group, age-standardised, ${burden(D).year}. Lines are 95% uncertainty intervals.`,
+    legend: [["Saudi Arabia", GREEN], ["World", GREY]],
+    note: "The intervals for non-communicable disease overlap, so the Saudi and world rates may be closer than the dots suggest. The gap for communicable, maternal and newborn conditions is far wider than its uncertainty. That makes it the clearest result here.",
+    method: "IHME Global Burden of Disease 2023, both sexes, age-standardised DALY rates by level-1 cause group. Used under IHME's non-commercial licence.",
+    source: "IHME Global Burden of Disease 2023",
+    draw: day30,
   },
 };
 

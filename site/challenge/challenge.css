@@ -84,3 +84,8 @@
 .ch-remake { display: grid; gap: 24px; align-items: start; }
 .ch-remake-before { opacity: .85; }
 .ch-remake-before svg { display: block; margin-top: 10px; }
+/* Day 27: animation controls */
+.ch-anim-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.ch-play { background: var(--mu-ink-green); color: #fff; border: 0; border-radius: 999px; padding: 4px 14px; font-size: .85rem; font-weight: 600; }
+.ch-play:hover { background: var(--mu-green); }
+.ch-anim-controls input[type=range] { flex: 1; accent-color: var(--mu-green); }
