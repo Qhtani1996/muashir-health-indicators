@@ -1,0 +1,1657 @@
+geography_level,region_en,year,sex,nationality,population
+national,Saudi Arabia,2010,both,all,23978487
+national,Saudi Arabia,2010,both,non_saudi,9932323
+national,Saudi Arabia,2010,both,saudi,14046164
+national,Saudi Arabia,2010,female,all,9755651
+national,Saudi Arabia,2010,female,non_saudi,2776086
+national,Saudi Arabia,2010,female,saudi,6979565
+national,Saudi Arabia,2010,male,all,14222836
+national,Saudi Arabia,2010,male,non_saudi,7156237
+national,Saudi Arabia,2010,male,saudi,7066599
+national,Saudi Arabia,2011,both,all,25091867
+national,Saudi Arabia,2011,both,non_saudi,10749738
+national,Saudi Arabia,2011,both,saudi,14342129
+national,Saudi Arabia,2011,female,all,9984740
+national,Saudi Arabia,2011,female,non_saudi,2852854
+national,Saudi Arabia,2011,female,saudi,7131886
+national,Saudi Arabia,2011,male,all,15107127
+national,Saudi Arabia,2011,male,non_saudi,7896884
+national,Saudi Arabia,2011,male,saudi,7210243
+national,Saudi Arabia,2012,both,all,26168861
+national,Saudi Arabia,2012,both,non_saudi,11485315
+national,Saudi Arabia,2012,both,saudi,14683546
+national,Saudi Arabia,2012,female,all,10219316
+national,Saudi Arabia,2012,female,non_saudi,2916742
+national,Saudi Arabia,2012,female,saudi,7302574
+national,Saudi Arabia,2012,male,all,15949545
+national,Saudi Arabia,2012,male,non_saudi,8568573
+national,Saudi Arabia,2012,male,saudi,7380972
+national,Saudi Arabia,2013,both,all,27624004
+national,Saudi Arabia,2013,both,non_saudi,12544603
+national,Saudi Arabia,2013,both,saudi,15079401
+national,Saudi Arabia,2013,female,all,10573568
+national,Saudi Arabia,2013,female,non_saudi,3075182
+national,Saudi Arabia,2013,female,saudi,7498386
+national,Saudi Arabia,2013,male,all,17050436
+national,Saudi Arabia,2013,male,non_saudi,9469421
+national,Saudi Arabia,2013,male,saudi,7581015
+national,Saudi Arabia,2014,both,all,28309273
+national,Saudi Arabia,2014,both,non_saudi,12774237
+national,Saudi Arabia,2014,both,saudi,15535036
+national,Saudi Arabia,2014,female,all,10854601
+national,Saudi Arabia,2014,female,non_saudi,3132260
+national,Saudi Arabia,2014,female,saudi,7722341
+national,Saudi Arabia,2014,male,all,17454672
+national,Saudi Arabia,2014,male,non_saudi,9641977
+national,Saudi Arabia,2014,male,saudi,7812695
+national,Saudi Arabia,2015,both,all,29816382
+national,Saudi Arabia,2015,both,non_saudi,13848311
+national,Saudi Arabia,2015,both,saudi,15968071
+national,Saudi Arabia,2015,female,all,11165469
+national,Saudi Arabia,2015,female,non_saudi,3226456
+national,Saudi Arabia,2015,female,saudi,7939013
+national,Saudi Arabia,2015,male,all,18650913
+national,Saudi Arabia,2015,male,non_saudi,10621855
+national,Saudi Arabia,2015,male,saudi,8029058
+national,Saudi Arabia,2016,both,all,30954198
+national,Saudi Arabia,2016,both,non_saudi,14598886
+national,Saudi Arabia,2016,both,saudi,16355312
+national,Saudi Arabia,2016,female,all,11438886
+national,Saudi Arabia,2016,female,non_saudi,3302499
+national,Saudi Arabia,2016,female,saudi,8136387
+national,Saudi Arabia,2016,male,all,19515312
+national,Saudi Arabia,2016,male,non_saudi,11296387
+national,Saudi Arabia,2016,male,saudi,8218925
+national,Saudi Arabia,2017,both,all,30977355
+national,Saudi Arabia,2017,both,non_saudi,14280375
+national,Saudi Arabia,2017,both,saudi,16696980
+national,Saudi Arabia,2017,female,all,11643858
+national,Saudi Arabia,2017,female,non_saudi,3330532
+national,Saudi Arabia,2017,female,saudi,8313326
+national,Saudi Arabia,2017,male,all,19333497
+national,Saudi Arabia,2017,male,non_saudi,10949843
+national,Saudi Arabia,2017,male,saudi,8383654
+national,Saudi Arabia,2018,both,all,30196281
+national,Saudi Arabia,2018,both,non_saudi,13110645
+national,Saudi Arabia,2018,both,saudi,17085636
+national,Saudi Arabia,2018,female,all,11615364
+national,Saudi Arabia,2018,female,non_saudi,3108173
+national,Saudi Arabia,2018,female,saudi,8507191
+national,Saudi Arabia,2018,male,all,18580917
+national,Saudi Arabia,2018,male,non_saudi,10002472
+national,Saudi Arabia,2018,male,saudi,8578445
+national,Saudi Arabia,2019,both,all,30063799
+national,Saudi Arabia,2019,both,non_saudi,12556628
+national,Saudi Arabia,2019,both,saudi,17507171
+national,Saudi Arabia,2019,female,all,11719216
+national,Saudi Arabia,2019,female,non_saudi,3002778
+national,Saudi Arabia,2019,female,saudi,8716438
+national,Saudi Arabia,2019,male,all,18344583
+national,Saudi Arabia,2019,male,non_saudi,9553850
+national,Saudi Arabia,2019,male,saudi,8790733
+national,Saudi Arabia,2020,both,all,31552510
+national,Saudi Arabia,2020,both,non_saudi,13573923
+national,Saudi Arabia,2020,both,saudi,17978587
+national,Saudi Arabia,2020,female,all,12273683
+national,Saudi Arabia,2020,female,non_saudi,3325375
+national,Saudi Arabia,2020,female,saudi,8948308
+national,Saudi Arabia,2020,male,all,19278827
+national,Saudi Arabia,2020,male,non_saudi,10248548
+national,Saudi Arabia,2020,male,saudi,9030279
+national,Saudi Arabia,2021,both,all,30784383
+national,Saudi Arabia,2021,both,non_saudi,12403714
+national,Saudi Arabia,2021,both,saudi,18380669
+national,Saudi Arabia,2021,female,all,12214836
+national,Saudi Arabia,2021,female,non_saudi,3062691
+national,Saudi Arabia,2021,female,saudi,9152145
+national,Saudi Arabia,2021,male,all,18569547
+national,Saudi Arabia,2021,male,non_saudi,9341023
+national,Saudi Arabia,2021,male,saudi,9228524
+national,Saudi Arabia,2022,both,all,32175224
+national,Saudi Arabia,2022,both,non_saudi,13382962
+national,Saudi Arabia,2022,both,saudi,18792262
+national,Saudi Arabia,2022,female,all,12496629
+national,Saudi Arabia,2022,female,non_saudi,3138498
+national,Saudi Arabia,2022,female,saudi,9358131
+national,Saudi Arabia,2022,male,all,19678595
+national,Saudi Arabia,2022,male,non_saudi,10244464
+national,Saudi Arabia,2022,male,saudi,9434131
+national,Saudi Arabia,2023,both,all,33702731
+national,Saudi Arabia,2023,both,non_saudi,14456802
+national,Saudi Arabia,2023,both,saudi,19245929
+national,Saudi Arabia,2023,female,all,12907797
+national,Saudi Arabia,2023,female,non_saudi,3303290
+national,Saudi Arabia,2023,female,saudi,9604507
+national,Saudi Arabia,2023,male,all,20794934
+national,Saudi Arabia,2023,male,non_saudi,11153512
+national,Saudi Arabia,2023,male,saudi,9641422
+national,Saudi Arabia,2024,both,all,35300280
+national,Saudi Arabia,2024,both,non_saudi,15665022
+national,Saudi Arabia,2024,both,saudi,19635258
+national,Saudi Arabia,2024,female,all,13384108
+national,Saudi Arabia,2024,female,non_saudi,3576445
+national,Saudi Arabia,2024,female,saudi,9807663
+national,Saudi Arabia,2024,male,all,21916172
+national,Saudi Arabia,2024,male,non_saudi,12088577
+national,Saudi Arabia,2024,male,saudi,9827595
+region,Al Baha,2010,both,all,262457
+region,Al Baha,2010,both,non_saudi,75238
+region,Al Baha,2010,both,saudi,187219
+region,Al Baha,2010,female,all,111006
+region,Al Baha,2010,female,non_saudi,16209
+region,Al Baha,2010,female,saudi,94797
+region,Al Baha,2010,male,all,151451
+region,Al Baha,2010,male,non_saudi,59029
+region,Al Baha,2010,male,saudi,92422
+region,Al Baha,2011,both,all,271954
+region,Al Baha,2011,both,non_saudi,80820
+region,Al Baha,2011,both,saudi,191134
+region,Al Baha,2011,female,all,113420
+region,Al Baha,2011,female,non_saudi,16521
+region,Al Baha,2011,female,saudi,96899
+region,Al Baha,2011,male,all,158534
+region,Al Baha,2011,male,non_saudi,64299
+region,Al Baha,2011,male,saudi,94235
+region,Al Baha,2012,both,all,281201
+region,Al Baha,2012,both,non_saudi,85602
+region,Al Baha,2012,both,saudi,195599
+region,Al Baha,2012,female,all,115986
+region,Al Baha,2012,female,non_saudi,16752
+region,Al Baha,2012,female,saudi,99234
+region,Al Baha,2012,male,all,165215
+region,Al Baha,2012,male,non_saudi,68850
+region,Al Baha,2012,male,saudi,96365
+region,Al Baha,2013,both,all,293412
+region,Al Baha,2013,both,non_saudi,92585
+region,Al Baha,2013,both,saudi,200827
+region,Al Baha,2013,female,all,119454
+region,Al Baha,2013,female,non_saudi,17508
+region,Al Baha,2013,female,saudi,101946
+region,Al Baha,2013,male,all,173958
+region,Al Baha,2013,male,non_saudi,75077
+region,Al Baha,2013,male,saudi,98881
+region,Al Baha,2014,both,all,299886
+region,Al Baha,2014,both,non_saudi,93094
+region,Al Baha,2014,both,saudi,206792
+region,Al Baha,2014,female,all,122680
+region,Al Baha,2014,female,non_saudi,17682
+region,Al Baha,2014,female,saudi,104998
+region,Al Baha,2014,male,all,177206
+region,Al Baha,2014,male,non_saudi,75412
+region,Al Baha,2014,male,saudi,101794
+region,Al Baha,2015,both,all,312558
+region,Al Baha,2015,both,non_saudi,100009
+region,Al Baha,2015,both,saudi,212549
+region,Al Baha,2015,female,all,126089
+region,Al Baha,2015,female,non_saudi,18064
+region,Al Baha,2015,female,saudi,108025
+region,Al Baha,2015,male,all,186469
+region,Al Baha,2015,male,non_saudi,81945
+region,Al Baha,2015,male,saudi,104524
+region,Al Baha,2016,both,all,321992
+region,Al Baha,2016,both,non_saudi,104279
+region,Al Baha,2016,both,saudi,217713
+region,Al Baha,2016,female,all,129090
+region,Al Baha,2016,female,non_saudi,18333
+region,Al Baha,2016,female,saudi,110757
+region,Al Baha,2016,male,all,192902
+region,Al Baha,2016,male,non_saudi,85946
+region,Al Baha,2016,male,saudi,106956
+region,Al Baha,2017,both,all,322779
+region,Al Baha,2017,both,non_saudi,100457
+region,Al Baha,2017,both,saudi,222322
+region,Al Baha,2017,female,all,131580
+region,Al Baha,2017,female,non_saudi,18323
+region,Al Baha,2017,female,saudi,113257
+region,Al Baha,2017,male,all,191199
+region,Al Baha,2017,male,non_saudi,82134
+region,Al Baha,2017,male,saudi,109065
+region,Al Baha,2018,both,all,318510
+region,Al Baha,2018,both,non_saudi,90911
+region,Al Baha,2018,both,saudi,227599
+region,Al Baha,2018,female,all,132961
+region,Al Baha,2018,female,non_saudi,16951
+region,Al Baha,2018,female,saudi,116010
+region,Al Baha,2018,male,all,185549
+region,Al Baha,2018,male,non_saudi,73960
+region,Al Baha,2018,male,saudi,111589
+region,Al Baha,2019,both,all,319257
+region,Al Baha,2019,both,non_saudi,85861
+region,Al Baha,2019,both,saudi,233396
+region,Al Baha,2019,female,all,135231
+region,Al Baha,2019,female,non_saudi,16230
+region,Al Baha,2019,female,saudi,119001
+region,Al Baha,2019,male,all,184026
+region,Al Baha,2019,male,non_saudi,69631
+region,Al Baha,2019,male,saudi,114395
+region,Al Baha,2020,both,all,331305
+region,Al Baha,2020,both,non_saudi,91410
+region,Al Baha,2020,both,saudi,239895
+region,Al Baha,2020,female,all,140182
+region,Al Baha,2020,female,non_saudi,17817
+region,Al Baha,2020,female,saudi,122365
+region,Al Baha,2020,male,all,191123
+region,Al Baha,2020,male,non_saudi,73593
+region,Al Baha,2020,male,saudi,117530
+region,Al Baha,2021,both,all,327833
+region,Al Baha,2021,both,non_saudi,82332
+region,Al Baha,2021,both,saudi,245501
+region,Al Baha,2021,female,all,141602
+region,Al Baha,2021,female,non_saudi,16257
+region,Al Baha,2021,female,saudi,125345
+region,Al Baha,2021,male,all,186231
+region,Al Baha,2021,male,non_saudi,66075
+region,Al Baha,2021,male,saudi,120156
+region,Al Baha,2022,both,all,339174
+region,Al Baha,2022,both,non_saudi,87886
+region,Al Baha,2022,both,saudi,251288
+region,Al Baha,2022,female,all,144916
+region,Al Baha,2022,female,non_saudi,16511
+region,Al Baha,2022,female,saudi,128405
+region,Al Baha,2022,male,all,194258
+region,Al Baha,2022,male,non_saudi,71375
+region,Al Baha,2022,male,saudi,122883
+region,Al Jawf,2010,both,all,444672
+region,Al Jawf,2010,both,non_saudi,105073
+region,Al Jawf,2010,both,saudi,339599
+region,Al Jawf,2010,female,all,191316
+region,Al Jawf,2010,female,non_saudi,21919
+region,Al Jawf,2010,female,saudi,169397
+region,Al Jawf,2010,male,all,253356
+region,Al Jawf,2010,male,non_saudi,83154
+region,Al Jawf,2010,male,saudi,170202
+region,Al Jawf,2011,both,all,461187
+region,Al Jawf,2011,both,non_saudi,115102
+region,Al Jawf,2011,both,saudi,346085
+region,Al Jawf,2011,female,all,195662
+region,Al Jawf,2011,female,non_saudi,22938
+region,Al Jawf,2011,female,saudi,172724
+region,Al Jawf,2011,male,all,265525
+region,Al Jawf,2011,male,non_saudi,92164
+region,Al Jawf,2011,male,saudi,173361
+region,Al Jawf,2012,both,all,477818
+region,Al Jawf,2012,both,non_saudi,124319
+region,Al Jawf,2012,both,saudi,353499
+region,Al Jawf,2012,female,all,200269
+region,Al Jawf,2012,female,non_saudi,23877
+region,Al Jawf,2012,female,saudi,176392
+region,Al Jawf,2012,male,all,277549
+region,Al Jawf,2012,male,non_saudi,100442
+region,Al Jawf,2012,male,saudi,177107
+region,Al Jawf,2013,both,all,499207
+region,Al Jawf,2013,both,non_saudi,137105
+region,Al Jawf,2013,both,saudi,362102
+region,Al Jawf,2013,female,all,206282
+region,Al Jawf,2013,female,non_saudi,25616
+region,Al Jawf,2013,female,saudi,180666
+region,Al Jawf,2013,male,all,292925
+region,Al Jawf,2013,male,non_saudi,111489
+region,Al Jawf,2013,male,saudi,181436
+region,Al Jawf,2014,both,all,512630
+region,Al Jawf,2014,both,non_saudi,140555
+region,Al Jawf,2014,both,saudi,372075
+region,Al Jawf,2014,female,all,212151
+region,Al Jawf,2014,female,non_saudi,26546
+region,Al Jawf,2014,female,saudi,185605
+region,Al Jawf,2014,male,all,300479
+region,Al Jawf,2014,male,non_saudi,114009
+region,Al Jawf,2014,male,saudi,186470
+region,Al Jawf,2015,both,all,535411
+region,Al Jawf,2015,both,non_saudi,153954
+region,Al Jawf,2015,both,saudi,381457
+region,Al Jawf,2015,female,all,218125
+region,Al Jawf,2015,female,non_saudi,27810
+region,Al Jawf,2015,female,saudi,190315
+region,Al Jawf,2015,male,all,317286
+region,Al Jawf,2015,male,non_saudi,126144
+region,Al Jawf,2015,male,saudi,191142
+region,Al Jawf,2016,both,all,553527
+region,Al Jawf,2016,both,non_saudi,163674
+region,Al Jawf,2016,both,saudi,389853
+region,Al Jawf,2016,female,all,223573
+region,Al Jawf,2016,female,non_saudi,28944
+region,Al Jawf,2016,female,saudi,194629
+region,Al Jawf,2016,male,all,329954
+region,Al Jawf,2016,male,non_saudi,134730
+region,Al Jawf,2016,male,saudi,195224
+region,Al Jawf,2017,both,all,558052
+region,Al Jawf,2017,both,non_saudi,160824
+region,Al Jawf,2017,both,saudi,397228
+region,Al Jawf,2017,female,all,228117
+region,Al Jawf,2017,female,non_saudi,29670
+region,Al Jawf,2017,female,saudi,198447
+region,Al Jawf,2017,male,all,329935
+region,Al Jawf,2017,male,non_saudi,131154
+region,Al Jawf,2017,male,saudi,198781
+region,Al Jawf,2018,both,all,554005
+region,Al Jawf,2018,both,non_saudi,148459
+region,Al Jawf,2018,both,saudi,405546
+region,Al Jawf,2018,female,all,230751
+region,Al Jawf,2018,female,non_saudi,28140
+region,Al Jawf,2018,female,saudi,202611
+region,Al Jawf,2018,male,all,323254
+region,Al Jawf,2018,male,non_saudi,120319
+region,Al Jawf,2018,male,saudi,202935
+region,Al Jawf,2019,both,all,557379
+region,Al Jawf,2019,both,non_saudi,143038
+region,Al Jawf,2019,both,saudi,414341
+region,Al Jawf,2019,female,all,234609
+region,Al Jawf,2019,female,non_saudi,27622
+region,Al Jawf,2019,female,saudi,206987
+region,Al Jawf,2019,male,all,322770
+region,Al Jawf,2019,male,non_saudi,115416
+region,Al Jawf,2019,male,saudi,207354
+region,Al Jawf,2020,both,all,579446
+region,Al Jawf,2020,both,non_saudi,155398
+region,Al Jawf,2020,both,saudi,424048
+region,Al Jawf,2020,female,all,242820
+region,Al Jawf,2020,female,non_saudi,31070
+region,Al Jawf,2020,female,saudi,211750
+region,Al Jawf,2020,male,all,336626
+region,Al Jawf,2020,male,non_saudi,124328
+region,Al Jawf,2020,male,saudi,212298
+region,Al Jawf,2021,both,all,574894
+region,Al Jawf,2021,both,non_saudi,142855
+region,Al Jawf,2021,both,saudi,432039
+region,Al Jawf,2021,female,all,244843
+region,Al Jawf,2021,female,non_saudi,29056
+region,Al Jawf,2021,female,saudi,215787
+region,Al Jawf,2021,male,all,330051
+region,Al Jawf,2021,male,non_saudi,113799
+region,Al Jawf,2021,male,saudi,216252
+region,Al Jawf,2022,both,all,595822
+region,Al Jawf,2022,both,non_saudi,155558
+region,Al Jawf,2022,both,saudi,440264
+region,Al Jawf,2022,female,all,250135
+region,Al Jawf,2022,female,non_saudi,30230
+region,Al Jawf,2022,female,saudi,219905
+region,Al Jawf,2022,male,all,345687
+region,Al Jawf,2022,male,non_saudi,125328
+region,Al Jawf,2022,male,saudi,220359
+region,Asir,2010,both,all,1469841
+region,Asir,2010,both,non_saudi,383930
+region,Asir,2010,both,saudi,1085911
+region,Asir,2010,female,all,627854
+region,Asir,2010,female,non_saudi,83691
+region,Asir,2010,female,saudi,544163
+region,Asir,2010,male,all,841987
+region,Asir,2010,male,non_saudi,300239
+region,Asir,2010,male,saudi,541748
+region,Asir,2011,both,all,1529057
+region,Asir,2011,both,non_saudi,420863
+region,Asir,2011,both,saudi,1108194
+region,Asir,2011,female,all,641951
+region,Asir,2011,female,non_saudi,86040
+region,Asir,2011,female,saudi,555911
+region,Asir,2011,male,all,887106
+region,Asir,2011,male,non_saudi,334823
+region,Asir,2011,male,saudi,552283
+region,Asir,2012,both,all,1588898
+region,Asir,2012,both,non_saudi,455121
+region,Asir,2012,both,saudi,1133777
+region,Asir,2012,female,all,657002
+region,Asir,2012,female,non_saudi,87999
+region,Asir,2012,female,saudi,569003
+region,Asir,2012,male,all,931896
+region,Asir,2012,male,non_saudi,367122
+region,Asir,2012,male,saudi,564774
+region,Asir,2013,both,all,1666269
+region,Asir,2013,both,non_saudi,502747
+region,Asir,2013,both,saudi,1163522
+region,Asir,2013,female,all,676892
+region,Asir,2013,female,non_saudi,92810
+region,Asir,2013,female,saudi,584082
+region,Asir,2013,male,all,989377
+region,Asir,2013,male,non_saudi,409937
+region,Asir,2013,male,saudi,579440
+region,Asir,2014,both,all,1713764
+region,Asir,2014,both,non_saudi,516265
+region,Asir,2014,both,saudi,1197499
+region,Asir,2014,female,all,695716
+region,Asir,2014,female,non_saudi,94571
+region,Asir,2014,female,saudi,601145
+region,Asir,2014,male,all,1018048
+region,Asir,2014,male,non_saudi,421694
+region,Asir,2014,male,saudi,596354
+region,Asir,2015,both,all,1796865
+region,Asir,2015,both,non_saudi,566739
+region,Asir,2015,both,saudi,1230126
+region,Asir,2015,female,all,715356
+region,Asir,2015,female,non_saudi,97456
+region,Asir,2015,female,saudi,617900
+region,Asir,2015,male,all,1081509
+region,Asir,2015,male,non_saudi,469283
+region,Asir,2015,male,saudi,612226
+region,Asir,2016,both,all,1863056
+region,Asir,2016,both,non_saudi,603906
+region,Asir,2016,both,saudi,1259150
+region,Asir,2016,female,all,732824
+region,Asir,2016,female,non_saudi,99789
+region,Asir,2016,female,saudi,633035
+region,Asir,2016,male,all,1130232
+region,Asir,2016,male,non_saudi,504117
+region,Asir,2016,male,saudi,626115
+region,Asir,2017,both,all,1879189
+region,Asir,2017,both,non_saudi,594210
+region,Asir,2017,both,saudi,1284979
+region,Asir,2017,female,all,747390
+region,Asir,2017,female,non_saudi,100683
+region,Asir,2017,female,saudi,646707
+region,Asir,2017,male,all,1131799
+region,Asir,2017,male,non_saudi,493527
+region,Asir,2017,male,saudi,638272
+region,Asir,2018,both,all,1863690
+region,Asir,2018,both,non_saudi,549269
+region,Asir,2018,both,saudi,1314421
+region,Asir,2018,female,all,755712
+region,Asir,2018,female,non_saudi,93991
+region,Asir,2018,female,saudi,661721
+region,Asir,2018,male,all,1107978
+region,Asir,2018,male,non_saudi,455278
+region,Asir,2018,male,saudi,652700
+region,Asir,2019,both,all,1876328
+region,Asir,2019,both,non_saudi,529950
+region,Asir,2019,both,saudi,1346378
+region,Asir,2019,female,all,768747
+region,Asir,2019,female,non_saudi,90837
+region,Asir,2019,female,saudi,677910
+region,Asir,2019,male,all,1107581
+region,Asir,2019,male,non_saudi,439113
+region,Asir,2019,male,saudi,668468
+region,Asir,2020,both,all,1958677
+region,Asir,2020,both,non_saudi,576247
+region,Asir,2020,both,saudi,1382430
+region,Asir,2020,female,all,796741
+region,Asir,2020,female,non_saudi,100638
+region,Asir,2020,female,saudi,696103
+region,Asir,2020,male,all,1161936
+region,Asir,2020,male,non_saudi,475609
+region,Asir,2020,male,saudi,686327
+region,Asir,2021,both,all,1943532
+region,Asir,2021,both,non_saudi,530388
+region,Asir,2021,both,saudi,1413144
+region,Asir,2021,female,all,804736
+region,Asir,2021,female,non_saudi,92727
+region,Asir,2021,female,saudi,712009
+region,Asir,2021,male,all,1138796
+region,Asir,2021,male,non_saudi,437661
+region,Asir,2021,male,saudi,701135
+region,Asir,2022,both,all,2024285
+region,Asir,2022,both,non_saudi,579597
+region,Asir,2022,both,saudi,1444688
+region,Asir,2022,female,all,823254
+region,Asir,2022,female,non_saudi,95054
+region,Asir,2022,female,saudi,728200
+region,Asir,2022,male,all,1201031
+region,Asir,2022,male,non_saudi,484543
+region,Asir,2022,male,saudi,716488
+region,Eastern Province,2010,both,all,3647910
+region,Eastern Province,2010,both,non_saudi,1449596
+region,Eastern Province,2010,both,saudi,2198314
+region,Eastern Province,2010,female,all,1402000
+region,Eastern Province,2010,female,non_saudi,324272
+region,Eastern Province,2010,female,saudi,1077728
+region,Eastern Province,2010,male,all,2245910
+region,Eastern Province,2010,male,non_saudi,1125324
+region,Eastern Province,2010,male,saudi,1120586
+region,Eastern Province,2011,both,all,3833419
+region,Eastern Province,2011,both,non_saudi,1588249
+region,Eastern Province,2011,both,saudi,2245170
+region,Eastern Province,2011,female,all,1437785
+region,Eastern Province,2011,female,non_saudi,336571
+region,Eastern Province,2011,female,saudi,1101214
+region,Eastern Province,2011,male,all,2395634
+region,Eastern Province,2011,male,non_saudi,1251678
+region,Eastern Province,2011,male,saudi,1143956
+region,Eastern Province,2012,both,all,4015832
+region,Eastern Province,2012,both,non_saudi,1716377
+region,Eastern Province,2012,both,saudi,2299455
+region,Eastern Province,2012,female,all,1475156
+region,Eastern Province,2012,female,non_saudi,347508
+region,Eastern Province,2012,female,saudi,1127648
+region,Eastern Province,2012,male,all,2540676
+region,Eastern Province,2012,male,non_saudi,1368869
+region,Eastern Province,2012,male,saudi,1171807
+region,Eastern Province,2013,both,all,4256947
+region,Eastern Province,2013,both,non_saudi,1894616
+region,Eastern Province,2013,both,saudi,2362331
+region,Eastern Province,2013,female,all,1527912
+region,Eastern Province,2013,female,non_saudi,369982
+region,Eastern Province,2013,female,saudi,1157930
+region,Eastern Province,2013,male,all,2729035
+region,Eastern Province,2013,male,non_saudi,1524634
+region,Eastern Province,2013,male,saudi,1204401
+region,Eastern Province,2014,both,all,4379894
+region,Eastern Province,2014,both,non_saudi,1944992
+region,Eastern Province,2014,both,saudi,2434902
+region,Eastern Province,2014,female,all,1573262
+region,Eastern Province,2014,female,non_saudi,380508
+region,Eastern Province,2014,female,saudi,1192754
+region,Eastern Province,2014,male,all,2806632
+region,Eastern Province,2014,male,non_saudi,1564484
+region,Eastern Province,2014,male,saudi,1242148
+region,Eastern Province,2015,both,all,4636295
+region,Eastern Province,2015,both,non_saudi,2132483
+region,Eastern Province,2015,both,saudi,2503812
+region,Eastern Province,2015,female,all,1622055
+region,Eastern Province,2015,female,non_saudi,395711
+region,Eastern Province,2015,female,saudi,1226344
+region,Eastern Province,2015,male,all,3014240
+region,Eastern Province,2015,male,non_saudi,1736772
+region,Eastern Province,2015,male,saudi,1277468
+region,Eastern Province,2016,both,all,4835564
+region,Eastern Province,2016,both,non_saudi,2270102
+region,Eastern Province,2016,both,saudi,2565462
+region,Eastern Province,2016,female,all,1665895
+region,Eastern Province,2016,female,non_saudi,408900
+region,Eastern Province,2016,female,saudi,1256995
+region,Eastern Province,2016,male,all,3169669
+region,Eastern Province,2016,male,non_saudi,1861202
+region,Eastern Province,2016,male,saudi,1308467
+region,Eastern Province,2017,both,all,4853790
+region,Eastern Province,2017,both,non_saudi,2234065
+region,Eastern Province,2017,both,saudi,2619725
+region,Eastern Province,2017,female,all,1700652
+region,Eastern Province,2017,female,non_saudi,416253
+region,Eastern Province,2017,female,saudi,1284399
+region,Eastern Province,2017,male,all,3153138
+region,Eastern Province,2017,male,non_saudi,1817812
+region,Eastern Province,2017,male,saudi,1335326
+region,Eastern Province,2018,both,all,4746614
+region,Eastern Province,2018,both,non_saudi,2065149
+region,Eastern Province,2018,both,saudi,2681465
+region,Eastern Province,2018,female,all,1706565
+region,Eastern Province,2018,female,non_saudi,392095
+region,Eastern Province,2018,female,saudi,1314470
+region,Eastern Province,2018,male,all,3040049
+region,Eastern Province,2018,male,non_saudi,1673054
+region,Eastern Province,2018,male,saudi,1366995
+region,Eastern Province,2019,both,all,4740235
+region,Eastern Province,2019,both,non_saudi,1992280
+region,Eastern Province,2019,both,saudi,2747955
+region,Eastern Province,2019,female,all,1728978
+region,Eastern Province,2019,female,non_saudi,382301
+region,Eastern Province,2019,female,saudi,1346677
+region,Eastern Province,2019,male,all,3011257
+region,Eastern Province,2019,male,non_saudi,1609979
+region,Eastern Province,2019,male,saudi,1401278
+region,Eastern Province,2020,both,all,4989327
+region,Eastern Province,2020,both,non_saudi,2167134
+region,Eastern Province,2020,both,saudi,2822193
+region,Eastern Province,2020,female,all,1809482
+region,Eastern Province,2020,female,non_saudi,427263
+region,Eastern Province,2020,female,saudi,1382219
+region,Eastern Province,2020,male,all,3179845
+region,Eastern Province,2020,male,non_saudi,1739871
+region,Eastern Province,2020,male,saudi,1439974
+region,Eastern Province,2021,both,all,4879962
+region,Eastern Province,2021,both,non_saudi,1994582
+region,Eastern Province,2021,both,saudi,2885380
+region,Eastern Province,2021,female,all,1810532
+region,Eastern Province,2021,female,non_saudi,397085
+region,Eastern Province,2021,female,saudi,1413447
+region,Eastern Province,2021,male,all,3069430
+region,Eastern Province,2021,male,non_saudi,1597497
+region,Eastern Province,2021,male,saudi,1471933
+region,Eastern Province,2022,both,all,5125254
+region,Eastern Province,2022,both,non_saudi,2175400
+region,Eastern Province,2022,both,saudi,2949854
+region,Eastern Province,2022,female,all,1855376
+region,Eastern Province,2022,female,non_saudi,410580
+region,Eastern Province,2022,female,saudi,1444796
+region,Eastern Province,2022,male,all,3269878
+region,Eastern Province,2022,male,non_saudi,1764820
+region,Eastern Province,2022,male,saudi,1505058
+region,Hail,2010,both,all,528426
+region,Hail,2010,both,non_saudi,131078
+region,Hail,2010,both,saudi,397348
+region,Hail,2010,female,all,226503
+region,Hail,2010,female,non_saudi,29089
+region,Hail,2010,female,saudi,197414
+region,Hail,2010,male,all,301923
+region,Hail,2010,male,non_saudi,101989
+region,Hail,2010,male,saudi,199934
+region,Hail,2011,both,all,550595
+region,Hail,2011,both,non_saudi,145068
+region,Hail,2011,both,saudi,405527
+region,Hail,2011,female,all,232073
+region,Hail,2011,female,non_saudi,30448
+region,Hail,2011,female,saudi,201625
+region,Hail,2011,male,all,318522
+region,Hail,2011,male,non_saudi,114620
+region,Hail,2011,male,saudi,203902
+region,Hail,2012,both,all,573231
+region,Hail,2012,both,non_saudi,158324
+region,Hail,2012,both,saudi,414907
+region,Hail,2012,female,all,238020
+region,Hail,2012,female,non_saudi,31707
+region,Hail,2012,female,saudi,206313
+region,Hail,2012,male,all,335211
+region,Hail,2012,male,non_saudi,126617
+region,Hail,2012,male,saudi,208594
+region,Hail,2013,both,all,602279
+region,Hail,2013,both,non_saudi,176443
+region,Hail,2013,both,saudi,425836
+region,Hail,2013,female,all,245749
+region,Hail,2013,female,non_saudi,34022
+region,Hail,2013,female,saudi,211727
+region,Hail,2013,male,all,356530
+region,Hail,2013,male,non_saudi,142421
+region,Hail,2013,male,saudi,214109
+region,Hail,2014,both,all,621248
+region,Hail,2014,both,non_saudi,182819
+region,Hail,2014,both,saudi,438429
+region,Hail,2014,female,all,253190
+region,Hail,2014,female,non_saudi,35266
+region,Hail,2014,female,saudi,217924
+region,Hail,2014,male,all,368058
+region,Hail,2014,male,non_saudi,147553
+region,Hail,2014,male,saudi,220505
+region,Hail,2015,both,all,652630
+region,Hail,2015,both,non_saudi,202286
+region,Hail,2015,both,saudi,450344
+region,Hail,2015,female,all,260849
+region,Hail,2015,female,non_saudi,36952
+region,Hail,2015,female,saudi,223897
+region,Hail,2015,male,all,391781
+region,Hail,2015,male,non_saudi,165334
+region,Hail,2015,male,saudi,226447
+region,Hail,2016,both,all,678308
+region,Hail,2016,both,non_saudi,217262
+region,Hail,2016,both,saudi,461046
+region,Hail,2016,female,all,267808
+region,Hail,2016,female,non_saudi,38463
+region,Hail,2016,female,saudi,229345
+region,Hail,2016,male,all,410500
+region,Hail,2016,male,non_saudi,178799
+region,Hail,2016,male,saudi,231701
+region,Hail,2017,both,all,686058
+region,Hail,2017,both,non_saudi,215628
+region,Hail,2017,both,saudi,470430
+region,Hail,2017,female,all,273630
+region,Hail,2017,female,non_saudi,39437
+region,Hail,2017,female,saudi,234193
+region,Hail,2017,male,all,412428
+region,Hail,2017,male,non_saudi,176191
+region,Hail,2017,male,saudi,236237
+region,Hail,2018,both,all,682111
+region,Hail,2018,both,non_saudi,200986
+region,Hail,2018,both,saudi,481125
+region,Hail,2018,female,all,276918
+region,Hail,2018,female,non_saudi,37410
+region,Hail,2018,female,saudi,239508
+region,Hail,2018,male,all,405193
+region,Hail,2018,male,non_saudi,163576
+region,Hail,2018,male,saudi,241617
+region,Hail,2019,both,all,688236
+region,Hail,2019,both,non_saudi,195481
+region,Hail,2019,both,saudi,492755
+region,Hail,2019,female,all,281998
+region,Hail,2019,female,non_saudi,36734
+region,Hail,2019,female,saudi,245264
+region,Hail,2019,male,all,406238
+region,Hail,2019,male,non_saudi,158747
+region,Hail,2019,male,saudi,247491
+region,Hail,2020,both,all,719987
+region,Hail,2020,both,non_saudi,214305
+region,Hail,2020,both,saudi,505682
+region,Hail,2020,female,all,292905
+region,Hail,2020,female,non_saudi,41320
+region,Hail,2020,female,saudi,251585
+region,Hail,2020,male,all,427082
+region,Hail,2020,male,non_saudi,172985
+region,Hail,2020,male,saudi,254097
+region,Hail,2021,both,all,715422
+region,Hail,2021,both,non_saudi,198779
+region,Hail,2021,both,saudi,516643
+region,Hail,2021,female,all,295799
+region,Hail,2021,female,non_saudi,38660
+region,Hail,2021,female,saudi,257139
+region,Hail,2021,male,all,419623
+region,Hail,2021,male,non_saudi,160119
+region,Hail,2021,male,saudi,259504
+region,Hail,2022,both,all,746406
+region,Hail,2022,both,non_saudi,218521
+region,Hail,2022,both,saudi,527885
+region,Hail,2022,female,all,303000
+region,Hail,2022,female,non_saudi,40222
+region,Hail,2022,female,saudi,262778
+region,Hail,2022,male,all,443406
+region,Hail,2022,male,non_saudi,178299
+region,Hail,2022,male,saudi,265107
+region,Jazan,2010,both,all,1062495
+region,Jazan,2010,both,non_saudi,310938
+region,Jazan,2010,both,saudi,751557
+region,Jazan,2010,female,all,468339
+region,Jazan,2010,female,non_saudi,92868
+region,Jazan,2010,female,saudi,375471
+region,Jazan,2010,male,all,594156
+region,Jazan,2010,male,non_saudi,218070
+region,Jazan,2010,male,saudi,376086
+region,Jazan,2011,both,all,1102242
+region,Jazan,2011,both,non_saudi,335068
+region,Jazan,2011,both,saudi,767174
+region,Jazan,2011,female,all,478758
+region,Jazan,2011,female,non_saudi,95100
+region,Jazan,2011,female,saudi,383658
+region,Jazan,2011,male,all,623484
+region,Jazan,2011,male,non_saudi,239968
+region,Jazan,2011,male,saudi,383516
+region,Jazan,2012,both,all,1141642
+region,Jazan,2012,both,non_saudi,356529
+region,Jazan,2012,both,saudi,785113
+region,Jazan,2012,female,all,489690
+region,Jazan,2012,female,non_saudi,96882
+region,Jazan,2012,female,saudi,392808
+region,Jazan,2012,male,all,651952
+region,Jazan,2012,male,non_saudi,259647
+region,Jazan,2012,male,saudi,392305
+region,Jazan,2013,both,all,1193895
+region,Jazan,2013,both,non_saudi,387919
+region,Jazan,2013,both,saudi,805976
+region,Jazan,2013,female,all,505093
+region,Jazan,2013,female,non_saudi,101783
+region,Jazan,2013,female,saudi,403310
+region,Jazan,2013,male,all,688802
+region,Jazan,2013,male,non_saudi,286136
+region,Jazan,2013,male,saudi,402666
+region,Jazan,2014,both,all,1223724
+region,Jazan,2014,both,non_saudi,393831
+region,Jazan,2014,both,saudi,829893
+region,Jazan,2014,female,all,518591
+region,Jazan,2014,female,non_saudi,103302
+region,Jazan,2014,female,saudi,415289
+region,Jazan,2014,male,all,705133
+region,Jazan,2014,male,non_saudi,290529
+region,Jazan,2014,male,saudi,414604
+region,Jazan,2015,both,all,1277892
+region,Jazan,2015,both,non_saudi,425175
+region,Jazan,2015,both,saudi,852717
+region,Jazan,2015,female,all,532928
+region,Jazan,2015,female,non_saudi,106027
+region,Jazan,2015,female,saudi,426901
+region,Jazan,2015,male,all,744964
+region,Jazan,2015,male,non_saudi,319148
+region,Jazan,2015,male,saudi,425816
+region,Jazan,2016,both,all,1319680
+region,Jazan,2016,both,non_saudi,446583
+region,Jazan,2016,both,saudi,873097
+region,Jazan,2016,female,all,545628
+region,Jazan,2016,female,non_saudi,108131
+region,Jazan,2016,female,saudi,437497
+region,Jazan,2016,male,all,774052
+region,Jazan,2016,male,non_saudi,338452
+region,Jazan,2016,male,saudi,435600
+region,Jazan,2017,both,all,1326914
+region,Jazan,2017,both,non_saudi,435796
+region,Jazan,2017,both,saudi,891118
+region,Jazan,2017,female,all,555673
+region,Jazan,2017,female,non_saudi,108659
+region,Jazan,2017,female,saudi,447014
+region,Jazan,2017,male,all,771241
+region,Jazan,2017,male,non_saudi,327137
+region,Jazan,2017,male,saudi,444104
+region,Jazan,2018,both,all,1310678
+region,Jazan,2018,both,non_saudi,399006
+region,Jazan,2018,both,saudi,911672
+region,Jazan,2018,female,all,558486
+region,Jazan,2018,female,non_saudi,101035
+region,Jazan,2018,female,saudi,457451
+region,Jazan,2018,male,all,752192
+region,Jazan,2018,male,non_saudi,297971
+region,Jazan,2018,male,saudi,454221
+region,Jazan,2019,both,all,1315117
+region,Jazan,2019,both,non_saudi,381050
+region,Jazan,2019,both,saudi,934067
+region,Jazan,2019,female,all,566030
+region,Jazan,2019,female,non_saudi,97252
+region,Jazan,2019,female,saudi,468778
+region,Jazan,2019,male,all,749087
+region,Jazan,2019,male,non_saudi,283798
+region,Jazan,2019,male,saudi,465289
+region,Jazan,2020,both,all,1370141
+region,Jazan,2020,both,non_saudi,410867
+region,Jazan,2020,both,saudi,959274
+region,Jazan,2020,female,all,588762
+region,Jazan,2020,female,non_saudi,107309
+region,Jazan,2020,female,saudi,481453
+region,Jazan,2020,male,all,781379
+region,Jazan,2020,male,non_saudi,303558
+region,Jazan,2020,male,saudi,477821
+region,Jazan,2021,both,all,1355099
+region,Jazan,2021,both,non_saudi,374348
+region,Jazan,2021,both,saudi,980751
+region,Jazan,2021,female,all,591039
+region,Jazan,2021,female,non_saudi,98468
+region,Jazan,2021,female,saudi,492571
+region,Jazan,2021,male,all,764060
+region,Jazan,2021,male,non_saudi,275880
+region,Jazan,2021,male,saudi,488180
+region,Jazan,2022,both,all,1404997
+region,Jazan,2022,both,non_saudi,402218
+region,Jazan,2022,both,saudi,1002779
+region,Jazan,2022,female,all,604418
+region,Jazan,2022,female,non_saudi,100532
+region,Jazan,2022,female,saudi,503886
+region,Jazan,2022,male,all,800579
+region,Jazan,2022,male,non_saudi,301686
+region,Jazan,2022,male,saudi,498893
+region,Madinah,2010,both,all,1621483
+region,Madinah,2010,both,non_saudi,604882
+region,Madinah,2010,both,saudi,1016601
+region,Madinah,2010,female,all,692161
+region,Madinah,2010,female,non_saudi,183087
+region,Madinah,2010,female,saudi,509074
+region,Madinah,2010,male,all,929322
+region,Madinah,2010,male,non_saudi,421795
+region,Madinah,2010,male,saudi,507527
+region,Madinah,2011,both,all,1689249
+region,Madinah,2011,both,non_saudi,651693
+region,Madinah,2011,both,saudi,1037556
+region,Madinah,2011,female,all,706144
+region,Madinah,2011,female,non_saudi,186145
+region,Madinah,2011,female,saudi,519999
+region,Madinah,2011,male,all,983105
+region,Madinah,2011,male,non_saudi,465548
+region,Madinah,2011,male,saudi,517557
+region,Madinah,2012,both,all,1755228
+region,Madinah,2012,both,non_saudi,693513
+region,Madinah,2012,both,saudi,1061715
+region,Madinah,2012,female,all,720475
+region,Madinah,2012,female,non_saudi,188259
+region,Madinah,2012,female,saudi,532216
+region,Madinah,2012,male,all,1034753
+region,Madinah,2012,male,non_saudi,505254
+region,Madinah,2012,male,saudi,529499
+region,Madinah,2013,both,all,1844577
+region,Madinah,2013,both,non_saudi,754814
+region,Madinah,2013,both,saudi,1089763
+region,Madinah,2013,female,all,742581
+region,Madinah,2013,female,non_saudi,196321
+region,Madinah,2013,female,saudi,546260
+region,Madinah,2013,male,all,1101996
+region,Madinah,2013,male,non_saudi,558493
+region,Madinah,2013,male,saudi,543503
+region,Madinah,2014,both,all,1888619
+region,Madinah,2014,both,non_saudi,766550
+region,Madinah,2014,both,saudi,1122069
+region,Madinah,2014,female,all,760099
+region,Madinah,2014,female,non_saudi,197755
+region,Madinah,2014,female,saudi,562344
+region,Madinah,2014,male,all,1128520
+region,Madinah,2014,male,non_saudi,568795
+region,Madinah,2014,male,saudi,559725
+region,Madinah,2015,both,all,1980839
+region,Madinah,2015,both,non_saudi,828156
+region,Madinah,2015,both,saudi,1152683
+region,Madinah,2015,female,all,779283
+region,Madinah,2015,female,non_saudi,201428
+region,Madinah,2015,female,saudi,577855
+region,Madinah,2015,male,all,1201556
+region,Madinah,2015,male,non_saudi,626728
+region,Madinah,2015,male,saudi,574828
+region,Madinah,2016,both,all,2050659
+region,Madinah,2016,both,non_saudi,870531
+region,Madinah,2016,both,saudi,1180128
+region,Madinah,2016,female,all,795859
+region,Madinah,2016,female,non_saudi,203853
+region,Madinah,2016,female,saudi,592006
+region,Madinah,2016,male,all,1254800
+region,Madinah,2016,male,non_saudi,666678
+region,Madinah,2016,male,saudi,588122
+region,Madinah,2017,both,all,2053943
+region,Madinah,2017,both,non_saudi,849602
+region,Madinah,2017,both,saudi,1204341
+region,Madinah,2017,female,all,807945
+region,Madinah,2017,female,non_saudi,203242
+region,Madinah,2017,female,saudi,604703
+region,Madinah,2017,male,all,1245998
+region,Madinah,2017,male,non_saudi,646360
+region,Madinah,2017,male,saudi,599638
+region,Madinah,2018,both,all,2009884
+region,Madinah,2018,both,non_saudi,778051
+region,Madinah,2018,both,saudi,1231833
+region,Madinah,2018,female,all,806081
+region,Madinah,2018,female,non_saudi,187483
+region,Madinah,2018,female,saudi,618598
+region,Madinah,2018,male,all,1203803
+region,Madinah,2018,male,non_saudi,590568
+region,Madinah,2018,male,saudi,613235
+region,Madinah,2019,both,all,2004830
+region,Madinah,2019,both,non_saudi,743202
+region,Madinah,2019,both,saudi,1261628
+region,Madinah,2019,female,all,812577
+region,Madinah,2019,female,non_saudi,179006
+region,Madinah,2019,female,saudi,633571
+region,Madinah,2019,male,all,1192253
+region,Madinah,2019,male,non_saudi,564196
+region,Madinah,2019,male,saudi,628057
+region,Madinah,2020,both,all,2096074
+region,Madinah,2020,both,non_saudi,801253
+region,Madinah,2020,both,saudi,1294821
+region,Madinah,2020,female,all,846020
+region,Madinah,2020,female,non_saudi,195897
+region,Madinah,2020,female,saudi,650123
+region,Madinah,2020,male,all,1250054
+region,Madinah,2020,male,non_saudi,605356
+region,Madinah,2020,male,saudi,644698
+region,Madinah,2021,both,all,2053240
+region,Madinah,2021,both,non_saudi,730127
+region,Madinah,2021,both,saudi,1323113
+region,Madinah,2021,female,all,842926
+region,Madinah,2021,female,non_saudi,178266
+region,Madinah,2021,female,saudi,664660
+region,Madinah,2021,male,all,1210314
+region,Madinah,2021,male,non_saudi,551861
+region,Madinah,2021,male,saudi,658453
+region,Madinah,2022,both,all,2137983
+region,Madinah,2022,both,non_saudi,785837
+region,Madinah,2022,both,saudi,1352146
+region,Madinah,2022,female,all,859866
+region,Madinah,2022,female,non_saudi,180469
+region,Madinah,2022,female,saudi,679397
+region,Madinah,2022,male,all,1278117
+region,Madinah,2022,male,non_saudi,605368
+region,Madinah,2022,male,saudi,672749
+region,Makkah,2010,both,all,6350217
+region,Makkah,2010,both,non_saudi,3273031
+region,Makkah,2010,both,saudi,3077186
+region,Makkah,2010,female,all,2612443
+region,Makkah,2010,female,non_saudi,1076909
+region,Makkah,2010,female,saudi,1535534
+region,Makkah,2010,male,all,3737774
+region,Makkah,2010,male,non_saudi,2196122
+region,Makkah,2010,male,saudi,1541652
+region,Makkah,2011,both,all,6640252
+region,Makkah,2011,both,non_saudi,3496610
+region,Makkah,2011,both,saudi,3143642
+region,Makkah,2011,female,all,2665033
+region,Makkah,2011,female,non_saudi,1094964
+region,Makkah,2011,female,saudi,1570069
+region,Makkah,2011,male,all,3975219
+region,Makkah,2011,male,non_saudi,2401646
+region,Makkah,2011,male,saudi,1573573
+region,Makkah,2012,both,all,6910156
+region,Makkah,2012,both,non_saudi,3689803
+region,Makkah,2012,both,saudi,3220353
+region,Makkah,2012,female,all,2716244
+region,Makkah,2012,female,non_saudi,1107492
+region,Makkah,2012,female,saudi,1608752
+region,Makkah,2012,male,all,4193912
+region,Makkah,2012,male,non_saudi,2582311
+region,Makkah,2012,male,saudi,1611601
+region,Makkah,2013,both,all,7292178
+region,Makkah,2013,both,non_saudi,3982721
+region,Makkah,2013,both,saudi,3309457
+region,Makkah,2013,female,all,2808256
+region,Makkah,2013,female,non_saudi,1155014
+region,Makkah,2013,female,saudi,1653242
+region,Makkah,2013,male,all,4483922
+region,Makkah,2013,male,non_saudi,2827707
+region,Makkah,2013,male,saudi,1656215
+region,Makkah,2014,both,all,7428120
+region,Makkah,2014,both,non_saudi,4016237
+region,Makkah,2014,both,saudi,3411883
+region,Makkah,2014,female,all,2867525
+region,Makkah,2014,female,non_saudi,1163579
+region,Makkah,2014,female,saudi,1703946
+region,Makkah,2014,male,all,4560595
+region,Makkah,2014,male,non_saudi,2852658
+region,Makkah,2014,male,saudi,1707937
+region,Makkah,2015,both,all,7808136
+region,Makkah,2015,both,non_saudi,4298604
+region,Makkah,2015,both,saudi,3509532
+region,Makkah,2015,female,all,2938467
+region,Makkah,2015,female,non_saudi,1185309
+region,Makkah,2015,female,saudi,1753158
+region,Makkah,2015,male,all,4869669
+region,Makkah,2015,male,non_saudi,3113295
+region,Makkah,2015,male,saudi,1756374
+region,Makkah,2016,both,all,8076610
+region,Makkah,2016,both,non_saudi,4479534
+region,Makkah,2016,both,saudi,3597076
+region,Makkah,2016,female,all,2997760
+region,Makkah,2016,female,non_saudi,1199669
+region,Makkah,2016,female,saudi,1798091
+region,Makkah,2016,male,all,5078850
+region,Makkah,2016,male,non_saudi,3279865
+region,Makkah,2016,male,saudi,1798985
+region,Makkah,2017,both,all,8019757
+region,Makkah,2017,both,non_saudi,4345243
+region,Makkah,2017,both,saudi,3674514
+region,Makkah,2017,female,all,3034695
+region,Makkah,2017,female,non_saudi,1196162
+region,Makkah,2017,female,saudi,1838533
+region,Makkah,2017,male,all,4985062
+region,Makkah,2017,male,non_saudi,3149081
+region,Makkah,2017,male,saudi,1835981
+region,Makkah,2018,both,all,7715338
+region,Makkah,2018,both,non_saudi,3952581
+region,Makkah,2018,both,saudi,3762757
+region,Makkah,2018,female,all,2986458
+region,Makkah,2018,female,non_saudi,1103527
+region,Makkah,2018,female,saudi,1882931
+region,Makkah,2018,male,all,4728880
+region,Makkah,2018,male,non_saudi,2849054
+region,Makkah,2018,male,saudi,1879826
+region,Makkah,2019,both,all,7607556
+region,Makkah,2019,both,non_saudi,3748709
+region,Makkah,2019,both,saudi,3858847
+region,Makkah,2019,female,all,2984872
+region,Makkah,2019,female,non_saudi,1053771
+region,Makkah,2019,female,saudi,1931101
+region,Makkah,2019,male,all,4622684
+region,Makkah,2019,male,non_saudi,2694938
+region,Makkah,2019,male,saudi,1927746
+region,Makkah,2020,both,all,7982529
+region,Makkah,2020,both,non_saudi,4015960
+region,Makkah,2020,both,saudi,3966569
+region,Makkah,2020,female,all,3137902
+region,Makkah,2020,female,non_saudi,1153302
+region,Makkah,2020,female,saudi,1984600
+region,Makkah,2020,male,all,4844627
+region,Makkah,2020,male,non_saudi,2862658
+region,Makkah,2020,male,saudi,1981969
+region,Makkah,2021,both,all,7692188
+region,Makkah,2021,both,non_saudi,3633037
+region,Makkah,2021,both,saudi,4059151
+region,Makkah,2021,female,all,3081654
+region,Makkah,2021,female,non_saudi,1049612
+region,Makkah,2021,female,saudi,2032042
+region,Makkah,2021,male,all,4610534
+region,Makkah,2021,male,non_saudi,2583425
+region,Makkah,2021,male,saudi,2027109
+region,Makkah,2022,both,all,8021463
+region,Makkah,2022,both,non_saudi,3867740
+region,Makkah,2022,both,saudi,4153723
+region,Makkah,2022,female,all,3142537
+region,Makkah,2022,female,non_saudi,1062692
+region,Makkah,2022,female,saudi,2079845
+region,Makkah,2022,male,all,4878926
+region,Makkah,2022,male,non_saudi,2805048
+region,Makkah,2022,male,saudi,2073878
+region,Najran,2010,both,all,423831
+region,Najran,2010,both,non_saudi,122323
+region,Najran,2010,both,saudi,301508
+region,Najran,2010,female,all,181436
+region,Najran,2010,female,non_saudi,31040
+region,Najran,2010,female,saudi,150396
+region,Najran,2010,male,all,242395
+region,Najran,2010,male,non_saudi,91283
+region,Najran,2010,male,saudi,151112
+region,Najran,2011,both,all,442261
+region,Najran,2011,both,non_saudi,134774
+region,Najran,2011,both,saudi,307487
+region,Najran,2011,female,all,186123
+region,Najran,2011,female,non_saudi,32654
+region,Najran,2011,female,saudi,153469
+region,Najran,2011,male,all,256138
+region,Najran,2011,male,non_saudi,102120
+region,Najran,2011,male,saudi,154018
+region,Najran,2012,both,all,460802
+region,Najran,2012,both,non_saudi,146466
+region,Najran,2012,both,saudi,314336
+region,Najran,2012,female,all,191070
+region,Najran,2012,female,non_saudi,34155
+region,Najran,2012,female,saudi,156915
+region,Najran,2012,male,all,269732
+region,Najran,2012,male,non_saudi,112311
+region,Najran,2012,male,saudi,157421
+region,Najran,2013,both,all,484876
+region,Najran,2013,both,non_saudi,162607
+region,Najran,2013,both,saudi,322269
+region,Najran,2013,female,all,197687
+region,Najran,2013,female,non_saudi,36829
+region,Najran,2013,female,saudi,160858
+region,Najran,2013,male,all,287189
+region,Najran,2013,male,non_saudi,125778
+region,Najran,2013,male,saudi,161411
+region,Najran,2014,both,all,499520
+region,Najran,2014,both,non_saudi,168105
+region,Najran,2014,both,saudi,331415
+region,Najran,2014,female,all,203711
+region,Najran,2014,female,non_saudi,38338
+region,Najran,2014,female,saudi,165373
+region,Najran,2014,male,all,295809
+region,Najran,2014,male,non_saudi,129767
+region,Najran,2014,male,saudi,166042
+region,Najran,2015,both,all,525201
+region,Najran,2015,both,non_saudi,185160
+region,Najran,2015,both,saudi,340041
+region,Najran,2015,female,all,210051
+region,Najran,2015,female,non_saudi,40343
+region,Najran,2015,female,saudi,169708
+region,Najran,2015,male,all,315150
+region,Najran,2015,male,non_saudi,144817
+region,Najran,2015,male,saudi,170333
+region,Najran,2016,both,all,545958
+region,Najran,2016,both,non_saudi,198172
+region,Najran,2016,both,saudi,347786
+region,Najran,2016,female,all,215846
+region,Najran,2016,female,non_saudi,42172
+region,Najran,2016,female,saudi,173674
+region,Najran,2016,male,all,330112
+region,Najran,2016,male,non_saudi,156000
+region,Najran,2016,male,saudi,174112
+region,Najran,2017,both,all,551172
+region,Najran,2017,both,non_saudi,196546
+region,Najran,2017,both,saudi,354626
+region,Najran,2017,female,all,220623
+region,Najran,2017,female,non_saudi,43408
+region,Najran,2017,female,saudi,177215
+region,Najran,2017,male,all,330549
+region,Najran,2017,male,non_saudi,153138
+region,Najran,2017,male,saudi,177411
+region,Najran,2018,both,all,545320
+region,Najran,2018,both,non_saudi,182982
+region,Najran,2018,both,saudi,362338
+region,Najran,2018,female,all,222398
+region,Najran,2018,female,non_saudi,41338
+region,Najran,2018,female,saudi,181060
+region,Najran,2018,male,all,322922
+region,Najran,2018,male,non_saudi,141644
+region,Najran,2018,male,saudi,181278
+region,Najran,2019,both,all,548237
+region,Najran,2019,both,non_saudi,177695
+region,Najran,2019,both,saudi,370542
+region,Najran,2019,female,all,225841
+region,Najran,2019,female,non_saudi,40726
+region,Najran,2019,female,saudi,185115
+region,Najran,2019,male,all,322396
+region,Najran,2019,male,non_saudi,136969
+region,Najran,2019,male,saudi,185427
+region,Najran,2020,both,all,574344
+region,Najran,2020,both,non_saudi,194707
+region,Najran,2020,both,saudi,379637
+region,Najran,2020,female,all,235576
+region,Najran,2020,female,non_saudi,45978
+region,Najran,2020,female,saudi,189598
+region,Najran,2020,male,all,338768
+region,Najran,2020,male,non_saudi,148729
+region,Najran,2020,male,saudi,190039
+region,Najran,2021,both,all,567533
+region,Najran,2021,both,non_saudi,180350
+region,Najran,2021,both,saudi,387183
+region,Najran,2021,female,all,236552
+region,Najran,2021,female,non_saudi,43156
+region,Najran,2021,female,saudi,193396
+region,Najran,2021,male,all,330981
+region,Najran,2021,male,non_saudi,137194
+region,Najran,2021,male,saudi,193787
+region,Najran,2022,both,all,592300
+region,Najran,2022,both,non_saudi,197324
+region,Najran,2022,both,saudi,394976
+region,Najran,2022,female,all,242367
+region,Najran,2022,female,non_saudi,45059
+region,Najran,2022,female,saudi,197308
+region,Najran,2022,male,all,349933
+region,Najran,2022,male,non_saudi,152265
+region,Najran,2022,male,saudi,197668
+region,Northern Borders,2010,both,all,270097
+region,Northern Borders,2010,both,non_saudi,62713
+region,Northern Borders,2010,both,saudi,207384
+region,Northern Borders,2010,female,all,117382
+region,Northern Borders,2010,female,non_saudi,14304
+region,Northern Borders,2010,female,saudi,103078
+region,Northern Borders,2010,male,all,152715
+region,Northern Borders,2010,male,non_saudi,48409
+region,Northern Borders,2010,male,saudi,104306
+region,Northern Borders,2011,both,all,280731
+region,Northern Borders,2011,both,non_saudi,69281
+region,Northern Borders,2011,both,saudi,211450
+region,Northern Borders,2011,female,all,120441
+region,Northern Borders,2011,female,non_saudi,15287
+region,Northern Borders,2011,female,saudi,105154
+region,Northern Borders,2011,male,all,160290
+region,Northern Borders,2011,male,non_saudi,53994
+region,Northern Borders,2011,male,saudi,106296
+region,Northern Borders,2012,both,all,291604
+region,Northern Borders,2012,both,non_saudi,75443
+region,Northern Borders,2012,both,saudi,216161
+region,Northern Borders,2012,female,all,123727
+region,Northern Borders,2012,female,non_saudi,16230
+region,Northern Borders,2012,female,saudi,107497
+region,Northern Borders,2012,male,all,167877
+region,Northern Borders,2012,male,non_saudi,59213
+region,Northern Borders,2012,male,saudi,108664
+region,Northern Borders,2013,both,all,305467
+region,Northern Borders,2013,both,non_saudi,83871
+region,Northern Borders,2013,both,saudi,221596
+region,Northern Borders,2013,female,all,127921
+region,Northern Borders,2013,female,non_saudi,17746
+region,Northern Borders,2013,female,saudi,110175
+region,Northern Borders,2013,male,all,177546
+region,Northern Borders,2013,male,non_saudi,66125
+region,Northern Borders,2013,male,saudi,111421
+region,Northern Borders,2014,both,all,314614
+region,Northern Borders,2014,both,non_saudi,86758
+region,Northern Borders,2014,both,saudi,227856
+region,Northern Borders,2014,female,all,131968
+region,Northern Borders,2014,female,non_saudi,18721
+region,Northern Borders,2014,female,saudi,113247
+region,Northern Borders,2014,male,all,182646
+region,Northern Borders,2014,male,non_saudi,68037
+region,Northern Borders,2014,male,saudi,114609
+region,Northern Borders,2015,both,all,329475
+region,Northern Borders,2015,both,non_saudi,95687
+region,Northern Borders,2015,both,saudi,233788
+region,Northern Borders,2015,female,all,136175
+region,Northern Borders,2015,female,non_saudi,19954
+region,Northern Borders,2015,female,saudi,116221
+region,Northern Borders,2015,male,all,193300
+region,Northern Borders,2015,male,non_saudi,75733
+region,Northern Borders,2015,male,saudi,117567
+region,Northern Borders,2016,both,all,341532
+region,Northern Borders,2016,both,non_saudi,102472
+region,Northern Borders,2016,both,saudi,239060
+region,Northern Borders,2016,female,all,140025
+region,Northern Borders,2016,female,non_saudi,21111
+region,Northern Borders,2016,female,saudi,118914
+region,Northern Borders,2016,male,all,201507
+region,Northern Borders,2016,male,non_saudi,81361
+region,Northern Borders,2016,male,saudi,120146
+region,Northern Borders,2017,both,all,345347
+region,Northern Borders,2017,both,non_saudi,101638
+region,Northern Borders,2017,both,saudi,243709
+region,Northern Borders,2017,female,all,143294
+region,Northern Borders,2017,female,non_saudi,21979
+region,Northern Borders,2017,female,saudi,121315
+region,Northern Borders,2017,male,all,202053
+region,Northern Borders,2017,male,non_saudi,79659
+region,Northern Borders,2017,male,saudi,122394
+region,Northern Borders,2018,both,all,343630
+region,Northern Borders,2018,both,non_saudi,94658
+region,Northern Borders,2018,both,saudi,248972
+region,Northern Borders,2018,female,all,145098
+region,Northern Borders,2018,female,non_saudi,21155
+region,Northern Borders,2018,female,saudi,123943
+region,Northern Borders,2018,male,all,198532
+region,Northern Borders,2018,male,non_saudi,73503
+region,Northern Borders,2018,male,saudi,125029
+region,Northern Borders,2019,both,all,346525
+region,Northern Borders,2019,both,non_saudi,91954
+region,Northern Borders,2019,both,saudi,254571
+region,Northern Borders,2019,female,all,147763
+region,Northern Borders,2019,female,non_saudi,21056
+region,Northern Borders,2019,female,saudi,126707
+region,Northern Borders,2019,male,all,198762
+region,Northern Borders,2019,male,non_saudi,70898
+region,Northern Borders,2019,male,saudi,127864
+region,Northern Borders,2020,both,all,361607
+region,Northern Borders,2020,both,non_saudi,100807
+region,Northern Borders,2020,both,saudi,260800
+region,Northern Borders,2020,female,all,153783
+region,Northern Borders,2020,female,non_saudi,24006
+region,Northern Borders,2020,female,saudi,129777
+region,Northern Borders,2020,male,all,207824
+region,Northern Borders,2020,male,non_saudi,76801
+region,Northern Borders,2020,male,saudi,131023
+region,Northern Borders,2021,both,all,359411
+region,Northern Borders,2021,both,non_saudi,93422
+region,Northern Borders,2021,both,saudi,265989
+region,Northern Borders,2021,female,all,155142
+region,Northern Borders,2021,female,non_saudi,22741
+region,Northern Borders,2021,female,saudi,132401
+region,Northern Borders,2021,male,all,204269
+region,Northern Borders,2021,male,non_saudi,70681
+region,Northern Borders,2021,male,saudi,133588
+region,Northern Borders,2022,both,all,373577
+region,Northern Borders,2022,both,non_saudi,102219
+region,Northern Borders,2022,both,saudi,271358
+region,Northern Borders,2022,female,all,159045
+region,Northern Borders,2022,female,non_saudi,23954
+region,Northern Borders,2022,female,saudi,135091
+region,Northern Borders,2022,male,all,214532
+region,Northern Borders,2022,male,non_saudi,78265
+region,Northern Borders,2022,male,saudi,136267
+region,Qassim,2010,both,all,1034755
+region,Qassim,2010,both,non_saudi,340192
+region,Qassim,2010,both,saudi,694563
+region,Qassim,2010,female,all,418810
+region,Qassim,2010,female,non_saudi,71249
+region,Qassim,2010,female,saudi,347561
+region,Qassim,2010,male,all,615945
+region,Qassim,2010,male,non_saudi,268943
+region,Qassim,2010,male,saudi,347002
+region,Qassim,2011,both,all,1075381
+region,Qassim,2011,both,non_saudi,366388
+region,Qassim,2011,both,saudi,708993
+region,Qassim,2011,female,all,428184
+region,Qassim,2011,female,non_saudi,73064
+region,Qassim,2011,female,saudi,355120
+region,Qassim,2011,male,all,647197
+region,Qassim,2011,male,non_saudi,293324
+region,Qassim,2011,male,saudi,353873
+region,Qassim,2012,both,all,1114675
+region,Qassim,2012,both,non_saudi,389063
+region,Qassim,2012,both,saudi,725612
+region,Qassim,2012,female,all,438088
+region,Qassim,2012,female,non_saudi,74544
+region,Qassim,2012,female,saudi,363544
+region,Qassim,2012,male,all,676587
+region,Qassim,2012,male,non_saudi,314519
+region,Qassim,2012,male,saudi,362068
+region,Qassim,2013,both,all,1166736
+region,Qassim,2013,both,non_saudi,421864
+region,Qassim,2013,both,saudi,744872
+region,Qassim,2013,female,all,451616
+region,Qassim,2013,female,non_saudi,78423
+region,Qassim,2013,female,saudi,373193
+region,Qassim,2013,male,all,715120
+region,Qassim,2013,male,non_saudi,343441
+region,Qassim,2013,male,saudi,371679
+region,Qassim,2014,both,all,1192307
+region,Qassim,2014,both,non_saudi,425190
+region,Qassim,2014,both,saudi,767117
+region,Qassim,2014,female,all,464014
+region,Qassim,2014,female,non_saudi,79708
+region,Qassim,2014,female,saudi,384306
+region,Qassim,2014,male,all,728293
+region,Qassim,2014,male,non_saudi,345482
+region,Qassim,2014,male,saudi,382811
+region,Qassim,2015,both,all,1246088
+region,Qassim,2015,both,non_saudi,457868
+region,Qassim,2015,both,saudi,788220
+region,Qassim,2015,female,all,476919
+region,Qassim,2015,female,non_saudi,81928
+region,Qassim,2015,female,saudi,394991
+region,Qassim,2015,male,all,769169
+region,Qassim,2015,male,non_saudi,375940
+region,Qassim,2015,male,saudi,393229
+region,Qassim,2016,both,all,1285600
+region,Qassim,2016,both,non_saudi,478547
+region,Qassim,2016,both,saudi,807053
+region,Qassim,2016,female,all,488420
+region,Qassim,2016,female,non_saudi,83675
+region,Qassim,2016,female,saudi,404745
+region,Qassim,2016,male,all,797180
+region,Qassim,2016,male,non_saudi,394872
+region,Qassim,2016,male,saudi,402308
+region,Qassim,2017,both,all,1285836
+region,Qassim,2017,both,non_saudi,462170
+region,Qassim,2017,both,saudi,823666
+region,Qassim,2017,female,all,497660
+region,Qassim,2017,female,non_saudi,84205
+region,Qassim,2017,female,saudi,413455
+region,Qassim,2017,male,all,788176
+region,Qassim,2017,male,non_saudi,377965
+region,Qassim,2017,male,saudi,410211
+region,Qassim,2018,both,all,1261835
+region,Qassim,2018,both,non_saudi,419294
+region,Qassim,2018,both,saudi,842541
+region,Qassim,2018,female,all,501404
+region,Qassim,2018,female,non_saudi,78408
+region,Qassim,2018,female,saudi,422996
+region,Qassim,2018,male,all,760431
+region,Qassim,2018,male,non_saudi,340886
+region,Qassim,2018,male,saudi,419545
+region,Qassim,2019,both,all,1260269
+region,Qassim,2019,both,non_saudi,397004
+region,Qassim,2019,both,saudi,863265
+region,Qassim,2019,female,all,509008
+region,Qassim,2019,female,non_saudi,75593
+region,Qassim,2019,female,saudi,433415
+region,Qassim,2019,male,all,751261
+region,Qassim,2019,male,non_saudi,321411
+region,Qassim,2019,male,saudi,429850
+region,Qassim,2020,both,all,1310168
+region,Qassim,2020,both,non_saudi,423833
+region,Qassim,2020,both,saudi,886335
+region,Qassim,2020,female,all,528447
+region,Qassim,2020,female,non_saudi,83533
+region,Qassim,2020,female,saudi,444914
+region,Qassim,2020,male,all,781721
+region,Qassim,2020,male,non_saudi,340300
+region,Qassim,2020,male,saudi,441421
+region,Qassim,2021,both,all,1289032
+region,Qassim,2021,both,non_saudi,382850
+region,Qassim,2021,both,saudi,906182
+region,Qassim,2021,female,all,531890
+region,Qassim,2021,female,non_saudi,76769
+region,Qassim,2021,female,saudi,455121
+region,Qassim,2021,male,all,757142
+region,Qassim,2021,male,non_saudi,306081
+region,Qassim,2021,male,saudi,451061
+region,Qassim,2022,both,all,1336179
+region,Qassim,2022,both,non_saudi,409689
+region,Qassim,2022,both,saudi,926490
+region,Qassim,2022,female,all,543952
+region,Qassim,2022,female,non_saudi,78494
+region,Qassim,2022,female,saudi,465458
+region,Qassim,2022,male,all,792227
+region,Qassim,2022,male,non_saudi,331195
+region,Qassim,2022,male,saudi,461032
+region,Riyadh,2010,both,all,6224033
+region,Riyadh,2010,both,non_saudi,2918903
+region,Riyadh,2010,both,saudi,3305130
+region,Riyadh,2010,female,all,2431942
+region,Riyadh,2010,female,non_saudi,796782
+region,Riyadh,2010,female,saudi,1635160
+region,Riyadh,2010,male,all,3792091
+region,Riyadh,2010,male,non_saudi,2122121
+region,Riyadh,2010,male,saudi,1669970
+region,Riyadh,2011,both,all,6551735
+region,Riyadh,2011,both,non_saudi,3175586
+region,Riyadh,2011,both,saudi,3376149
+region,Riyadh,2011,female,all,2498573
+region,Riyadh,2011,female,non_saudi,827255
+region,Riyadh,2011,female,saudi,1671318
+region,Riyadh,2011,male,all,4053162
+region,Riyadh,2011,male,non_saudi,2348331
+region,Riyadh,2011,male,saudi,1704831
+region,Riyadh,2012,both,all,6867853
+region,Riyadh,2012,both,non_saudi,3409614
+region,Riyadh,2012,both,saudi,3458239
+region,Riyadh,2012,female,all,2566382
+region,Riyadh,2012,female,non_saudi,854406
+region,Riyadh,2012,female,saudi,1711976
+region,Riyadh,2012,male,all,4301471
+region,Riyadh,2012,male,non_saudi,2555208
+region,Riyadh,2012,male,saudi,1746263
+region,Riyadh,2013,both,all,7294753
+region,Riyadh,2013,both,non_saudi,3741661
+region,Riyadh,2013,both,saudi,3553092
+region,Riyadh,2013,female,all,2668296
+region,Riyadh,2013,female,non_saudi,909928
+region,Riyadh,2013,female,saudi,1758368
+region,Riyadh,2013,male,all,4626457
+region,Riyadh,2013,male,non_saudi,2831733
+region,Riyadh,2013,male,saudi,1794724
+region,Riyadh,2014,both,all,7489799
+region,Riyadh,2014,both,non_saudi,3827446
+region,Riyadh,2014,both,saudi,3662353
+region,Riyadh,2014,female,all,2747551
+region,Riyadh,2014,female,non_saudi,936085
+region,Riyadh,2014,female,saudi,1811466
+region,Riyadh,2014,male,all,4742248
+region,Riyadh,2014,male,non_saudi,2891361
+region,Riyadh,2014,male,saudi,1850887
+region,Riyadh,2015,both,all,7933711
+region,Riyadh,2015,both,non_saudi,4167823
+region,Riyadh,2015,both,saudi,3765888
+region,Riyadh,2015,female,all,2836500
+region,Riyadh,2015,female,non_saudi,973777
+region,Riyadh,2015,female,saudi,1862723
+region,Riyadh,2015,male,all,5097211
+region,Riyadh,2015,male,non_saudi,3194046
+region,Riyadh,2015,male,saudi,1903165
+region,Riyadh,2016,both,all,8271126
+region,Riyadh,2016,both,non_saudi,4412776
+region,Riyadh,2016,both,saudi,3858350
+region,Riyadh,2016,female,all,2915852
+region,Riyadh,2016,female,non_saudi,1006495
+region,Riyadh,2016,female,saudi,1909357
+region,Riyadh,2016,male,all,5355274
+region,Riyadh,2016,male,non_saudi,3406281
+region,Riyadh,2016,male,saudi,1948993
+region,Riyadh,2017,both,all,8275538
+region,Riyadh,2017,both,non_saudi,4335807
+region,Riyadh,2017,both,saudi,3939731
+region,Riyadh,2017,female,all,2975979
+region,Riyadh,2017,female,non_saudi,1024901
+region,Riyadh,2017,female,saudi,1951078
+region,Riyadh,2017,male,all,5299559
+region,Riyadh,2017,male,non_saudi,3310906
+region,Riyadh,2017,male,saudi,1988653
+region,Riyadh,2018,both,all,8030674
+region,Riyadh,2018,both,non_saudi,3998452
+region,Riyadh,2018,both,saudi,4032222
+region,Riyadh,2018,female,all,2962360
+region,Riyadh,2018,female,non_saudi,965668
+region,Riyadh,2018,female,saudi,1996692
+region,Riyadh,2018,male,all,5068314
+region,Riyadh,2018,male,non_saudi,3032784
+region,Riyadh,2018,male,saudi,2035530
+region,Riyadh,2019,both,all,7979262
+region,Riyadh,2019,both,non_saudi,3846530
+region,Riyadh,2019,both,saudi,4132732
+region,Riyadh,2019,female,all,2987880
+region,Riyadh,2019,female,non_saudi,941810
+region,Riyadh,2019,female,saudi,2046070
+region,Riyadh,2019,male,all,4991382
+region,Riyadh,2019,male,non_saudi,2904720
+region,Riyadh,2019,male,saudi,2086662
+region,Riyadh,2020,both,all,8422408
+region,Riyadh,2020,both,non_saudi,4177290
+region,Riyadh,2020,both,saudi,4245118
+region,Riyadh,2020,female,all,3153507
+region,Riyadh,2020,female,non_saudi,1052826
+region,Riyadh,2020,female,saudi,2100681
+region,Riyadh,2020,male,all,5268901
+region,Riyadh,2020,male,non_saudi,3124464
+region,Riyadh,2020,male,saudi,2144437
+region,Riyadh,2021,both,all,8175378
+region,Riyadh,2021,both,non_saudi,3834296
+region,Riyadh,2021,both,saudi,4341082
+region,Riyadh,2021,female,all,3127492
+region,Riyadh,2021,female,non_saudi,978731
+region,Riyadh,2021,female,saudi,2148761
+region,Riyadh,2021,male,all,5047886
+region,Riyadh,2021,male,non_saudi,2855565
+region,Riyadh,2021,male,saudi,2192321
+region,Riyadh,2022,both,all,8591748
+region,Riyadh,2022,both,non_saudi,4152538
+region,Riyadh,2022,both,saudi,4439210
+region,Riyadh,2022,female,all,3209408
+region,Riyadh,2022,female,non_saudi,1012243
+region,Riyadh,2022,female,saudi,2197165
+region,Riyadh,2022,male,all,5382340
+region,Riyadh,2022,male,non_saudi,3140295
+region,Riyadh,2022,male,saudi,2242045
+region,Tabuk,2010,both,all,638270
+region,Tabuk,2010,both,non_saudi,154426
+region,Tabuk,2010,both,saudi,483844
+region,Tabuk,2010,female,all,274459
+region,Tabuk,2010,female,non_saudi,34667
+region,Tabuk,2010,female,saudi,239792
+region,Tabuk,2010,male,all,363811
+region,Tabuk,2010,male,non_saudi,119759
+region,Tabuk,2010,male,saudi,244052
+region,Tabuk,2011,both,all,663804
+region,Tabuk,2011,both,non_saudi,170236
+region,Tabuk,2011,both,saudi,493568
+region,Tabuk,2011,female,all,280593
+region,Tabuk,2011,female,non_saudi,35867
+region,Tabuk,2011,female,saudi,244726
+region,Tabuk,2011,male,all,383211
+region,Tabuk,2011,male,non_saudi,134369
+region,Tabuk,2011,male,saudi,248842
+region,Tabuk,2012,both,all,689921
+region,Tabuk,2012,both,non_saudi,185141
+region,Tabuk,2012,both,saudi,504780
+region,Tabuk,2012,female,all,287207
+region,Tabuk,2012,female,non_saudi,36931
+region,Tabuk,2012,female,saudi,250276
+region,Tabuk,2012,male,all,402714
+region,Tabuk,2012,male,non_saudi,148210
+region,Tabuk,2012,male,saudi,254504
+region,Tabuk,2013,both,all,723408
+region,Tabuk,2013,both,non_saudi,205650
+region,Tabuk,2013,both,saudi,517758
+region,Tabuk,2013,female,all,295829
+region,Tabuk,2013,female,non_saudi,39200
+region,Tabuk,2013,female,saudi,256629
+region,Tabuk,2013,male,all,427579
+region,Tabuk,2013,male,non_saudi,166450
+region,Tabuk,2013,male,saudi,261129
+region,Tabuk,2014,both,all,745148
+region,Tabuk,2014,both,non_saudi,212395
+region,Tabuk,2014,both,saudi,532753
+region,Tabuk,2014,female,all,304143
+region,Tabuk,2014,female,non_saudi,40199
+region,Tabuk,2014,female,saudi,263944
+region,Tabuk,2014,male,all,441005
+region,Tabuk,2014,male,non_saudi,172196
+region,Tabuk,2014,male,saudi,268809
+region,Tabuk,2015,both,all,781281
+region,Tabuk,2015,both,non_saudi,234367
+region,Tabuk,2015,both,saudi,546914
+region,Tabuk,2015,female,all,312672
+region,Tabuk,2015,female,non_saudi,41697
+region,Tabuk,2015,female,saudi,270975
+region,Tabuk,2015,male,all,468609
+region,Tabuk,2015,male,non_saudi,192670
+region,Tabuk,2015,male,saudi,275939
+region,Tabuk,2016,both,all,810586
+region,Tabuk,2016,both,non_saudi,251048
+region,Tabuk,2016,both,saudi,559538
+region,Tabuk,2016,female,all,320306
+region,Tabuk,2016,female,non_saudi,42964
+region,Tabuk,2016,female,saudi,277342
+region,Tabuk,2016,male,all,490280
+region,Tabuk,2016,male,non_saudi,208084
+region,Tabuk,2016,male,saudi,282196
+region,Tabuk,2017,both,all,818980
+region,Tabuk,2017,both,non_saudi,248389
+region,Tabuk,2017,both,saudi,570591
+region,Tabuk,2017,female,all,326620
+region,Tabuk,2017,female,non_saudi,43610
+region,Tabuk,2017,female,saudi,283010
+region,Tabuk,2017,male,all,492360
+region,Tabuk,2017,male,non_saudi,204779
+region,Tabuk,2017,male,saudi,287581
+region,Tabuk,2018,both,all,813992
+region,Tabuk,2018,both,non_saudi,230847
+region,Tabuk,2018,both,saudi,583145
+region,Tabuk,2018,female,all,330172
+region,Tabuk,2018,female,non_saudi,40972
+region,Tabuk,2018,female,saudi,289200
+region,Tabuk,2018,male,all,483820
+region,Tabuk,2018,male,non_saudi,189875
+region,Tabuk,2018,male,saudi,293945
+region,Tabuk,2019,both,all,820568
+region,Tabuk,2019,both,non_saudi,223874
+region,Tabuk,2019,both,saudi,596694
+region,Tabuk,2019,female,all,335682
+region,Tabuk,2019,female,non_saudi,39840
+region,Tabuk,2019,female,saudi,295842
+region,Tabuk,2019,male,all,484886
+region,Tabuk,2019,male,non_saudi,184034
+region,Tabuk,2019,male,saudi,300852
+region,Tabuk,2020,both,all,856497
+region,Tabuk,2020,both,non_saudi,244712
+region,Tabuk,2020,both,saudi,611785
+region,Tabuk,2020,female,all,347556
+region,Tabuk,2020,female,non_saudi,44416
+region,Tabuk,2020,female,saudi,303140
+region,Tabuk,2020,male,all,508941
+region,Tabuk,2020,male,non_saudi,200296
+region,Tabuk,2020,male,saudi,308645
+region,Tabuk,2021,both,all,850859
+region,Tabuk,2021,both,non_saudi,226348
+region,Tabuk,2021,both,saudi,624511
+region,Tabuk,2021,female,all,350629
+region,Tabuk,2021,female,non_saudi,41163
+region,Tabuk,2021,female,saudi,309466
+region,Tabuk,2021,male,all,500230
+region,Tabuk,2021,male,non_saudi,185185
+region,Tabuk,2021,male,saudi,315045
+region,Tabuk,2022,both,all,886036
+region,Tabuk,2022,both,non_saudi,248435
+region,Tabuk,2022,both,saudi,637601
+region,Tabuk,2022,female,all,358355
+region,Tabuk,2022,female,non_saudi,42458
+region,Tabuk,2022,female,saudi,315897
+region,Tabuk,2022,male,all,527681
+region,Tabuk,2022,male,non_saudi,205977
+region,Tabuk,2022,male,saudi,321704

@@ -634,6 +634,189 @@ function day18(D, {Plot}, width) {
   });
 }
 
+// ---- Day 19 · Evolution: maternal mortality --------------------------------
+function maternal(D) {
+  const rows = D.mmr.filter(d => d.source === "world_bank" && d.sex === "both" && D.site.gcc.includes(d.iso3) && d.year >= 2000);
+  const sau = rows.filter(d => d.iso3 === "SAU").sort((a, b) => a.year - b.year);
+  const peak = sau.filter(d => d.year >= 2019).reduce((a, b) => (b.value > a.value ? b : a));
+  return {rows, sau, first: sau[0], last: sau.at(-1), peak};
+}
+function day19(D, {Plot, d3}, width) {
+  const {rows, sau} = maternal(D);
+  const others = rows.filter(d => d.iso3 !== "SAU");
+  const ends = latestBy(rows).map(d => ({...d, name: short(d.country)}));
+  const y = d3.scaleLinear([0, d3.max(rows, d => d.value) * 1.08], [300, 20]);
+  const lab = spread(ends, y, 14);
+  return Plot.plot({
+    width, height: 340, marginLeft: 40, marginRight: 120, marginTop: 20, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", ticks: 6}, y: {label: "↑ Maternal deaths per 100,000 live births", grid: true, domain: y.domain()},
+    marks: [
+      Plot.areaY(sau.filter(d => d.year >= 2019 && d.year <= 2022), {x: "year", y1: 0, y2: d => y.domain()[1], fill: SAND_LIGHT}),
+      Plot.text([2020.5], {x: d => d, y: y.domain()[1], text: () => "COVID-19", dy: 10, fill: SAND_DEEP, fontSize: 10.5}),
+      Plot.line(others, {x: "year", y: "value", z: "iso3", stroke: GREY, strokeWidth: 1.25}),
+      Plot.line(sau, {x: "year", y: "value", stroke: GREEN, strokeWidth: 3}),
+      Plot.text(lab, {x: "year", y: "ly", text: d => `${fmt(d.value, 0)} ${d.name}`, dx: 8, textAnchor: "start", fill: d => (d.iso3 === "SAU" ? GREEN : MUTED), fontWeight: d => (d.iso3 === "SAU" ? 700 : 500)}),
+      Plot.tip(rows, Plot.pointer({x: "year", y: "value", title: d => `${short(d.country)}, ${d.year}\n${fmt(d.value, 0)} per 100,000 live births`})),
+    ],
+  });
+}
+
+// ---- Day 20 · Global change: the life expectancy lead ------------------------
+function leGap(D) {
+  const g = iso => D.le.filter(d => d.source === "world_bank" && d.sex === "both" && d.iso3 === iso);
+  const s = g("SAU"), w = g("WLD");
+  const rows = s.map(d => ({year: d.year, sau: d.value, wld: w.find(x => x.year === d.year)?.value})).filter(d => d.wld != null && d.year >= 2000)
+    .map(d => ({...d, gap: d.sau - d.wld})).sort((a, b) => a.year - b.year);
+  return {rows, first: rows[0], last: rows.at(-1)};
+}
+function day20(D, {Plot}, width) {
+  const {rows} = leGap(D);
+  return Plot.plot({
+    width, height: 320, marginLeft: 40, marginTop: 24, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", padding: 0.2, ticks: 6, interval: 1}, y: {label: "↑ Years ahead of the world average", grid: true, nice: true},
+    marks: [
+      Plot.barY(rows, {x: "year", y: "gap", fill: d => (d.year === rows.at(-1).year || d.year === rows[0].year ? GREEN : "#9fc9b8"), rx: 1.5}),
+      Plot.text([rows[0], rows.at(-1)], {x: "year", y: "gap", text: d => `+${fmt(d.gap, 1)}`, dy: -8, fill: GREEN, fontWeight: 700}),
+      Plot.ruleY([0]),
+      Plot.tip(rows, Plot.pointerX({x: "year", y: "gap", title: d => `${d.year}\nSaudi Arabia ${fmt(d.sau, 1)} · world ${fmt(d.wld, 1)}\nGap ${fmt(d.gap, 1)} years`})),
+    ],
+  });
+}
+
+// ---- Day 21 · Historical: forty years of deaths (IHME GBD) -------------------
+function gbdDeaths(D) {
+  const rows = D.gbd.filter(d => d.measure === "deaths" && d.metric === "rate" && d.age === "age_standardized" && d.cause === "All causes" && d.sex === "both").sort((a, b) => a.year - b.year);
+  return {rows, first: rows[0], last: rows.at(-1), y2019: rows.find(d => d.year === 2019), y2020: rows.find(d => d.year === 2020)};
+}
+function day21(D, {Plot}, width) {
+  const {rows, y2020} = gbdDeaths(D);
+  return Plot.plot({
+    width, height: 340, marginLeft: 44, marginTop: 24, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", ticks: 8}, y: {label: "↑ Deaths per 100,000 people (age-standardised)", grid: true, zero: true},
+    marks: [
+      Plot.areaY(rows, {x: "year", y1: "lower", y2: "upper", fill: GREEN, fillOpacity: 0.14}),
+      Plot.line(rows, {x: "year", y: "value", stroke: GREEN, strokeWidth: 2.5}),
+      y2020 ? Plot.dot([y2020], {x: "year", y: "value", r: 5, fill: "#c2701c", stroke: "white"}) : null,
+      y2020 ? Plot.text([y2020], {x: "year", y: "value", text: () => "2020: COVID-19", dy: -12, textAnchor: "end", fill: "#c2701c", fontWeight: 600}) : null,
+      Plot.ruleY([0]),
+      Plot.tip(rows, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}\n${fmt(d.value, 0)} per 100,000 (${fmt(d.lower, 0)}–${fmt(d.upper, 0)})`})),
+    ],
+  });
+}
+
+// ---- Day 22 · New tool: regional small multiples in raw D3 -------------------
+function phcPerPerson(D) {
+  const pop = D.pop.filter(d => String(d.approx).toLowerCase() !== "true"), v = D.odp.filter(d => d.indicator_id === "phc_visits" && d.geography_level === "region");
+  const rows = v.map(d => { const p = pop.find(x => x.region_en === d.region_en && x.year === d.year); return p ? {region: d.region_en, year: d.year, per: d.value / p.population} : null; }).filter(Boolean);
+  const years = [...new Set(rows.map(d => d.year))].sort();
+  const regions = [...new Set(rows.map(d => d.region))].map(r => {
+    const s = rows.filter(d => d.region === r).sort((a, b) => a.year - b.year);
+    return {region: r, s, first: s[0], last: s.at(-1)};
+  }).sort((a, b) => b.last.per - a.last.per);
+  return {years, regions};
+}
+function day22(D, {d3}, width) {
+  const {years, regions} = phcPerPerson(D);
+  const cols = width >= 760 ? 5 : width >= 480 ? 3 : 2, gap = 14, cw = Math.floor((width - gap * (cols - 1)) / cols), ch = 92;
+  const rowsN = Math.ceil(regions.length / cols), H = rowsN * (ch + 26);
+  const x = d3.scaleLinear(d3.extent(years), [6, cw - 34]);
+  const y = d3.scaleLinear([0, d3.max(regions, r => d3.max(r.s, d => d.per)) * 1.1], [ch - 4, 6]);
+  const svg = d3.create("svg").attr("width", width).attr("height", H).attr("viewBox", [0, 0, width, H]).attr("role", "img")
+    .style("font", "11px 'IBM Plex Sans', sans-serif").style("max-width", "100%").style("height", "auto");
+  const line = d3.line().x(d => x(d.year)).y(d => y(d.per));
+  regions.forEach((r, i) => {
+    const g = svg.append("g").attr("transform", `translate(${(i % cols) * (cw + gap)},${Math.floor(i / cols) * (ch + 26)})`);
+    g.append("text").attr("y", 11).attr("font-weight", 600).attr("fill", INK).text(r.region);
+    const p = g.append("g").attr("transform", "translate(0,16)");
+    p.append("rect").attr("width", cw).attr("height", ch).attr("fill", "#fff").attr("stroke", "#e6dfcf").attr("rx", 6);
+    p.append("line").attr("x1", 4).attr("x2", cw - 4).attr("y1", y(2)).attr("y2", y(2)).attr("stroke", "#eee6d4");
+    p.append("path").attr("d", line(r.s)).attr("fill", "none").attr("stroke", r.last.per >= r.first.per ? GREEN : "#c2701c").attr("stroke-width", 2);
+    p.append("circle").attr("cx", x(r.last.year)).attr("cy", y(r.last.per)).attr("r", 3).attr("fill", r.last.per >= r.first.per ? GREEN : "#c2701c");
+    p.append("text").attr("x", x(r.last.year) + 6).attr("y", y(r.last.per)).attr("dy", "0.35em").attr("font-weight", 700).attr("fill", INK).text(fmt(r.last.per, 1));
+    p.append("title").text(r.s.map(d => `${d.year}: ${fmt(d.per, 2)} visits per resident`).join("\n"));
+  });
+  return svg.node();
+}
+
+// ---- Day 23 · Seasons: Hajj moves through the solar year ---------------------
+// Tabular Islamic calendar (accurate to a day or two against the Umm al-Qura calendar).
+function hijriToDate(y, m, d) {
+  const jd = d + Math.ceil(29.5 * (m - 1)) + (y - 1) * 354 + Math.floor((3 + 11 * y) / 30) + 1948439.5 - 1;
+  return new Date((jd - 2440587.5) * 86400000);
+}
+function hajjDates(from = 1990, to = 2060) {
+  const out = [];
+  for (let h = 1405; h <= 1490; h++) {
+    const dt = hijriToDate(h, 12, 9);
+    const yr = dt.getUTCFullYear();
+    if (yr < from || yr > to) continue;
+    const doy = Math.floor((dt - Date.UTC(yr, 0, 1)) / 86400000);
+    out.push({year: yr, doy, date: dt, month: dt.getUTCMonth()});
+  }
+  return out;
+}
+function day23(D, {Plot}, width) {
+  const pts = hajjDates();
+  const now = new Date().getUTCFullYear();
+  const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const mStart = months.map((m, i) => ({m, doy: Math.floor((Date.UTC(2001, i, 1) - Date.UTC(2001, 0, 1)) / 86400000)}));
+  return Plot.plot({
+    width, height: 380, marginLeft: 40, marginRight: 14, marginTop: 20, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", ticks: 8, domain: [1990, 2060]},
+    y: {domain: [0, 365], reverse: true, ticks: mStart.map(d => d.doy), tickFormat: d => mStart.find(m => m.doy === d)?.m, label: null},
+    marks: [
+      Plot.rectY([{y1: 152, y2: 244}], {x1: 1990, x2: 2060, y1: "y1", y2: "y2", fill: "#f6e2c7"}),
+      Plot.text([{y: 152}], {x: 2059, y: "y", text: () => "Summer (Jun–Aug)", textAnchor: "end", dy: 10, fill: "#c2701c", fontWeight: 600}),
+      Plot.ruleX([now], {stroke: INK, strokeDasharray: "3 3"}),
+      Plot.text([now], {x: d => d, y: 0, text: () => "Today", dy: -8, fill: INK}),
+      Plot.dot(pts, {x: "year", y: "doy", r: 3.5, fill: d => (d.year <= now ? GREEN : "white"), stroke: GREEN}),
+      Plot.tip(pts, Plot.pointer({x: "year", y: "doy", title: d => `Hajj ${d.year}: about ${d.date.toLocaleDateString("en-GB", {day: "numeric", month: "long", timeZone: "UTC"})}`})),
+    ],
+  });
+}
+function hajjSeasonFacts() {
+  const now = new Date().getUTCFullYear();
+  const pts = hajjDates(now, 2075);
+  const summer = d => d.month >= 5 && d.month <= 7;
+  const lastSummer = hajjDates(1990, now).filter(summer).at(-1);
+  const nextSummer = pts.find(d => d.year > now && summer(d) && !summer(pts.find(p => p.year === d.year - 1) ?? {month: -1}));
+  return {lastSummer, nextSummer};
+}
+
+// ---- Day 24 · Partner: GASTAT: who lives in each region ----------------------
+function census(D) {
+  const year = 2022;
+  const rows = D.gastat.filter(d => d.year === year && d.geography_level === "region" && d.sex !== "both" && d.nationality !== "all");
+  const regions = [...new Set(rows.map(d => d.region_en))].map(r => {
+    const g = (sex, nat) => rows.find(d => d.region_en === r && d.sex === sex && d.nationality === nat)?.population ?? 0;
+    return {region: r, ms: g("male", "saudi"), mn: g("male", "non_saudi"), fs: g("female", "saudi"), fn: g("female", "non_saudi")};
+  }).map(d => ({...d, total: d.ms + d.mn + d.fs + d.fn})).sort((a, b) => b.total - a.total);
+  const nat = D.gastat.filter(d => d.year === year && d.geography_level === "national");
+  const n = (sex, nat_) => nat.find(d => d.sex === sex && d.nationality === nat_)?.population;
+  return {year, regions, nonSaudiMale: n("male", "non_saudi") / n("both", "non_saudi"), saudiMale: n("male", "saudi") / n("both", "saudi"), nonSaudiShare: n("both", "non_saudi") / n("both", "all")};
+}
+function day24(D, {Plot}, width) {
+  const {regions} = census(D);
+  const bars = regions.flatMap(d => [
+    {region: d.region, x1: -d.ms, x2: 0, fill: GREEN, label: "Saudi men", v: d.ms},
+    {region: d.region, x1: -d.ms - d.mn, x2: -d.ms, fill: SAND, label: "Non-Saudi men", v: d.mn},
+    {region: d.region, x1: 0, x2: d.fs, fill: GREEN, label: "Saudi women", v: d.fs},
+    {region: d.region, x1: d.fs, x2: d.fs + d.fn, fill: SAND, label: "Non-Saudi women", v: d.fn},
+  ]);
+  const narrow = width < 520;
+  return Plot.plot({
+    width, height: regions.length * 26 + 60, marginLeft: narrow ? 96 : 116, marginRight: 14, marginTop: 40, style: {fontSize: "11.5px"},
+    x: {axis: "top", tickFormat: d => `${fmt(Math.abs(d) / 1e6, 1)}M`, grid: true, ticks: narrow ? 4 : 8, label: "← Men · Women →", labelAnchor: "center",
+      domain: (m => [-m, m])(Math.max(...regions.map(d => Math.max(d.ms + d.mn, d.fs + d.fn))) * 1.02)},
+    y: {domain: regions.map(d => d.region), label: null, tickSize: 0, padding: 0.18},
+    marks: [
+      Plot.barX(bars, {y: "region", x1: "x1", x2: "x2", fill: "fill"}),
+      Plot.ruleX([0], {stroke: "white", strokeWidth: 2}),
+      Plot.tip(bars, Plot.pointer({y: "region", x: d => (d.x1 + d.x2) / 2, title: d => `${d.region}\n${d.label}: ${fmt(d.v)}`})),
+    ],
+  });
+}
+
 // ---- The built days ----------------------------------------------------------
 export const DAYS = {
   1: {
@@ -849,6 +1032,73 @@ export const DAYS = {
     method: "Live births and caesarean live births by sector and region from the Ministry of Health Statistical Yearbook, via the Saudi Open Data Platform. Some regions have no private maternity data.",
     source: "Ministry of Health, via the Saudi Open Data Platform",
     draw: day18,
+  },
+  19: {
+    headline: D => {
+      const {first, last, peak} = maternal(D);
+      return `Saudi maternal deaths fell from ${fmt(first.value, 0)} to ${fmt(last.value, 0)} per 100,000 births since ${first.year}, after a pandemic rise to ${fmt(peak.value, 0)} in ${peak.year}`;
+    },
+    sub: D => `Maternal mortality ratio, GCC countries, ${maternal(D).first.year}–${maternal(D).last.year}. The world average is far off this scale, at about 200.`,
+    note: "Every GCC country now sits below 20, a fraction of the world average. COVID-19 left a sharp, short spike: Kuwait and Oman jumped to about 75 in 2021 before falling back, and the Saudi rise was much smaller.",
+    method: "UN Maternal Mortality Estimation Inter-agency Group (MMEIG) modelled estimates, via the World Bank (SH.STA.MMRT). Values are rounded to whole numbers at source.",
+    source: "World Bank / UN MMEIG",
+    draw: day19,
+  },
+  20: {
+    headline: D => {
+      const {first, last} = leGap(D);
+      return `A Saudi newborn can expect ${fmt(last.gap, 1)} more years of life than the world average, ${last.gap > first.gap ? "up" : "down"} from ${fmt(first.gap, 1)} in ${first.year}`;
+    },
+    sub: D => `Saudi life expectancy at birth minus the world average, in years, ${leGap(D).first.year}–${leGap(D).last.year}.`,
+    note: "The lead stayed between about five and six years for most of the period. It peaked in 2017, dipped sharply in 2022 and has since recovered. In the pandemic years both Saudi Arabia and the world lost ground, so the gap moved less than either level.",
+    method: "World Bank life expectancy at birth (SP.DYN.LE00.IN) for Saudi Arabia and the World aggregate, both from the UN World Population Prospects.",
+    source: "World Bank / UN World Population Prospects",
+    draw: day20,
+  },
+  21: {
+    headline: D => {
+      const {first, last, y2019, y2020} = gbdDeaths(D);
+      return `Saudi Arabia's age-standardised death rate fell ${pct(1 - last.value / first.value)} between ${first.year} and ${last.year}${y2020 && y2019 ? `, despite a ${pct(y2020.value / y2019.value - 1)} spike in 2020` : ""}`;
+    },
+    sub: D => `Deaths per 100,000 people, all causes, age-standardised, ${gbdDeaths(D).first.year}–${gbdDeaths(D).last.year}. The band is the 95% uncertainty interval.`,
+    note: "Age-standardising removes the effect of Saudi Arabia's young population, so the line shows the real change in the risk of dying. The 2020 spike is COVID-19; by 2023 the rate was back to its 2019 level.",
+    method: "IHME Global Burden of Disease 2023, all causes, both sexes, age-standardised death rate. Used under IHME's non-commercial licence.",
+    source: "IHME Global Burden of Disease 2023",
+    draw: day21,
+  },
+  22: {
+    headline: D => {
+      const {regions} = phcPerPerson(D), top = regions[0], low = regions.at(-1);
+      return `${top.region} residents average ${fmt(top.last.per, 1)} visits a year to Ministry of Health primary care; in ${low.region} it is ${fmt(low.last.per, 1)}`;
+    },
+    sub: D => `Ministry of Health primary care visits per resident by region, ${phcPerPerson(D).years[0]}–${d3max(phcPerPerson(D).years)}. Green lines rose, orange fell. Drawn by hand in D3 rather than Observable Plot.`,
+    note: "Each panel uses the same scale, so regions can be compared directly. Rates tend to be highest in smaller regions, where Ministry of Health centres are the main source of care and private clinics are few.",
+    method: "MOH primary care visits divided by GASTAT's census-consistent population for the same region and year. Only years with a GASTAT regional count are shown. The faint line marks two visits per person.",
+    source: "Ministry of Health and GASTAT, via the Saudi Open Data Platform",
+    draw: day22,
+  },
+  23: {
+    headline: () => {
+      const {lastSummer, nextSummer} = hajjSeasonFacts();
+      return `Hajj fell in summer as recently as ${lastSummer.year}. It moves about 11 days earlier every year, so it will not reach summer again until ${nextSummer?.year ?? "the 2050s"}`;
+    },
+    sub: () => "Approximate date of the Day of Arafah (9 Dhu al-Hijjah) each year, 1990–2060. Filled dots are past seasons; the shaded band is June to August.",
+    note: "The Islamic year is about 354 days, so Hajj walks backwards through the solar calendar and completes a full lap every 33 years. The heat illness surge on day 10 came in the last summer Hajj seasons; the next decade of Hajj falls in spring and winter.",
+    method: "Dates from the tabular Islamic calendar, which can differ by a day or two from the Umm al-Qura calendar and moon sighting. Computed in the page, not taken from a dataset.",
+    source: "Computed by Mu'ashir from the Islamic calendar",
+    draw: day23,
+  },
+  24: {
+    headline: D => {
+      const c = census(D);
+      return `${pct(c.nonSaudiMale)} of non-Saudis counted in the ${c.year} census were men, against ${pct(c.saudiMale)} of Saudis`;
+    },
+    sub: D => `Population by region, sex and nationality, Census ${census(D).year}. Men to the left, women to the right.`,
+    legend: [["Saudi", GREEN], ["Non-Saudi", SAND]],
+    note: "Saudi men and women are almost equal in number in every region. The imbalance is all in the non-Saudi population, most of whom are working-age men, and it is largest in Riyadh, Makkah and the Eastern Province.",
+    method: "GASTAT Census 2022 counts by region, sex and nationality, published on the Saudi Open Data Platform. A population pyramid by age is not yet available at this level, so the chart compares sex and nationality instead.",
+    source: "GASTAT, via the Saudi Open Data Platform",
+    draw: day24,
   },
 };
 
