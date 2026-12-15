@@ -145,6 +145,12 @@ def build(data_dir: Path, out: Path, api: Path | None = None, base_url="https://
             h = headline(df, ind, spec, c, gcc)
             if h:
                 site["headlines"][c][ind] = h
+    g20 = countries.get("g20_members", [])
+    if g20:
+        keep = [(i, m["primary"]) for i, m in site["indicators"].items()]
+        sel = pd.concat([df[(df.indicator == i) & (df.source == s)] for i, s in keep])
+        sel = sel[(sel.sex == "both") & sel.iso3.isin(g20 + ["WLD"])]
+        sel[["indicator", "iso3", "country", "year", "value"]].round({"value": 3}).to_csv(out / "g20.csv", index=False)
     meta = json.loads((data_dir / "metadata.json").read_text())
     site["built_at"] = meta["built_at"]
     (out / "site.json").write_text(json.dumps(site, ensure_ascii=False))

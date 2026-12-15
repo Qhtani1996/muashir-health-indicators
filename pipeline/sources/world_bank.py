@@ -6,7 +6,17 @@ from pipeline.http import get_json
 BASE = "https://api.worldbank.org/v2"
 
 
+BATCH = 15  # the API returns 502 when asked for too many countries at once
+
+
 def fetch(code, iso3s, start=2000, end=2030):
+    rows = []
+    for i in range(0, len(iso3s), BATCH):
+        rows.extend(_fetch_batch(code, iso3s[i:i + BATCH], start, end))
+    return rows
+
+
+def _fetch_batch(code, iso3s, start, end):
     countries = ";".join(iso3s)
     url = f"{BASE}/country/{countries}/indicator/{code}"
     page, rows = 1, []

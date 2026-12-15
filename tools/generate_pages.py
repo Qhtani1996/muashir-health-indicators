@@ -348,17 +348,19 @@ groups.length ? html`<h2>Saudi Arabia and the world, by cause group</h2>
 {
   if (!groups.length || !hasWorld) return html``;
   const cur = grpStd.filter(d => d.year === grpLast && (d.iso3 === "SAU" || d.iso3 === "WLD"));
-  const sau = g => cur.find(d => d.cause === g && d.iso3 === "SAU"), wld = g => cur.find(d => d.cause === g && d.iso3 === "WLD");
-  const pairs = groups.map(g => ({g, s: sau(g)?.value, w: wld(g)?.value}));
   return Plot.plot({
-    width, height: 70 * groups.length + 50, marginLeft: 250, marginRight: 70,
+    width, height: 80 * groups.length + 50, marginLeft: 250, marginRight: 140,
     x: {label: "per 100,000 (age-standardised)", grid: true, nice: true, zero: true},
     y: {label: null, domain: groups, tickFormat: g => groupShort[g]},
     marks: [
-      Plot.ruleY(pairs, {y: "g", x1: "s", x2: "w", stroke: "#c9c3b5", strokeWidth: 3}),
-      Plot.ruleY(cur, {y: "cause", x1: "lower", x2: "upper", stroke: d => d.iso3 === "SAU" ? COLORS.focus : COLORS.world, strokeOpacity: 0.35, strokeWidth: 8, dy: d => d.iso3 === "SAU" ? -9 : 9}),
-      Plot.dot(cur, {y: "cause", x: "value", r: 7, fill: d => d.iso3 === "SAU" ? COLORS.focus : "#faf7f0", stroke: d => d.iso3 === "SAU" ? "#faf7f0" : COLORS.world, strokeWidth: 2, dy: d => d.iso3 === "SAU" ? -9 : 9}),
-      Plot.text(cur, {y: "cause", x: "value", text: d => `${d.iso3 === "SAU" ? "Saudi Arabia" : "Global"} ${fmt(d.value, 0)}`, dy: d => d.iso3 === "SAU" ? -24 : 26, fontSize: 11, fill: d => d.iso3 === "SAU" ? COLORS.focus : "#3b4a44", fontWeight: 600}),
+            ...[["SAU", -10, COLORS.focus], ["WLD", 10, COLORS.world]].flatMap(([c, off, col]) => {
+        const r = cur.filter(d => d.iso3 === c);
+        return [
+          Plot.ruleY(r, {y: "cause", x1: "lower", x2: "upper", stroke: col, strokeOpacity: 0.3, strokeWidth: 7, dy: off}),
+          Plot.dot(r, {y: "cause", x: "value", r: 7, dy: off, fill: c === "SAU" ? col : "#faf7f0", stroke: c === "SAU" ? "#faf7f0" : col, strokeWidth: 2}),
+          Plot.text(r, {y: "cause", x: "upper", text: d => `${c === "SAU" ? "Saudi Arabia" : "Global"} ${fmt(d.value, 0)}`, dy: off, dx: 10, textAnchor: "start", fontSize: 11, fontWeight: 600, fill: col})
+        ];
+      }),
       Plot.tip(cur, Plot.pointer({y: "cause", x: "value", title: d => `${d.country}, ${groupShort[d.cause]}\\n${fmt(d.value, 1)} per 100,000\\n95% UI ${fmt(d.lower, 1)} to ${fmt(d.upper, 1)}`}))
     ]
   });
@@ -379,7 +381,7 @@ groups.length ? html`<h2>Saudi Arabia and the world, by cause group</h2>
 ```{ojs}
 //| echo: false
 grpTrend = grpStd.filter(d => d.iso3 === "SAU" || d.iso3 === "WLD")
-groups.length && hasWorld ? html`<h3>Change since 2020</h3><p class="mu-note">Age-standardised ${measure === "deaths" ? "death" : "DALY"} rate per 100,000. Each panel has its own scale. The 2021 peak in communicable conditions reflects COVID-19, which GBD counts in this group.</p>` : html``
+groups.length && hasWorld ? html`<h3>Change since 2020</h3><p class="mu-note">Age-standardised ${measure === "deaths" ? "death" : "DALY"} rate per 100,000. Each panel has its own scale. The 2020 and 2021 peaks in communicable conditions reflect COVID-19, which GBD counts in this group.</p>` : html``
 ```
 
 ```{ojs}
@@ -408,7 +410,7 @@ ageBands = ["<1 year", "1-4 years", "5-9 years", "10-14 years", "15-19 years", "
   "35-39 years", "40-44 years", "45-49 years", "50-54 years", "55-59 years", "60-64 years", "65-69 years",
   "70-74 years", "75-79 years", "80-84 years", "85-89 years", "90-94 years", "95+ years"]
 grpNum = grp.filter(d => d.metric === "number" && ageBands.includes(d.age) && d.year === grpLast)
-viewof mixPlace = Inputs.radio(["Saudi Arabia", "Global"].filter(p => grpNum.some(d => d.country === p)), {label: "Show", value: "Saudi Arabia"})
+viewof mixPlace = !grpNum.length ? Inputs.input("Saudi Arabia") : Inputs.radio(["Saudi Arabia", "Global"].filter(p => grpNum.some(d => d.country === p)), {label: "Show", value: "Saudi Arabia"})
 groups.length && grpNum.length ? html`<h3>What drives ${measure === "deaths" ? "deaths" : "healthy years lost"} at each age, ${grpLast}</h3><p class="mu-note">Share of ${measure === "deaths" ? "deaths" : "DALYs"} in each age group by cause group. Injuries dominate from late childhood to the mid-30s; non-communicable diseases take over from middle age.</p>` : html``
 ```
 
@@ -627,6 +629,7 @@ def main():
         {"href": "index.qmd", "text": "Home"},
         {"href": "dashboard.qmd", "text": "Dashboard"},
         {"href": "insights.qmd", "text": "Insights"},
+        {"href": "g20.qmd", "text": "G20"},
         {"text": "Indicators", "menu": menu},
         {"text": "Countries", "menu": [{"href": f"countries/{c.lower()}.qmd", "text": names[c]}
                                        for c in countries["groups"]["gcc"]]},

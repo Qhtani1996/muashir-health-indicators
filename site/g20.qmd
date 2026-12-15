@@ -1,0 +1,193 @@
+---
+title: "Saudi Arabia in the G20"
+subtitle: "How the Kingdom's health compares with the world's 19 largest economies."
+---
+
+```{ojs}
+//| echo: false
+import {fmt, COLORS} from "./assets/mu.js"
+site = FileAttachment("data/site.json").json()
+g20raw = FileAttachment("data/g20.csv").csv({typed: true})
+members = site.g20
+names = new Map(g20raw.map(d => [d.iso3, d.country]))
+// Crude death rate is left out: it mostly reflects how young or old a population is, not how healthy it is
+rankable = Object.entries(site.indicators).filter(([k, m]) => m.better !== "neutral" && k !== "crude_death_rate" && g20raw.some(d => d.indicator === k))
+MIN_N = 10
+// For each indicator, the latest year with at least MIN_N G20 members reporting
+latestYear = k => {
+  const rows = g20raw.filter(d => d.indicator === k && members.includes(d.iso3));
+  const counts = d3.rollup(rows, v => v.length, d => d.year);
+  const ok = [...counts].filter(([y, n]) => n >= MIN_N).map(([y]) => y);
+  return ok.length ? d3.max(ok) : d3.max(rows, d => d.year);
+}
+board = rankable.map(([k, m]) => {
+  const y = latestYear(k);
+  const rows = g20raw.filter(d => d.indicator === k && d.year === y && members.includes(d.iso3));
+  const asc = m.better === "lower";
+  const sorted = rows.slice().sort((a, b) => asc ? a.value - b.value : b.value - a.value);
+  const n = sorted.length;
+  const pts = sorted.map((d, i) => ({...d, rank: i + 1, n, pos: n > 1 ? 1 - i / (n - 1) : 0.5, label: m.short ?? m.name}));
+  const sau = pts.find(d => d.iso3 === "SAU");
+  return {k, m, y, n, pts, sau, median: d3.median(rows, d => d.value)};
+}).filter(b => b.sau && b.n >= 5)
+  .sort((a, b) => b.sau.pos - a.sau.pos)
+fullW = width
+halfW = width >= 1200 ? Math.floor((width - 40) / 2) : width
+```
+
+```{ojs}
+//| echo: false
+{
+  const top = board.filter(b => b.sau.pos >= 2 / 3).length, bottom = board.filter(b => b.sau.pos < 1 / 3).length;
+  return html`<p class="mu-headline">Across <b>${board.length}</b> health indicators, Saudi Arabia sits in the <b>top third of the G20 on ${top}</b> and in the <b>bottom third on ${bottom}</b>. Each comparison uses the latest year that most G20 members report.</p>`;
+}
+```
+
+::: {.mu-insight}
+
+## 1. Where Saudi Arabia stands
+
+<p class="mu-note">Each row is one indicator, and each dot is a G20 country. Dots run from worst on the left to best on the right, so "better" always means further right, whether the indicator should be high (life expectancy) or low (mortality). Saudi Arabia is the large green dot. Hover any dot for the country and value.</p>
+
+```{ojs}
+//| echo: false
+{
+  const pts = board.flatMap(b => b.pts.map(p => ({...p, row: b.m.short, unit: b.m.unit, dec: b.m.decimals, year: b.y})));
+  const rows = board.map(b => b.m.short);
+  const lab = board.map(b => ({row: b.m.short, txt: `${ordinal(b.sau.rank)} of ${b.n}`, pos: b.sau.pos}));
+  return Plot.plot({
+    width: fullW, height: 34 * rows.length + 60, marginLeft: 190, marginRight: 90,
+    x: {domain: [-0.03, 1.03], ticks: [0, 0.5, 1], tickFormat: t => t === 0 ? "Worst in G20" : t === 1 ? "Best" : "Middle", label: null},
+    y: {domain: rows, label: null},
+    marks: [
+      Plot.ruleY(rows, {stroke: "#e6dfcf"}),
+      Plot.ruleX([0.5], {stroke: "#c9c3b5", strokeDasharray: "3,3"}),
+      Plot.dot(pts.filter(d => d.iso3 !== "SAU"), {x: "pos", y: "row", r: 5, fill: "#b9b3a5", fillOpacity: 0.75}),
+      Plot.dot(pts.filter(d => d.iso3 === "SAU"), {x: "pos", y: "row", r: 9, fill: COLORS.focus, stroke: "#faf7f0", strokeWidth: 2}),
+      Plot.text(lab, {x: 1.03, y: "row", text: "txt", textAnchor: "start", dx: 10, fill: COLORS.focus, fontWeight: 600, fontSize: 12}),
+      Plot.tip(pts, Plot.pointer({x: "pos", y: "row", title: d => `${d.country}\n${d.row}, ${d.year}\n${fmt(d.value, d.dec)} ${d.unit}\nRank ${d.rank} of ${d.n}`}))
+    ]
+  });
+}
+ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ({1: "st", 2: "nd", 3: "rd"})[n % 10] ?? "th")
+```
+
+:::
+
+::: {.mu-two .mu-two-even}
+::: {.mu-pane .mu-insight}
+
+## 2. The full G20 ranking
+
+```{ojs}
+//| echo: false
+viewof pick = Inputs.select(board.map(b => b.m.name), {label: "Indicator", value: board.find(b => b.k === "life_expectancy")?.m.name ?? board[0].m.name})
+sel = board.find(b => b.m.name === pick)
+html`<p class="mu-note">${sel.m.name}, ${sel.y}, ${sel.m.unit}. ${sel.m.better === "lower" ? "Lower is better" : "Higher is better"}, best at the top. The dashed line is the G20 median${g20raw.some(d => d.indicator === sel.k && d.iso3 === "WLD" && d.year === sel.y) ? "; the dark line is the world average" : ""}.</p>`
+```
+
+```{ojs}
+//| echo: false
+{
+  const d = sel.pts, w = g20raw.find(x => x.indicator === sel.k && x.iso3 === "WLD" && x.year === sel.y);
+  return Plot.plot({
+    width: halfW, height: 26 * d.length + 50, marginLeft: 120, marginRight: 60,
+    x: {label: sel.m.unit, grid: true, nice: true},
+    y: {domain: d.map(x => x.country), label: null},
+    marks: [
+      Plot.barX(d, {x: "value", y: "country", fill: x => x.iso3 === "SAU" ? COLORS.focus : "#cfc8b8", rx: 3, insetTop: 4, insetBottom: 4}),
+      Plot.text(d, {x: "value", y: "country", text: x => fmt(x.value, sel.m.decimals), dx: 5, textAnchor: "start", fontSize: 11, fill: x => x.iso3 === "SAU" ? COLORS.focus : "#3b4a44", fontWeight: x => x.iso3 === "SAU" ? 700 : 400}),
+      Plot.ruleX([sel.median], {stroke: "#8a5a1f", strokeDasharray: "4,3", strokeWidth: 1.5}),
+      w ? Plot.ruleX([w.value], {stroke: COLORS.world, strokeWidth: 1.5}) : null,
+      Plot.ruleX([0])
+    ]
+  });
+}
+```
+
+::: 
+::: {.mu-pane .mu-insight}
+
+## 3. Saudi Arabia against the G20 spread
+
+```{ojs}
+//| echo: false
+html`<p class="mu-note">${sel.m.name} over time. The band covers the middle half of G20 countries (25th to 75th percentile) and the dashed line is the G20 median. Years where fewer than ${MIN_N} members report are left out.</p>`
+```
+
+```{ojs}
+//| echo: false
+{
+  const rows = g20raw.filter(d => d.indicator === sel.k && members.includes(d.iso3));
+  const band = d3.groups(rows, d => d.year).filter(([, v]) => v.length >= MIN_N).map(([year, v]) => {
+    const vals = v.map(d => d.value).sort(d3.ascending);
+    return {year, q1: d3.quantile(vals, 0.25), med: d3.quantile(vals, 0.5), q3: d3.quantile(vals, 0.75)};
+  }).sort((a, b) => a.year - b.year);
+  const yrs = new Set(band.map(d => d.year));
+  const sau = rows.filter(d => d.iso3 === "SAU" && yrs.has(d.year)).sort((a, b) => a.year - b.year);
+  const last = sau.at(-1), lb = band.at(-1);
+  return Plot.plot({
+    width: halfW, height: 26 * sel.pts.length + 50, marginLeft: 50, marginRight: 110,
+    x: {label: null, tickFormat: d3.format("d")},
+    y: {label: sel.m.unit, grid: true, nice: true},
+    marks: [
+      Plot.areaY(band, {x: "year", y1: "q1", y2: "q3", fill: "#d8b44a", fillOpacity: 0.25}),
+      Plot.lineY(band, {x: "year", y: "med", stroke: "#8a5a1f", strokeDasharray: "4,3", strokeWidth: 1.5}),
+      Plot.lineY(sau, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 2.5}),
+      last ? Plot.text([last], {x: "year", y: "value", text: d => `Saudi Arabia ${fmt(d.value, sel.m.decimals)}`, dx: 8, textAnchor: "start", fill: COLORS.focus, fontWeight: 700, fontSize: 11}) : null,
+      lb ? Plot.text([lb], {x: "year", y: "med", text: d => `G20 median ${fmt(d.med, sel.m.decimals)}`, dx: 8, textAnchor: "start", fill: "#8a5a1f", fontSize: 11}) : null,
+      Plot.tip(sau, Plot.pointerX({x: "year", y: "value", title: d => {
+        const b = band.find(x => x.year === d.year);
+        return `${d.year}\nSaudi Arabia: ${fmt(d.value, sel.m.decimals)}\nG20 median: ${fmt(b?.med, sel.m.decimals)}\nMiddle half: ${fmt(b?.q1, sel.m.decimals)} to ${fmt(b?.q3, sel.m.decimals)}`;
+      }}))
+    ]
+  });
+}
+```
+
+:::
+:::
+
+::: {.mu-insight}
+
+## 4. Climbing or slipping?
+
+<p class="mu-note">Saudi Arabia's G20 rank in the first year with enough data (from 2000) and in the latest year, for each indicator. A green arrow means the Kingdom moved up the table; clay means it slipped.</p>
+
+```{ojs}
+//| echo: false
+moves = board.map(b => {
+  const asc = b.m.better === "lower";
+  const rows = g20raw.filter(d => d.indicator === b.k && members.includes(d.iso3) && d.year >= 2000);
+  const counts = d3.rollup(rows, v => v.length, d => d.year);
+  const years = [...counts].filter(([, n]) => n >= MIN_N).map(([y]) => y).sort((a, c) => a - c);
+  if (years.length < 2) return null;
+  const rankIn = y => {
+    const r = rows.filter(d => d.year === y).sort((a, c) => asc ? a.value - c.value : c.value - a.value);
+    const i = r.findIndex(d => d.iso3 === "SAU");
+    return i < 0 ? null : {rank: i + 1, n: r.length};
+  };
+  const y0 = years[0], y1 = b.y, r0 = rankIn(y0), r1 = rankIn(y1);
+  return r0 && r1 ? {name: b.m.short, y0, y1, r0: r0.rank, r1: r1.rank, n: r1.n, delta: r0.rank - r1.rank} : null;
+}).filter(Boolean).sort((a, b) => b.delta - a.delta)
+Plot.plot({
+  width: fullW, height: 30 * moves.length + 60, marginLeft: 190, marginRight: 160,
+  x: {domain: [19.5, 0.5], label: "G20 rank (1 = best)", ticks: [1, 5, 10, 15, 19], grid: true},
+  y: {domain: moves.map(d => d.name), label: null},
+  marks: [
+    Plot.arrow(moves.filter(d => d.delta !== 0), {x1: "r0", x2: "r1", y: "name", stroke: d => d.delta > 0 ? COLORS.focus : "#b5602f", strokeWidth: 2.5, headLength: 8, insetEnd: 6}),
+    Plot.dot(moves, {x: "r0", y: "name", r: 5, fill: "#faf7f0", stroke: "#8c8c8c", strokeWidth: 1.5}),
+    Plot.dot(moves, {x: "r1", y: "name", r: 6, fill: d => d.delta > 0 ? COLORS.focus : d.delta < 0 ? "#b5602f" : "#8c8c8c"}),
+    Plot.text(moves, {x: 0.5, y: "name", text: d => d.delta === 0 ? `no change (${ordinal(d.r1)})` : `${d.delta > 0 ? "up" : "down"} ${Math.abs(d.delta)}: ${ordinal(d.r0)} → ${ordinal(d.r1)}`, textAnchor: "start", dx: 12, fontSize: 11, fill: d => d.delta > 0 ? COLORS.focus : d.delta < 0 ? "#b5602f" : "#6b6b6b"}),
+    Plot.tip(moves, Plot.pointer({x: "r1", y: "name", title: d => `${d.name}\n${d.y0}: rank ${d.r0}\n${d.y1}: rank ${d.r1} of ${d.n}`}))
+  ]
+})
+```
+
+<div class="mu-legend"><span><i style="background:#faf7f0;border:1.5px solid #8c8c8c;border-radius:50%;width:10px;height:10px"></i>First year</span><span><i style="background:#0b7a55;border-radius:50%;width:10px;height:10px"></i>Latest year, moved up</span><span><i style="background:#b5602f;border-radius:50%;width:10px;height:10px"></i>Latest year, slipped</span></div>
+
+:::
+
+<p class="mu-note">G20 members compared: Argentina, Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Mexico, Russia, Saudi Arabia, South Africa, South Korea, Türkiye, the United Kingdom and the United States. The European Union and the African Union are G20 members too, but as blocs rather than countries they are left out. Crude death rate is not ranked, because it mostly reflects how young a population is. Sources: WHO Global Health Observatory, World Bank WDI and UN SDG Global Database, using each indicator's primary source. Analysis by Meshal Al-Qahtani.</p>
+
+<div class="mu-cta"><div class="mu-cta-text"><span class="mu-promo-kicker">Need the data?</span><b>G20 benchmarking for your report</b><span>All of these comparisons are available as a clean file, for any indicator and year, with guidance on the quickest way to use them.</span></div><div class="mu-cta-actions"><a class="mu-btn mu-btn-green" href="mailto:alqahtanimeshal96@gmail.com?subject=Mu%27ashir%20data%20request%3A%20G20%20comparison">Email</a><a class="mu-btn mu-btn-outline" href="https://wa.me/966566977946" target="_blank" rel="noopener">WhatsApp</a><a class="mu-btn mu-btn-outline" href="https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3" target="_blank" rel="noopener">LinkedIn</a></div></div>

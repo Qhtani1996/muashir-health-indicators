@@ -1,0 +1,49 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2020,195.63144986946747,205.34222667972693,187.53850342291364
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2021,235.8516644533069,244.97966057415596,226.80680159860162
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2020,55.577196185012724,59.663375581223086,50.31615660442188
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2020,248.70916800173146,274.3188181560838,229.16266813619927
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2020,497.11002582876915,505.54489054238564,490.2718489306464
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2021,57.17607135786812,61.919912712530696,51.238888014911105
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2022,156.32299165523708,166.04731456920297,148.77903006099024
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2021,507.9606282386434,516.2169791223691,499.9227428542357
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2020,57.95776063667324,64.70851151489558,50.613577456362016
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2022,57.61816692704544,62.57975754628624,51.70514122704777
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2022,511.01128495063836,523.1614738176028,501.3962701786634
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2020,767.1156068434244,800.1941476339531,729.8311047486217
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2021,129.62438709303413,148.21700177500543,116.23080766074924
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2021,56.16938857814656,63.3800850718995,50.026697192227005
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2021,767.8353232928971,796.2263474849041,740.412263161131
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2023,137.43824790371175,146.56169467631238,130.31030455560682
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2023,58.40953517346903,63.35714042815884,52.2865015773676
+1,All Population,1,Deaths,1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2023,505.60590720459305,518.6777171931406,494.2738793950418
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2022,762.4250029086695,798.1799687314937,723.269455001731
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2023,731.4564618016706,781.6533730042913,682.386474915061
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2022,77.60552392439642,90.64729069298807,66.9796909610684
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2023,63.51784201707765,74.31341565464798,54.087185362815376
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2022,54.85124706739316,62.60670049847736,48.4181515763765
+1,All Population,1,Deaths,152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2023,55.71016370034443,64.01445451220387,47.99453825437078
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2020,20457.825744302536,22950.55284504124,18390.90840569003
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2022,10238.54836737669,10981.022062491906,9679.369873272479
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2022,20824.199990303056,23303.285670059755,18739.937940363794
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2021,20810.579208772724,23328.461142579676,18778.449432668887
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2023,20819.43266147787,23502.920050853125,18772.982672100858
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2020,3687.842927767248,4125.3225963968525,3258.896235008739
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2022,3787.585857092976,4279.1466919945915,3371.1758474821563
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2021,3779.2170123334213,4240.945361738856,3341.0721074531393
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2020,11211.79440464896,11987.331570077547,10689.97338450148
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2023,9656.074802966761,10377.970969158432,9120.743670206804
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2021,12500.667543367346,13319.958450897087,11916.191917303453
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,27,Age-standardized,687,Injuries,3,Rate,2023,3851.1025429941355,4333.531489528952,3427.431318192605
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2022,3346.6765222680815,3783.6300500874872,2986.0484625021313
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2020,6455.266428846393,7023.69386944566,6000.267437918311
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2020,24687.725054029215,27602.1127062455,22116.059934258818
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2022,3365.7692313537887,3861.576711966156,2964.6092569666966
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2022,24767.988910536846,27877.197573800542,22233.20366316078
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2020,3500.797836099228,3986.128771872492,3100.405209247602
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2021,4323.950398414803,4939.096510972811,3898.750110859141
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2021,24817.68812407189,27718.294683369277,22224.378956777135
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,295,"Communicable, maternal, neonatal, and nutritional diseases",3,Rate,2023,3035.7915072767955,3550.628186485888,2657.64371814014
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,409,Non-communicable diseases,3,Rate,2023,24433.421372141995,27448.57549761365,21818.33170841122
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2021,3422.0688591648363,3866.7479751360993,3049.4519340283027
+1,All Population,2,DALYs (Disability-Adjusted Life Years),152,Saudi Arabia,3,Both,27,Age-standardized,687,Injuries,3,Rate,2023,3453.614800744827,3956.8125504104974,3050.9402894898776

@@ -3501,6 +3501,30 @@ SAU,Saudi Arabia,dalys,number,6-11 months,both,294,All causes,2023,64514.3523653
 SAU,Saudi Arabia,dalys,rate,6-11 months,both,294,All causes,2023,30811.80820668824,26406.608281881527,36270.4517205966
 SAU,Saudi Arabia,dalys,number,<70 years,both,294,All causes,2023,6614626.714268911,5770627.834485468,7656324.832949616
 SAU,Saudi Arabia,dalys,rate,<70 years,both,294,All causes,2023,20324.601928231932,17731.26718683706,23525.402291750775
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2020,6455.266428846393,6000.267437918311,7023.69386944566
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2021,4323.950398414803,3898.750110859141,4939.096510972811
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2022,3365.7692313537887,2964.6092569666966,3861.576711966156
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2023,3035.7915072767955,2657.64371814014,3550.628186485888
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,687,Injuries,2020,3500.797836099228,3100.405209247602,3986.128771872492
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,687,Injuries,2021,3422.0688591648363,3049.4519340283027,3866.7479751360993
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,687,Injuries,2022,3346.6765222680815,2986.0484625021313,3783.6300500874872
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,687,Injuries,2023,3453.614800744827,3050.9402894898776,3956.8125504104974
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,409,Non-communicable diseases,2020,24687.725054029215,22116.059934258818,27602.1127062455
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,409,Non-communicable diseases,2021,24817.68812407189,22224.378956777135,27718.294683369277
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,409,Non-communicable diseases,2022,24767.988910536846,22233.20366316078,27877.197573800542
+SAU,Saudi Arabia,dalys,rate,age_standardized,both,409,Non-communicable diseases,2023,24433.421372141995,21818.33170841122,27448.57549761365
+WLD,Global,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2020,11211.79440464896,10689.97338450148,11987.331570077547
+WLD,Global,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2021,12500.667543367346,11916.191917303453,13319.958450897087
+WLD,Global,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2022,10238.54836737669,9679.369873272479,10981.022062491906
+WLD,Global,dalys,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2023,9656.074802966761,9120.743670206804,10377.970969158432
+WLD,Global,dalys,rate,age_standardized,both,687,Injuries,2020,3687.842927767248,3258.896235008739,4125.3225963968525
+WLD,Global,dalys,rate,age_standardized,both,687,Injuries,2021,3779.2170123334213,3341.0721074531393,4240.945361738856
+WLD,Global,dalys,rate,age_standardized,both,687,Injuries,2022,3787.585857092976,3371.1758474821563,4279.1466919945915
+WLD,Global,dalys,rate,age_standardized,both,687,Injuries,2023,3851.1025429941355,3427.431318192605,4333.531489528952
+WLD,Global,dalys,rate,age_standardized,both,409,Non-communicable diseases,2020,20457.825744302536,18390.90840569003,22950.55284504124
+WLD,Global,dalys,rate,age_standardized,both,409,Non-communicable diseases,2021,20810.579208772724,18778.449432668887,23328.461142579676
+WLD,Global,dalys,rate,age_standardized,both,409,Non-communicable diseases,2022,20824.199990303056,18739.937940363794,23303.285670059755
+WLD,Global,dalys,rate,age_standardized,both,409,Non-communicable diseases,2023,20819.43266147787,18772.982672100858,23502.920050853125
 SAU,Saudi Arabia,deaths,number,<5 years,both,294,All causes,1980,33913.12363400271,32695.217385782795,35152.19261773994
 SAU,Saudi Arabia,deaths,rate,<5 years,both,294,All causes,1980,1833.4760398974172,1767.6312669696408,1900.464953038538
 SAU,Saudi Arabia,deaths,number,0-6 days,both,294,All causes,1980,11193.583155193714,10325.468441257552,11987.693088212964
@@ -8033,3 +8057,27 @@ SAU,Saudi Arabia,deaths,number,6-11 months,both,294,All causes,2023,661.67330036
 SAU,Saudi Arabia,deaths,rate,6-11 months,both,294,All causes,2023,316.012640272515,264.8776928924789,377.1715079574393
 SAU,Saudi Arabia,deaths,number,<70 years,both,294,All causes,2023,65129.26751371218,61462.65231683874,68991.35136564872
 SAU,Saudi Arabia,deaths,rate,<70 years,both,294,All causes,2023,200.12110936479857,188.8547904144488,211.98804007681215
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2020,248.70916800173146,229.16266813619927,274.3188181560838
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2021,129.62438709303413,116.23080766074924,148.21700177500543
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2022,77.60552392439642,66.9796909610684,90.64729069298807
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2023,63.51784201707765,54.087185362815376,74.31341565464798
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,687,Injuries,2020,57.95776063667324,50.613577456362016,64.70851151489558
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,687,Injuries,2021,56.16938857814656,50.026697192227005,63.3800850718995
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,687,Injuries,2022,54.85124706739316,48.4181515763765,62.60670049847736
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,687,Injuries,2023,55.71016370034443,47.99453825437078,64.01445451220387
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,409,Non-communicable diseases,2020,767.1156068434244,729.8311047486217,800.1941476339531
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,409,Non-communicable diseases,2021,767.8353232928971,740.412263161131,796.2263474849041
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,409,Non-communicable diseases,2022,762.4250029086695,723.269455001731,798.1799687314937
+SAU,Saudi Arabia,deaths,rate,age_standardized,both,409,Non-communicable diseases,2023,731.4564618016706,682.386474915061,781.6533730042913
+WLD,Global,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2020,195.63144986946747,187.53850342291364,205.34222667972693
+WLD,Global,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2021,235.8516644533069,226.80680159860162,244.97966057415596
+WLD,Global,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2022,156.32299165523708,148.77903006099024,166.04731456920297
+WLD,Global,deaths,rate,age_standardized,both,295,"Communicable, maternal, neonatal, and nutritional diseases",2023,137.43824790371175,130.31030455560682,146.56169467631238
+WLD,Global,deaths,rate,age_standardized,both,687,Injuries,2020,55.577196185012724,50.31615660442188,59.663375581223086
+WLD,Global,deaths,rate,age_standardized,both,687,Injuries,2021,57.17607135786812,51.238888014911105,61.919912712530696
+WLD,Global,deaths,rate,age_standardized,both,687,Injuries,2022,57.61816692704544,51.70514122704777,62.57975754628624
+WLD,Global,deaths,rate,age_standardized,both,687,Injuries,2023,58.40953517346903,52.2865015773676,63.35714042815884
+WLD,Global,deaths,rate,age_standardized,both,409,Non-communicable diseases,2020,497.11002582876915,490.2718489306464,505.54489054238564
+WLD,Global,deaths,rate,age_standardized,both,409,Non-communicable diseases,2021,507.9606282386434,499.9227428542357,516.2169791223691
+WLD,Global,deaths,rate,age_standardized,both,409,Non-communicable diseases,2022,511.01128495063836,501.3962701786634,523.1614738176028
+WLD,Global,deaths,rate,age_standardized,both,409,Non-communicable diseases,2023,505.60590720459305,494.2738793950418,518.6777171931406

@@ -21,6 +21,8 @@ website:
       text: Dashboard
     - href: insights.qmd
       text: Insights
+    - href: g20.qmd
+      text: G20
     - text: Indicators
       menu:
       - href: indicators/index.qmd
