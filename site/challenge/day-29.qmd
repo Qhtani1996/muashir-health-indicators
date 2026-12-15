@@ -1,0 +1,13 @@
+---
+title: ""
+pagetitle: "Day 29 · Monochrome | Mu'ashir chart challenge"
+css: challenge.css
+---
+
+{{< include _data.qmd >}}
+
+```{ojs}
+//| echo: false
+n = 29
+dayPage(n, D, lib, Math.min(width, 900))
+```

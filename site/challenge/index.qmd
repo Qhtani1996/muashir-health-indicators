@@ -1,0 +1,40 @@
+---
+title: ""
+pagetitle: "Mu'ashir chart challenge | تحدي مؤشر للرسوم البيانية"
+description: "Thirty charts in five themed weeks, each built from Mu'ashir's open health data for Saudi Arabia and the GCC."
+css: challenge.css
+---
+
+{{< include _data.qmd >}}
+
+```{ojs}
+//| echo: false
+html`<section class="ch-hero">
+  <div class="ch-hero-ar">تحدي مؤشر للرسوم البيانية</div>
+  <h1>The Mu'ashir chart challenge</h1>
+  <p>Thirty charts in five themed weeks, one prompt a day, in the spirit of the community #30DayChartChallenge. Every chart is built from the open health data behind Mu'ashir: WHO, the World Bank, the Saudi Open Data Platform, GASTAT and IHME. The sixth day of each week belongs to one of those data partners.</p>
+  <div class="ch-hero-count"><b>${Object.keys(DAYS).length}</b> of 30 charts published</div>
+</section>`
+```
+
+```{ojs}
+//| echo: false
+html`<nav class="ch-weeknav" aria-label="Weeks">${WEEKS.map(w => html`<a href=${`#week-${w.n}`}><span>Week ${w.n}</span> ${w.name}</a>`)}</nav>`
+```
+
+```{ojs}
+//| echo: false
+cardW = width >= 992 ? Math.floor((width - 28) / 2) - 36 : width - 32
+html`<div>${WEEKS.map(w => html`<section class="ch-week" id=${`week-${w.n}`}>
+  <h2><span class="ch-week-n">Week ${w.n}</span> ${w.name} <span class="ch-week-ar">${w.ar}</span></h2>
+  <p class="ch-week-intro">${w.intro}</p>
+  ${(() => { const ns = [1, 2, 3, 4, 5, 6].map(i => (w.n - 1) * 6 + i);
+    const built = ns.filter(n => DAYS[n]), soon = ns.filter(n => !DAYS[n]);
+    return html`${built.length ? html`<div class="ch-grid">${built.map(n => entry(n, D, lib, cardW))}</div>` : ""}
+      ${soon.length ? html`<div class="ch-soon-grid">${soon.map(n => entry(n, D, lib, cardW))}</div>` : ""}`; })()}
+</section>`)}</div>`
+```
+
+::: {.ch-cta}
+**Want the data behind a chart?** Mu'ashir prepares any series on this page for your report, dashboard or research. [Get in touch](../contact.qmd).
+:::
