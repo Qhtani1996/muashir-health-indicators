@@ -1,0 +1,211 @@
+region_en,year,population,approx
+Al Baha,2010,262457,False
+Al Baha,2011,271954,False
+Al Baha,2012,281201,False
+Al Baha,2013,293412,False
+Al Baha,2014,299886,False
+Al Baha,2015,312558,False
+Al Baha,2016,321992,False
+Al Baha,2017,322779,False
+Al Baha,2018,318510,False
+Al Baha,2019,319257,False
+Al Baha,2020,331305,False
+Al Baha,2021,327833,False
+Al Baha,2022,339174,False
+Al Baha,2023,355276,True
+Al Baha,2024,372117,True
+Al Jawf,2010,444672,False
+Al Jawf,2011,461187,False
+Al Jawf,2012,477818,False
+Al Jawf,2013,499207,False
+Al Jawf,2014,512630,False
+Al Jawf,2015,535411,False
+Al Jawf,2016,553527,False
+Al Jawf,2017,558052,False
+Al Jawf,2018,554005,False
+Al Jawf,2019,557379,False
+Al Jawf,2020,579446,False
+Al Jawf,2021,574894,False
+Al Jawf,2022,595822,False
+Al Jawf,2023,624108,True
+Al Jawf,2024,653692,True
+Asir,2010,1469841,False
+Asir,2011,1529057,False
+Asir,2012,1588898,False
+Asir,2013,1666269,False
+Asir,2014,1713764,False
+Asir,2015,1796865,False
+Asir,2016,1863056,False
+Asir,2017,1879189,False
+Asir,2018,1863690,False
+Asir,2019,1876328,False
+Asir,2020,1958677,False
+Asir,2021,1943532,False
+Asir,2022,2024285,False
+Asir,2023,2120387,True
+Asir,2024,2220896,True
+Eastern Province,2010,3647910,False
+Eastern Province,2011,3833419,False
+Eastern Province,2012,4015832,False
+Eastern Province,2013,4256947,False
+Eastern Province,2014,4379894,False
+Eastern Province,2015,4636295,False
+Eastern Province,2016,4835564,False
+Eastern Province,2017,4853790,False
+Eastern Province,2018,4746614,False
+Eastern Province,2019,4740235,False
+Eastern Province,2020,4989327,False
+Eastern Province,2021,4879962,False
+Eastern Province,2022,5125254,False
+Eastern Province,2023,5368574,True
+Eastern Province,2024,5623050,True
+Hail,2010,528426,False
+Hail,2011,550595,False
+Hail,2012,573231,False
+Hail,2013,602279,False
+Hail,2014,621248,False
+Hail,2015,652630,False
+Hail,2016,678308,False
+Hail,2017,686058,False
+Hail,2018,682111,False
+Hail,2019,688236,False
+Hail,2020,719987,False
+Hail,2021,715422,False
+Hail,2022,746406,False
+Hail,2023,781841,True
+Hail,2024,818902,True
+Jazan,2010,1062495,False
+Jazan,2011,1102242,False
+Jazan,2012,1141642,False
+Jazan,2013,1193895,False
+Jazan,2014,1223724,False
+Jazan,2015,1277892,False
+Jazan,2016,1319680,False
+Jazan,2017,1326914,False
+Jazan,2018,1310678,False
+Jazan,2019,1315117,False
+Jazan,2020,1370141,False
+Jazan,2021,1355099,False
+Jazan,2022,1404997,False
+Jazan,2023,1471699,True
+Jazan,2024,1541459,True
+Madinah,2010,1621483,False
+Madinah,2011,1689249,False
+Madinah,2012,1755228,False
+Madinah,2013,1844577,False
+Madinah,2014,1888619,False
+Madinah,2015,1980839,False
+Madinah,2016,2050659,False
+Madinah,2017,2053943,False
+Madinah,2018,2009884,False
+Madinah,2019,2004830,False
+Madinah,2020,2096074,False
+Madinah,2021,2053240,False
+Madinah,2022,2137983,False
+Madinah,2023,2239483,True
+Madinah,2024,2345637,True
+Makkah,2010,6350217,False
+Makkah,2011,6640252,False
+Makkah,2012,6910156,False
+Makkah,2013,7292178,False
+Makkah,2014,7428120,False
+Makkah,2015,7808136,False
+Makkah,2016,8076610,False
+Makkah,2017,8019757,False
+Makkah,2018,7715338,False
+Makkah,2019,7607556,False
+Makkah,2020,7982529,False
+Makkah,2021,7692188,False
+Makkah,2022,8021463,False
+Makkah,2023,8402279,True
+Makkah,2024,8800557,True
+Najran,2010,423831,False
+Najran,2011,442261,False
+Najran,2012,460802,False
+Najran,2013,484876,False
+Najran,2014,499520,False
+Najran,2015,525201,False
+Najran,2016,545958,False
+Najran,2017,551172,False
+Najran,2018,545320,False
+Najran,2019,548237,False
+Najran,2020,574344,False
+Najran,2021,567533,False
+Najran,2022,592300,False
+Najran,2023,620419,True
+Najran,2024,649828,True
+Northern Borders,2010,270097,False
+Northern Borders,2011,280731,False
+Northern Borders,2012,291604,False
+Northern Borders,2013,305467,False
+Northern Borders,2014,314614,False
+Northern Borders,2015,329475,False
+Northern Borders,2016,341532,False
+Northern Borders,2017,345347,False
+Northern Borders,2018,343630,False
+Northern Borders,2019,346525,False
+Northern Borders,2020,361607,False
+Northern Borders,2021,359411,False
+Northern Borders,2022,373577,False
+Northern Borders,2023,391312,True
+Northern Borders,2024,409861,True
+Qassim,2010,1034755,False
+Qassim,2011,1075381,False
+Qassim,2012,1114675,False
+Qassim,2013,1166736,False
+Qassim,2014,1192307,False
+Qassim,2015,1246088,False
+Qassim,2016,1285600,False
+Qassim,2017,1285836,False
+Qassim,2018,1261835,False
+Qassim,2019,1260269,False
+Qassim,2020,1310168,False
+Qassim,2021,1289032,False
+Qassim,2022,1336179,False
+Qassim,2023,1399614,True
+Qassim,2024,1465957,True
+Riyadh,2010,6224033,False
+Riyadh,2011,6551735,False
+Riyadh,2012,6867853,False
+Riyadh,2013,7294753,False
+Riyadh,2014,7489799,False
+Riyadh,2015,7933711,False
+Riyadh,2016,8271126,False
+Riyadh,2017,8275538,False
+Riyadh,2018,8030674,False
+Riyadh,2019,7979262,False
+Riyadh,2020,8422408,False
+Riyadh,2021,8175378,False
+Riyadh,2022,8591748,False
+Riyadh,2023,8999638,True
+Riyadh,2024,9426232,True
+Saudi Arabia,2010,23978487,False
+Saudi Arabia,2011,25091867,False
+Saudi Arabia,2012,26168861,False
+Saudi Arabia,2013,27624004,False
+Saudi Arabia,2014,28309273,False
+Saudi Arabia,2015,29816382,False
+Saudi Arabia,2016,30954198,False
+Saudi Arabia,2017,30977355,False
+Saudi Arabia,2018,30196281,False
+Saudi Arabia,2019,30063799,False
+Saudi Arabia,2020,31552510,False
+Saudi Arabia,2021,30784383,False
+Saudi Arabia,2022,32175224,False
+Saudi Arabia,2023,33702731,False
+Saudi Arabia,2024,35300280,False
+Tabuk,2010,638270,False
+Tabuk,2011,663804,False
+Tabuk,2012,689921,False
+Tabuk,2013,723408,False
+Tabuk,2014,745148,False
+Tabuk,2015,781281,False
+Tabuk,2016,810586,False
+Tabuk,2017,818980,False
+Tabuk,2018,813992,False
+Tabuk,2019,820568,False
+Tabuk,2020,856497,False
+Tabuk,2021,850859,False
+Tabuk,2022,886036,False
+Tabuk,2023,928100,True
+Tabuk,2024,972093,True

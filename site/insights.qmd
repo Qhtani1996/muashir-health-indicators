@@ -176,15 +176,26 @@ regInds = {
 }
 viewof mapName = Inputs.select(regInds.map(d => d.name), {label: "Indicator", value: regInds.find(d => d.id === "hospital_beds")?.name})
 mapInd = regInds.find(d => d.name === mapName)
+popI = FileAttachment("data/population.csv").csv({typed: true})
+popMap = new Map(popI.map(d => [`${d.region_en}|${d.year}`, d]))
+mapCanRate = mapInd.unit === "count" || mapInd.unit === "persons"
+viewof mapAs = mapCanRate ? Inputs.radio(["Number", "Per 10,000 people"], {label: "Show", value: "Per 10,000 people"}) : Inputs.input("Number")
+mapPer = mapCanRate && mapAs !== "Number"
+mapUnit = mapPer ? "per 10,000 people" : mapInd.unit === "count" ? "number" : mapInd.unit
+asRate = rows => !mapPer ? rows : rows.flatMap(d => {
+  const p = popMap.get(`${d.region_en}|${d.year}`);
+  return p ? [{...d, value: d.value / p.population * 10000, approx: p.approx}] : [];
+})
 mapRows = {
   const rows = odp.filter(d => d.indicator_id === mapInd.id && d.geography_level === "region");
   const sectors = [...new Set(rows.map(d => d.sector))];
   const sec = sectors.includes("total") ? "total" : sectors[0];
   const r2 = rows.filter(d => d.sector === sec && d.sex === "both" && d.nationality === "all");
-  const y = d3.max(r2, d => d.year);
-  return r2.filter(d => d.year === y);
+  const r3 = asRate(r2);
+  const y = d3.max(r3, d => d.year);
+  return r3.filter(d => d.year === y);
 }
-md`<p class="mu-note">${mapName}, ${mapRows[0]?.year} (${mapRows[0]?.sector === "total" ? "all sectors" : mapRows[0]?.sector === "moh" ? "Ministry of Health" : mapRows[0]?.sector}). A schematic grid: each square is a region, placed roughly where it sits on the map. Darker green means a higher value.</p>`
+md`<p class="mu-note">${mapName}, ${mapRows[0]?.year} (${mapRows[0]?.sector === "total" ? "all sectors" : mapRows[0]?.sector === "moh" ? "Ministry of Health" : mapRows[0]?.sector}). A schematic grid: each square is a region, placed roughly where it sits on the map. Darker green means a higher value.${mapPer ? ` Rates use GASTAT population${mapRows.some(d => d.approx) ? "; regional population after 2022 is estimated from each region's 2022 share" : ""}.` : ""}</p>`
 ```
 
 ```{ojs}
@@ -196,7 +207,7 @@ md`<p class="mu-note">${mapName}, ${mapRows[0]?.year} (${mapRows[0]?.sector === 
   return Plot.plot({
     width: Math.min(halfW, 520), height: Math.min(halfW, 520) * 1.05, margin: 10, axis: null,
     x: {domain: [0, 1, 2, 3], type: "band", padding: 0.06}, y: {domain: [0, 1, 2, 3, 4], type: "band", padding: 0.06},
-    color: {type: "sqrt", domain: ext, range: ["#e3f1ea", "#0e3b2e"], legend: true, label: mapInd.unit === "count" ? "number" : mapInd.unit, width: 300},
+    color: {type: "sqrt", domain: ext, range: ["#e3f1ea", "#0e3b2e"], legend: true, label: mapUnit, width: 300},
     marks: [
       Plot.cell(data, {x: "x", y: "y", fill: d => d.value, rx: 10, fillOpacity: d => d.ghost ? 0.55 : 1}),
       Plot.text(data.filter(d => !d.ghost), {x: "x", y: "y", text: d => d.r.replace("Northern Borders", "N. Borders").replace("Eastern Province", "Eastern"), dy: -8, fill: d => d.value > (ext[0] + ext[1]) / 2.2 ? "#fff" : "#0e3b2e", fontWeight: 600, fontSize: 12}),
@@ -216,10 +227,10 @@ smRows = {
   const rows = odp.filter(d => d.indicator_id === mapInd.id && d.geography_level === "region");
   const sectors = [...new Set(rows.map(d => d.sector))];
   const sec = sectors.includes("total") ? "total" : sectors[0];
-  return rows.filter(d => d.sector === sec && d.sex === "both" && d.nationality === "all").sort((a, b) => a.year - b.year);
+  return asRate(rows.filter(d => d.sector === sec && d.sex === "both" && d.nationality === "all")).sort((a, b) => a.year - b.year);
 }
 smOrder = d3.groups(smRows, d => d.region_en).sort((a, b) => d3.max(b[1], d => d.value) - d3.max(a[1], d => d.value)).map(d => d[0])
-md`<p class="mu-note">${mapName} in each region over time, ordered from largest to smallest. Each panel has its own scale, so the shape of the trend is easy to compare.</p>`
+md`<p class="mu-note">${mapName}${mapPer ? " per 10,000 people" : ""} in each region over time, ordered from largest to smallest. Each panel has its own scale, so the shape of the trend is easy to compare.</p>`
 ```
 
 ```{ojs}
