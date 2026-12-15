@@ -1,10 +1,7 @@
 {
-  "built_at": "2026-12-14T20:23:06Z",
-  "rows": 23182,
-  "failed_calls": [
-    "life_expectancy: world_bank SP.DYN.LE00.FE.IN: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=60)",
-    "under5_mortality: world_bank SH.DYN.MORT: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=60)"
-  ],
+  "built_at": "2026-12-15T06:29:25Z",
+  "rows": 24382,
+  "failed_calls": [],
   "indicators": {
     "life_expectancy": {
       "name": "Life expectancy at birth",
