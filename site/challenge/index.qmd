@@ -2,88 +2,186 @@
 title: ""
 pagetitle: "Mu'ashir chart challenge | تحدي مؤشر للرسوم البيانية"
 description: "Thirty charts in five themes, each built from Mu'ashir's open health data for Saudi Arabia and the GCC."
-css: challenge.css
+page-layout: custom
+css:
+  - challenge.css
+  - showcase.css
 ---
 
 {{< include _data.qmd >}}
 
 ```{ojs}
 //| echo: false
-FEATURED = [
-  {n: 4, tag: "Compare", how: ["Hover any line for its values"]},
-  {n: 10, tag: "Spot the signal", how: ["Hover a bar for the season"]},
-  {n: 18, tag: "Break it down", how: ["Hover a region to compare sectors"]},
-  {n: 23, tag: "See the pattern", how: ["Hover any year for the date"]},
-  {n: 27, tag: "Watch it move", how: ["Press play", "Drag the slider"]},
+// The five scenes: a short title, the mono label, what the reader can do, and how bars grow in.
+SCENES = [
+  {n: 4, tag: "Compare", title: "Overtaken by the <em>neighbours</em>", how: ["Hover any line"], anim: true},
+  {n: 10, tag: "Spot the signal", title: "When Hajj met the <em>summer</em>", how: ["Hover a season"], anim: true},
+  {n: 18, tag: "Break it down", title: "Caesareans, <em>region by region</em>", how: ["Hover a region"], anim: true},
+  {n: 23, tag: "See the pattern", title: "The calendar that <em>walks backwards</em>", how: ["Hover any year"], anim: true},
+  {n: 27, tag: "Watch it move", title: "Thirty years, <em>one ranking</em>", how: ["Press play", "Drag the slider"], anim: false},
 ]
-html`<section class="sx-hero sx-bleed">
-  <div class="sx-wrap">
-    <div class="sx-hero-ar">تحدي مؤشر للرسوم البيانية</div>
-    <h1>Saudi health data has a story.<br><span>Thirty charts tell it.</span></h1>
-    <p class="sx-lead">The Mu'ashir chart challenge turns open data from WHO, the World Bank, the Saudi Open Data Platform, GASTAT and IHME into thirty interactive charts, one idea each.</p>
-    <div class="sx-hero-cta"><a class="sx-btn" href="#featured">See it in action</a><a class="sx-btn sx-btn-ghost" href="#all">Browse all 30</a></div>
-    <ul class="sx-pills"><li>Open data</li><li>Interactive</li><li>Saudi Arabia and the GCC</li></ul>
-    <div class="sx-stats">
-      <div><b>30</b><span>charts</span></div><div><b>5</b><span>themes</span></div><div><b>6</b><span>open sources</span></div><div><b>13</b><span>Saudi regions</span></div>
-    </div>
-  </div>
-</section>`
 ```
 
 ```{ojs}
 //| echo: false
-featW = width >= 992 ? Math.floor(width * 0.56) : width - 8
-html`<section id="featured" class="sx-featured">${FEATURED.map((f, i) => {
-  const day = DAYS[f.n];
-  return html`<article class="sx-feature${i % 2 ? " sx-flip" : ""}">
-    <div class="sx-feature-text">
-      <div class="sx-feature-num">${String(i + 1).padStart(2, "0")} — ${f.tag}</div>
-      <h2>${day.headline(D)}</h2>
-      <p>${day.note}</p>
-      <ul class="sx-how">${f.how.map(h => html`<li>${h}</li>`)}</ul>
-      <a class="sx-more" href=${dayHref(f.n)}>Day ${f.n} · ${PROMPTS[f.n - 1]} →</a>
-    </div>
-    <div class="sx-feature-chart">
-      ${day.legend ? html`<div class="ch-legend">${day.legend.map(([l, c]) => html`<span><i style="background:${c}"></i>${l}</span>`)}</div>` : ""}
-      ${day.draw(D, lib, featW)}
-      <div class="ch-source">Source: ${day.source}</div>
-    </div>
-  </article>`;
-})}</section>`
-```
-
-```{ojs}
-//| echo: false
-gridW = width >= 1100 ? Math.floor((width - 2 * 20) / 3) - 34 : width >= 700 ? Math.floor((width - 20) / 2) - 34 : width - 34
+// Hero: a full-screen stage with GCC life expectancy drawing itself behind the headline.
 {
-  const grid = html`<div class="sx-grid">${Array.from({length: 30}, (_, i) => i + 1).map(n => {
-    const day = DAYS[n], w = weekOf(n);
-    return html`<a class="sx-card" data-week=${w.n} href=${dayHref(n)}>
-      <div class="ch-kicker"><span class="ch-num">${dayNum(n)}</span> ${PROMPTS[n - 1]}</div>
-      <h3>${day.headline(D)}</h3>
-      <div class="sx-thumb">${day.draw(D, lib, gridW)}</div>
-    </a>`;
-  })}</div>`;
-  const chips = [{n: 0, name: "All"}, ...WEEKS];
-  const bar = html`<div class="sx-filter" role="tablist">${chips.map(w => html`<button type="button" data-week=${w.n} class=${w.n === 0 ? "on" : ""}>${w.n ? html`<span>${w.n}</span> ${w.name}` : "All 30"}</button>`)}</div>`;
-  bar.querySelectorAll("button").forEach(b => b.onclick = () => {
-    bar.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
-    const wk = +b.dataset.week;
-    grid.querySelectorAll(".sx-card").forEach(c => { c.style.display = !wk || +c.dataset.week === wk ? "" : "none"; });
-  });
-  return html`<section id="all" class="sx-all">
-    <div class="sx-section-head"><div class="sx-feature-num">All charts</div><h2>Thirty prompts, five themes</h2>
-    <p>Comparisons, distributions, relationships, change over time and uncertainty. Pick a theme, or open any chart for its notes and method.</p></div>
-    ${bar}${grid}
-  </section>`;
+  const rows = D.le.filter(d => d.source === "world_bank" && d.sex === "both" && D.site.gcc.includes(d.iso3) && d.value != null);
+  const byIso = d3.group(rows, d => d.iso3);
+  const W = 1000, H = 520;
+  const x = d3.scaleLinear(d3.extent(rows, d => d.year), [0, W]);
+  const y = d3.scaleLinear([d3.min(rows, d => d.value) - 2, d3.max(rows, d => d.value) + 2], [H, 0]);
+  const line = d3.line(d => x(d.year), d => y(d.value)).curve(d3.curveMonotoneX);
+  const area = d3.area(d => x(d.year), H, d => y(d.value)).curve(d3.curveMonotoneX);
+  const sau = (byIso.get("SAU") ?? []).sort((a, b) => a.year - b.year);
+  const last = sau.at(-1);
+  const svg = d3.create("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("preserveAspectRatio", "none");
+  const defs = svg.append("defs").append("linearGradient").attr("id", "sxHeroFade").attr("x1", 0).attr("x2", 0).attr("y1", 0).attr("y2", 1);
+  defs.append("stop").attr("offset", "0%").attr("stop-color", "#d8b44a").attr("stop-opacity", .18);
+  defs.append("stop").attr("offset", "100%").attr("stop-color", "#d8b44a").attr("stop-opacity", 0);
+  svg.append("path").attr("class", "bg-area").attr("d", area(sau));
+  for (const [iso, r] of byIso) if (iso !== "SAU")
+    svg.append("path").attr("class", "bg-line").attr("pathLength", 1).attr("d", line(r.sort((a, b) => a.year - b.year)))
+      .style("animation-delay", `${0.2 + Math.random() * 0.5}s`);
+  svg.append("path").attr("class", "bg-line sau").attr("pathLength", 1).attr("d", line(sau)).style("animation-delay", ".4s");
+  if (last) {
+    svg.append("circle").attr("class", "bg-dot").attr("cx", x(last.year)).attr("cy", y(last.value)).attr("r", 6);
+    svg.append("text").attr("class", "bg-label").attr("x", x(last.year) - 60).attr("y", y(last.value) - 22).attr("text-anchor", "end")
+      .text(`SAUDI ARABIA · ${last.value.toFixed(1)} YRS · ${last.year}`);
+  }
+  for (const yr of x.ticks(6)) svg.append("text").attr("class", "bg-axis").attr("x", x(yr)).attr("y", H + 26).attr("text-anchor", "middle").text(yr);
+
+  const stats = [[30, "charts"], [5, "themes"], [6, "open sources"], [13, "Saudi regions"]];
+  const statEl = html`<div class="sx-stats">${stats.map(([v, l]) => html`<div><b data-to=${v}>0</b><span>${l}</span></div>`)}</div>`;
+  // count the numbers up once the hero is on screen
+  setTimeout(() => statEl.querySelectorAll("b").forEach(b => {
+    const to = +b.dataset.to, t0 = performance.now();
+    const tick = t => { const k = Math.min(1, (t - t0) / 1400); b.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  }), 700);
+
+  return html`<div class="sx-page"><section class="sx-hero">
+    <div class="sx-hero-bg"><div class="sx-glow g1"></div><div class="sx-glow g2"></div>${svg.node()}</div>
+    <div class="sx-wrap"><div class="sx-hero-inner">
+      <div class="sx-kicker">Mu'ashir · Chart challenge</div>
+      <div class="sx-hero-ar">تحدي مؤشر للرسوم البيانية</div>
+      <h1>Saudi health data<br>has a story. <span class="hl">Thirty charts tell it.</span></h1>
+      <p class="sx-lead">Open data from WHO, the World Bank, the Saudi Open Data Platform, GASTAT and IHME, turned into thirty interactive charts. One idea each, built to be explored.</p>
+      <div class="sx-hero-cta"><a class="sx-btn" href="#scene-1">See it in action <span>↓</span></a><a class="sx-btn sx-btn-ghost" href="#all">Browse all 30</a></div>
+      ${statEl}
+    </div></div>
+    <a class="sx-scroll" href="#scene-1">Scroll<i></i></a>
+  </section></div>`;
 }
 ```
 
 ```{ojs}
 //| echo: false
-html`<section class="sx-close sx-bleed"><div class="sx-wrap">
-  <p class="sx-close-kicker">Everything on this page can be built for your data.</p>
-  <h2>Need a chart like these for your report, dashboard or briefing?</h2>
-  <a class="sx-btn" href="../contact.html">Get in touch</a>
-</div></section>`
+// The scenes: a full-screen stage per chart, with a glass card floating over it.
+stageW = width >= 992 ? Math.floor((Math.min(width, 1320) - 80) * 8 / 13 * 0.74) : width - 52
+{
+  const bold = s => s.replace(/(?<![-\w])(\d[\d,.]*\d%?|\d%?)/g, "<b>$1</b>");
+  const scenes = SCENES.map((s, i) => {
+    const day = DAYS[s.n], num = String(i + 1).padStart(2, "0");
+    const card = html`<div class="sx-card-glass">
+      <div class="sx-kicker">${num} — ${s.tag}</div>
+      <h2></h2>
+      <p class="sx-body"></p>
+      <ul class="sx-how">${s.how.map(h => html`<li>${h}</li>`)}</ul>
+      <a class="sx-more" href=${dayHref(s.n)}>Day ${s.n} · ${PROMPTS[s.n - 1]} <span>→</span></a>
+    </div>`;
+    card.querySelector("h2").innerHTML = s.title;
+    card.querySelector(".sx-body").innerHTML = bold(day.headline(D)) + ".";
+    const chart = day.draw(D, lib, stageW);
+    const stage = html`<div class="sx-stage"><div class="sx-big-num">${num}</div><div class="sx-stage-frame sx-dark${s.anim ? " sx-anim" : ""}">
+      <div class="sx-stage-meta"><b>${day.sub(D)}</b></div>
+      ${day.legend ? html`<div class="ch-legend">${day.legend.map(([l, c]) => html`<span><i style="background:${c}"></i>${l}</span>`)}</div>` : ""}
+      ${chart}
+      <div class="ch-source">Source · ${day.source}</div>
+    </div></div>`;
+    // number the marks so they can stagger in, and let lines draw themselves
+    if (s.anim) stage.querySelectorAll("svg g[aria-label]").forEach(g => {
+      [...g.children].forEach((el, k) => {
+        el.style.setProperty("--i", k);
+        if (g.getAttribute("aria-label") === "line" && el.tagName === "path") el.setAttribute("pathLength", 1);
+      });
+    });
+    return html`<section class="sx-scene${i % 2 ? " sx-flip" : ""}" id=${`scene-${i + 1}`} data-n=${s.n}>
+      <div class="sx-scene-glow"></div>
+      <div class="sx-wrap"><div class="sx-scene-grid">${card}${stage}</div></div>
+    </section>`;
+  });
+
+  const rail = html`<nav class="sx-rail" aria-label="Scenes">${SCENES.map((s, i) => html`<a href=${`#scene-${i + 1}`}><span>${String(i + 1).padStart(2, "0")} ${s.tag}</span><i></i></a>`)}</nav>`;
+  const prog = html`<div class="sx-progress"></div>`;
+  const root = html`<div class="sx-page sx-scenes">${prog}${rail}${scenes}</div>`;
+
+  // reveal each scene as it arrives; autoplay the animated chart the first time
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add("is-in");
+    const play = e.target.querySelector(".ch-play");
+    if (play && !e.target.dataset.played) { e.target.dataset.played = 1; setTimeout(() => play.click(), 900); }
+  }), {threshold: 0.3});
+  scenes.forEach(s => io.observe(s));
+
+  // gentle parallax on the cards, the rail position and the reading progress bar
+  const onScroll = () => {
+    const vh = innerHeight, doc = document.documentElement;
+    prog.style.setProperty("--sx-prog", Math.min(1, scrollY / Math.max(1, doc.scrollHeight - vh)));
+    let active = -1;
+    scenes.forEach((s, i) => {
+      const r = s.getBoundingClientRect(), mid = r.top + r.height / 2 - vh / 2;
+      s.querySelector(".sx-card-glass").style.setProperty("--sx-par", Math.max(-60, Math.min(60, -mid * 0.12)));
+      if (r.top < vh * 0.5 && r.bottom > vh * 0.5) active = i;
+    });
+    rail.classList.toggle("on", active >= 0);
+    rail.querySelectorAll("a").forEach((a, i) => a.classList.toggle("on", i === active));
+  };
+  addEventListener("scroll", onScroll, {passive: true});
+  invalidation.then(() => { removeEventListener("scroll", onScroll); io.disconnect(); });
+  requestAnimationFrame(onScroll);
+  return root;
+}
+```
+
+```{ojs}
+//| echo: false
+gridW = width >= 1100 ? Math.floor((Math.min(width, 1320) - 80 - 2 * 22) / 3) - 60 : width >= 700 ? Math.floor((width - 40 - 22) / 2) - 60 : width - 100
+{
+  const tiles = Array.from({length: 30}, (_, i) => i + 1).map(n => {
+    const day = DAYS[n], w = weekOf(n);
+    const a = html`<a class="sx-tile" data-week=${w.n} href=${dayHref(n)}>
+      <div class="sx-tile-top"><span>${w.name} · ${PROMPTS[n - 1]}</span><b>${dayNum(n)}</b></div>
+      <h3>${day.headline(D)}</h3>
+      <div class="sx-thumb">${day.draw(D, lib, gridW)}</div>
+    </a>`;
+    a.addEventListener("pointermove", e => { const r = a.getBoundingClientRect(); a.style.setProperty("--mx", `${e.clientX - r.left}px`); a.style.setProperty("--my", `${e.clientY - r.top}px`); });
+    return a;
+  });
+  const grid = html`<div class="sx-grid">${tiles}</div>`;
+  const chips = [{n: 0, name: "All"}, ...WEEKS];
+  const bar = html`<div class="sx-filter" role="tablist">${chips.map(w => html`<button type="button" data-week=${w.n} class=${w.n === 0 ? "on" : ""}>${w.n ? html`<span>0${w.n}</span>${w.name}` : "All 30"}</button>`)}</div>`;
+  bar.querySelectorAll("button").forEach(b => b.onclick = () => {
+    bar.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+    const wk = +b.dataset.week;
+    tiles.forEach(c => { c.style.display = !wk || +c.dataset.week === wk ? "" : "none"; });
+  });
+  const io = new IntersectionObserver(es => es.forEach((e, k) => {
+    if (e.isIntersecting) { setTimeout(() => e.target.classList.add("is-in"), (k % 3) * 90); io.unobserve(e.target); }
+  }), {threshold: 0.12});
+  tiles.forEach(t => io.observe(t));
+  invalidation.then(() => io.disconnect());
+  return html`<div class="sx-page"><section id="all" class="sx-all"><div class="sx-wrap">
+    <div class="sx-section-head"><div class="sx-kicker">06 — The full collection</div><h2>Thirty prompts, five themes</h2>
+    <p>Comparisons, distributions, relationships, change over time and uncertainty. Pick a theme, or open any chart for its notes, method and source.</p></div>
+    ${bar}${grid}
+  </div></section>
+  <section class="sx-close"><div class="sx-glow g1"></div><div class="sx-wrap">
+    <div class="sx-kicker">Built for your data</div>
+    <h2>Need charts like these for your report, dashboard or briefing?</h2>
+    <p>Every chart here was built from open data in a few hours. Tell us what you are working on.</p>
+    <a class="sx-btn" href="../contact.html">Get in touch <span>→</span></a>
+  </div></section></div>`;
+}
 ```

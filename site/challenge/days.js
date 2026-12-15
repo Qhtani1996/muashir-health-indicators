@@ -407,7 +407,7 @@ function day10(D, {Plot}, width) {
       Plot.barY(heat, {x: "year", y: "value", fill: d => (d.value === d3max(heat.map(h => h.value)) ? "#c2701c" : SAND), rx: 2}),
       Plot.text(heat, {x: "year", y: "value", text: d => (d.restricted ? (width < 520 ? "–" : "few pilgrims") : fmt(d.value)), dy: -10, fill: INK, fontWeight: 600}),
       Plot.axisX({tickSize: 0, fontWeight: 600, tickFormat: "d"}),
-      Plot.axisX({tickSize: 0, tickFormat: d => HAJJ_MONTH[d] ? `Hajj in ${HAJJ_MONTH[d]}` : "", dy: 16, fill: MUTED, fontSize: 10.5}),
+      Plot.axisX({tickSize: 0, tickFormat: d => HAJJ_MONTH[d] ? (width < 520 ? HAJJ_MONTH[d] : `Hajj in ${HAJJ_MONTH[d]}`) : "", dy: 16, fill: MUTED, fontSize: 10.5}),
       Plot.ruleY([0]),
       Plot.tip(heat, Plot.pointerX({x: "year", y: "value", title: d => `Hajj ${d.year} (${d.month})\n${fmt(d.value)} heat illness cases`})),
     ],
