@@ -173,3 +173,29 @@ svg[class^="plot-"] text { font-variant-numeric: tabular-nums; }
 .mu-sc thead th { font-size: .74rem; letter-spacing: .02em; }
 .mu-legend { font-family: "IBM Plex Sans", sans-serif; }
 .observablehq select { min-width: 320px; max-width: 100%; }
+
+/* ---- Insights page ---- */
+.mu-insight { background: #fff; border: 1px solid var(--mu-line); border-radius: 14px; padding: 18px 22px 14px; margin: 18px 0; }
+.mu-insight h2 { margin-top: 4px; }
+.mu-two .mu-insight { margin: 18px 0; }
+.mu-sm { display: grid; gap: 8px; }
+.mu-sm-cell { border: 1px solid var(--mu-line); border-radius: 10px; padding: 6px 8px 2px; background: var(--mu-paper); }
+.mu-sm-head { display: flex; justify-content: space-between; font-size: .8rem; }
+.mu-sm-head b { color: #0e3b2e; font-weight: 600; }
+.mu-sm-head span { color: #0b7a55; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* ---- Contact / data request ---- */
+.mu-cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 28px; background: #0e3b2e; color: #fff; border-radius: 14px; padding: 20px 24px; margin: 14px 0 22px; border-bottom: 4px solid #d8b44a; }
+.mu-cta-text { max-width: 62ch; }
+.mu-cta-text b { display: block; font-family: "IBM Plex Serif", serif; font-size: 1.25rem; margin: 2px 0 4px; color: #fff; }
+.mu-cta-text span:last-child { opacity: .9; font-size: .95rem; }
+.mu-cta .mu-promo-kicker { color: #d8b44a; }
+.mu-cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.mu-cta .mu-btn-green { background: #d8b44a; color: #0e3b2e !important; }
+.mu-cta .mu-btn-outline { border-color: rgba(255,255,255,.6); color: #fff !important; }
+.mu-cta .mu-btn-outline:hover { background: rgba(255,255,255,.1); }
+.mu-contact { display: flex; flex-direction: column; gap: 10px; }
+.mu-contact-item { display: block; background: #fff; border: 1px solid var(--mu-line); border-left: 4px solid #0b7a55; border-radius: 12px; padding: 14px 18px; text-decoration: none !important; color: #1d2622 !important; }
+.mu-contact-item:hover { border-color: #0b7a55; }
+.mu-contact-k { display: block; font-family: "IBM Plex Mono", monospace; font-size: .75rem; color: #a87d1e; text-transform: uppercase; letter-spacing: .06em; }
+.mu-contact-item b { font-size: 1.1rem; color: #0e3b2e; }

@@ -1,0 +1,30 @@
+---
+title: "Get the data"
+subtitle: "Every series on Mu'ashir, prepared for your report, dashboard or research."
+---
+
+::: {.mu-two .mu-two-even}
+::: {.mu-pane}
+## What I can send you
+
+- **Any indicator on this site**, for Saudi Arabia, the GCC, the Arab region or global benchmarks, by year and sex, with uncertainty intervals where the source provides them.
+- **Saudi regional series** from the Saudi Open Data Platform: hospitals, beds, workforce, primary care, insurance, Red Crescent and infectious diseases, cleaned and joined by region and year.
+- **Burden of disease** estimates (IHME GBD) for Saudi Arabia, by age and cause.
+- **Ready for your tools:** a clean CSV or Excel file, or a live link that refreshes every month in Excel, Power BI, R, Python, Stata or Google Sheets.
+- **Embeddable charts** for your own website or report.
+- **Custom analysis:** age-standardised rates, trends, regional comparisons or a briefing for decision makers.
+
+Tell me what you need and what you will use it for, and I will reply with the data and the quickest way to use it.
+:::
+::: {.mu-pane}
+## Contact
+
+<div class="mu-contact">
+<a class="mu-contact-item" href="mailto:alqahtanimeshal96@gmail.com?subject=Mu%27ashir%20data%20request"><span class="mu-contact-k">Email</span><b>alqahtanimeshal96@gmail.com</b></a>
+<a class="mu-contact-item" href="https://wa.me/966566977946" target="_blank" rel="noopener"><span class="mu-contact-k">WhatsApp</span><b>+966 56 697 7946</b></a>
+<a class="mu-contact-item" href="https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3" target="_blank" rel="noopener"><span class="mu-contact-k">LinkedIn</span><b>Meshal Al-Qahtani, MPH</b></a>
+</div>
+
+<p class="mu-note">Mu'ashir is free and non-commercial. Data from WHO, the World Bank and the UN is under CC BY 4.0 or similar open terms; Saudi Open Data Platform data is under the Saudi Open Data License; IHME GBD data is for non-commercial use only. I will tell you the licence and citation for anything I send.</p>
+:::
+:::

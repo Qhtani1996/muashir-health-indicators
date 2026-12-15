@@ -107,59 +107,8 @@ rankChart(Plot, bySource.filter(d => d.year === latest), {{focus, better: meta.b
 ::: {{.mu-pane}}
 ## Use this data
 
-::: {{.mu-use}}
-Use these links directly in your own tools. They always point to the latest monthly update.
+<div class="mu-cta"><div class="mu-cta-text"><span class="mu-promo-kicker">Need this data?</span><b>Get {name} as a ready-to-use dataset</b><span>Tell me what you need (countries, years, format) and I will send it with the quickest way to use it in Excel, Power BI, R, Python or Stata, or set up a live chart for your site.</span></div><div class="mu-cta-actions"><a class="mu-btn mu-btn-green" href="mailto:alqahtanimeshal96@gmail.com?subject=Mu%27ashir%20data%20request" data-name="{name}">Email</a><a class="mu-btn mu-btn-outline" href="https://wa.me/966566977946" target="_blank" rel="noopener">WhatsApp</a><a class="mu-btn mu-btn-outline" href="https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3" target="_blank" rel="noopener">LinkedIn</a></div></div>
 
-- CSV: <span class="mu-url">{base}/api/v1/indicators/{ind}.csv</span>
-- JSON: <span class="mu-url">{base}/api/v1/indicators/{ind}.json</span>
-
-::: {{.panel-tabset}}
-## Python
-```python
-import pandas as pd
-
-df = pd.read_csv("{base}/api/v1/indicators/{ind}.csv")
-saudi = df[(df.iso3 == "SAU") & (df.sex == "both")]
-print(saudi.pivot(index="year", columns="source", values="value").tail())
-```
-
-## R
-```r
-df <- read.csv("{base}/api/v1/indicators/{ind}.csv")
-saudi <- subset(df, iso3 == "SAU" & sex == "both")
-tail(saudi[order(saudi$year), c("year", "source", "value")])
-```
-
-## Excel / Power BI
-1. **Excel:** Data → Get Data → From Other Sources → From Web. **Power BI:** Get data → Web.
-2. Paste `{base}/api/v1/indicators/{ind}.csv` and choose Load.
-3. Refresh the query any time to pull the latest monthly update.
-
-In Google Sheets, type `=IMPORTDATA("{base}/api/v1/indicators/{ind}.csv")` in a cell.
-
-## JavaScript
-```js
-const res = await fetch("{base}/api/v1/indicators/{ind}.json");
-const {{data}} = await res.json();
-const saudi = data.filter(d => d.iso3 === "SAU" && d.sex === "both");
-```
-
-## Embed
-Paste this into any web page or blog to show a live chart. Change `country` to any ISO3 code, and `compare` to a comma-separated list.
-
-```html
-<iframe src="{base}/embed/{slug}.html?country=SAU&compare=ARE,KWT,QAT,BHR,OMN"
-  width="100%" height="480" style="border:0" loading="lazy"
-  title="{name}, Mu'ashir"></iframe>
-```
-
-## Cite
-```text
-{cite_source}. {name}. Compiled by Mu'ashir open health indicators, {base}/indicators/{slug}.html. Accessed [date].
-```
-Cite the original source as well; licences are listed below.
-:::
-:::
 
 :::
 ::: {{.mu-pane}}
@@ -173,7 +122,7 @@ md`**Definition.** ${{meta.definition}}
 
 **Sources.** ${{Object.entries(meta.sources).map(([s, c]) => `${{site.sources[s]}}: \\`${{typeof c === "string" ? c : Object.values(c).join(", ")}}\\``).join(" · ")}}. Licences: ${{Object.keys(meta.available).map(s => `${{site.sources[s]}}: ${{site.licences[s]}}`).join("; ")}}. Data retrieved ${{site.built_at.slice(0, 10)}}.
 
-[Download CSV](../data/{ind}.csv) · [Methods and sources](../methods.html)`
+[Methods and sources](../methods.html)`
 ```
 
 <details><summary>Data table</summary>
@@ -406,13 +355,7 @@ top.length ? Plot.plot({
 
 ## Use this data
 
-The full table is at [`api/v1/gbd.csv`](api/v1/gbd.csv), with one row per country, cause, year, sex, age group, measure and metric (number or rate per 100,000).
-
-```python
-import pandas as pd
-gbd = pd.read_csv("https://muashir.org/api/v1/gbd.csv")
-asr = gbd.query("cause == 'All causes' and measure == 'deaths' and metric == 'rate' and age == 'age_standardized'")
-```
+<div class="mu-cta"><div class="mu-cta-text"><span class="mu-promo-kicker">Need this data?</span><b>Burden of disease data for your work</b><span>Deaths and DALYs by age, cause and year, prepared for your analysis or report. Get in touch and I will send it with guidance on using it.</span></div><div class="mu-cta-actions"><a class="mu-btn mu-btn-green" href="mailto:alqahtanimeshal96@gmail.com?subject=Mu%27ashir%20data%20request%3A%20burden%20of%20disease">Email</a><a class="mu-btn mu-btn-outline" href="https://wa.me/966566977946" target="_blank" rel="noopener">WhatsApp</a><a class="mu-btn mu-btn-outline" href="https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3" target="_blank" rel="noopener">LinkedIn</a></div></div>
 
 ## About these estimates
 
@@ -432,6 +375,7 @@ subtitle: "Hospitals, beds, health workforce and services across the Kingdom's 1
 ```{ojs}
 //| echo: false
 import {fmt, COLORS} from "./assets/mu.js"
+ctaRegions = html`<div class="mu-cta"><div class="mu-cta-text"><span class="mu-promo-kicker">Need this data?</span><b>Regional health data for your project</b><span>All 130 Saudi Open Data series, cleaned and joined by region and year. Contact me and I will send what you need.</span></div><div class="mu-cta-actions"><a class="mu-btn mu-btn-green" href="mailto:alqahtanimeshal96@gmail.com?subject=Mu%27ashir%20data%20request%3A%20Saudi%20regions">Email</a><a class="mu-btn mu-btn-outline" href="https://wa.me/966566977946" target="_blank" rel="noopener">WhatsApp</a><a class="mu-btn mu-btn-outline" href="https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3" target="_blank" rel="noopener">LinkedIn</a></div></div>`
 odp = FileAttachment("data/odp.csv").csv({typed: true})
 ometa = FileAttachment("data/odp.json").json()
 themeLabels = ({hospitals_beds: "Hospitals and beds", workforce: "Health workforce", primary_care: "Primary care", activity: "Hospital activity", births: "Births", insurance: "Health insurance", emergency_services: "Red Crescent", registered_practitioners: "Registered practitioners", communicable_disease: "Infectious diseases", prevention: "Prevention", finance: "Health spending", hajj: "Hajj health"})
@@ -525,8 +469,7 @@ regYears.length ? html`<h3>${region}: trend</h3>` : html``
 ```{ojs}
 //| echo: false
 html`<div class="mu-use"><b>Source.</b> Saudi Open Data Platform (open.data.gov.sa), ${m.publishers.join(", ")}. Licensed under the <a href="https://open.data.gov.sa/en/pages/policies/license">Saudi Open Data License</a>. Curated by Mu'ashir from these datasets:
-<ul>${m.sources.map(([id, t, u]) => html`<li><a href="${u}">${t}</a> <span class="mu-src">(${id})</span></li>`)}</ul>
-Download every series as one file: <a href="api/v1/odp.csv">api/v1/odp.csv</a>.</div>`
+<ul>${m.sources.map(([id, t, u]) => html`<li><a href="${u}">${t}</a> <span class="mu-src">(${id})</span></li>`)}</ul></div>${ctaRegions}`
 ```
 
 <details><summary>Data table</summary>
@@ -598,12 +541,13 @@ def main():
     cfg["website"]["navbar"]["left"] = [
         {"href": "index.qmd", "text": "Home"},
         {"href": "dashboard.qmd", "text": "Dashboard"},
+        {"href": "insights.qmd", "text": "Insights"},
         {"text": "Indicators", "menu": menu},
         {"text": "Countries", "menu": [{"href": f"countries/{c.lower()}.qmd", "text": names[c]}
                                        for c in countries["groups"]["gcc"]]},
         *([{"href": "regions.qmd", "text": "Saudi regions"}] if has_odp else []),
         *([{"href": "causes.qmd", "text": "Burden of disease"}] if has_gbd else []),
-        {"href": "api.qmd", "text": "Use the data"},
+        {"href": "contact.qmd", "text": "Get the data"},
         {"href": "methods.qmd", "text": "Methods"},
         {"href": "about.qmd", "text": "About"},
     ]

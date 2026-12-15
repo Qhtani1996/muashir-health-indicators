@@ -150,8 +150,9 @@ Saudi Arabia has won the battles of the last generation, like child survival and
 
 <div class="mu-hero-actions">
 <a class="mu-btn mu-btn-green" href="dashboard.html">Open the full dashboard</a>
-<a class="mu-btn mu-btn-outline" href="indicators/index.html">All 18 indicators</a>
-<a class="mu-btn mu-btn-outline" href="api.html">Use the data</a>
+<a class="mu-btn mu-btn-outline" href="insights.html">Insights</a>
+<a class="mu-btn mu-btn-outline" href="indicators/index.html">All indicators</a>
+<a class="mu-btn mu-btn-outline" href="contact.html">Get the data</a>
 </div>
 
 <p class="mu-src">Figures update automatically each month from WHO, the World Bank, the UN SDG database and IHME. Numbers in the text are calculated from the latest data. See <a href="methods.html">methods and sources</a>.</p>

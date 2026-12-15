@@ -3,7 +3,6 @@ project:
   output-dir: _site
   resources:
   - data/*
-  - api/**
   - assets/*.js
   - assets/*.svg
   - favicon.svg
@@ -20,6 +19,8 @@ website:
       text: Home
     - href: dashboard.qmd
       text: Dashboard
+    - href: insights.qmd
+      text: Insights
     - text: Indicators
       menu:
       - href: indicators/index.qmd
@@ -84,8 +85,8 @@ website:
       text: Saudi regions
     - href: causes.qmd
       text: Burden of disease
-    - href: api.qmd
-      text: Use the data
+    - href: contact.qmd
+      text: Get the data
     - href: methods.qmd
       text: Methods
     - href: about.qmd
@@ -97,7 +98,7 @@ website:
       Global Database, IHME Global Burden of Disease (non-commercial), and the [Saudi
       Open Data Platform](https://open.data.gov.sa) under the [Saudi Open Data License](https://open.data.gov.sa/en/pages/policies/license).
       Not endorsed by any data provider.'
-    right: Free and non-commercial · [Data API](/api.html) · [Code on GitHub](https://github.com/Qhtani1996/muashir-health-indicators)
+    right: Free and non-commercial · [Get the data](/contact.html) · [LinkedIn](https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3)
   favicon: favicon.svg
 format:
   html:

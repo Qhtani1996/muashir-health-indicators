@@ -23,7 +23,7 @@ html`<section class="mu-hero mu-hero-wide">
     <p>Life expectancy, mortality, burden of disease and health system indicators from WHO, the World Bank, the UN and IHME, compared across the Gulf, the Arab region and global benchmarks. Free, citable and updated every month.</p>
     <div class="mu-hero-actions">
       <a class="mu-btn mu-btn-sand" href="indicators/index.html">Explore indicators</a>
-      <a class="mu-btn mu-btn-ghost" href="api.html">Use the data API</a>
+      <a class="mu-btn mu-btn-ghost" href="contact.html">Get the data</a>
     </div>
   </div>
   <div class="mu-hero-stats">
@@ -87,10 +87,10 @@ html`<div class="mu-list">${site.gcc.map(c => html`<a class="mu-list-item" href=
 <span>Deaths and healthy years lost in Saudi Arabia since 1980, by age, from the Global Burden of Disease study.</span>
 </a>
 
-<a class="mu-promo mu-promo-light" href="api.html">
+<a class="mu-promo mu-promo-light" href="contact.html">
 <span class="mu-promo-kicker">For analysts</span>
-<b>Use the data directly</b>
-<span>Read any indicator straight into Python, R, Excel, Power BI or a web page, or embed a live chart.</span>
+<b>Get the data for your work</b>
+<span>Any series as a clean file or a live link for Excel, Power BI, R or Python, plus embeddable charts. Get in touch.</span>
 </a>
 :::
 
@@ -107,7 +107,7 @@ html`<div class="mu-cols">${cats.map(cat => html`<div class="mu-col"><h3>${cat}<
 
 ```{ojs}
 //| echo: false
-md`<p class="mu-note">Download [everything as one CSV](api/v1/all.csv), or see [methods and sources](methods.html) for definitions, licences and why sources differ.</p>`
+md`<p class="mu-note">Want any of this data for your own work? [Get in touch](contact.html). See [methods and sources](methods.html) for definitions, licences and why sources differ.</p>`
 ```
 
 :::

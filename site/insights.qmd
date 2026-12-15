@@ -1,0 +1,284 @@
+---
+title: "Insights"
+subtitle: "Six ways of looking at Saudi health data: rank shifts, Saudization, regions and outbreaks."
+---
+
+```{ojs}
+//| echo: false
+import {fmt, COLORS} from "./assets/mu.js"
+site = FileAttachment("data/site.json").json()
+odp = FileAttachment("data/odp.csv").csv({typed: true})
+gcc = site.gcc
+rankable = Object.entries(site.indicators).filter(([k, m]) => m.better !== "neutral")
+files = ({
+  life_expectancy: FileAttachment("data/life_expectancy.csv"), hale: FileAttachment("data/hale.csv"),
+  life_expectancy_60: FileAttachment("data/life_expectancy_60.csv"), under5_mortality: FileAttachment("data/under5_mortality.csv"),
+  infant_mortality: FileAttachment("data/infant_mortality.csv"), neonatal_mortality: FileAttachment("data/neonatal_mortality.csv"),
+  maternal_mortality: FileAttachment("data/maternal_mortality.csv"), adult_mortality: FileAttachment("data/adult_mortality.csv"),
+  ncd_mortality: FileAttachment("data/ncd_mortality.csv"), crude_death_rate: FileAttachment("data/crude_death_rate.csv"),
+  suicide_rate: FileAttachment("data/suicide_rate.csv"), road_traffic_deaths: FileAttachment("data/road_traffic_deaths.csv"),
+  uhc_index: FileAttachment("data/uhc_index.csv"), physicians_density: FileAttachment("data/physicians_density.csv"),
+  measles_immunization: FileAttachment("data/measles_immunization.csv"), skilled_birth_attendance: FileAttachment("data/skilled_birth_attendance.csv")
+})
+series = {
+  const out = {};
+  for (const [k, m] of rankable) {
+    if (!files[k]) continue;
+    const rows = await files[k].csv({typed: true});
+    out[k] = rows.filter(d => d.source === m.primary && d.sex === "both" && gcc.includes(d.iso3));
+  }
+  return out;
+}
+fullW = width
+// spread labels vertically (in pixels) so they never overlap
+spread = (pts, yScale, gap = 14) => {
+  const out = pts.map(p => ({...p, py: yScale(p.value)})).sort((a, b) => a.py - b.py);
+  for (let i = 1; i < out.length; i++) if (out[i].py - out[i - 1].py < gap) out[i].py = out[i - 1].py + gap;
+  return out.map(p => ({...p, ly: yScale.invert(p.py)}));
+}
+halfW = width >= 1200 ? Math.floor((width - 40) / 2) : width
+```
+
+::: {.mu-insight}
+## 1. Saudi Arabia's GCC rank, year by year
+
+<p class="mu-note">Each cell is Saudi Arabia's rank among the six GCC countries that year (1 = best). Green is near the top, sand and clay near the bottom. Years where fewer than four GCC countries report are left blank.</p>
+
+```{ojs}
+//| echo: false
+rankCells = {
+  const cells = [];
+  for (const [k, rows] of Object.entries(series)) {
+    const m = site.indicators[k];
+    for (const [year, g] of d3.groups(rows, d => d.year)) {
+      if (g.length < 4 || !g.some(d => d.iso3 === "SAU")) continue;
+      const sorted = [...g].sort((a, b) => m.better === "lower" ? a.value - b.value : b.value - a.value);
+      cells.push({ind: m.short, year, rank: sorted.findIndex(d => d.iso3 === "SAU") + 1, of: g.length,
+                  value: g.find(d => d.iso3 === "SAU").value, unit: m.unit, decimals: m.decimals});
+    }
+  }
+  return cells;
+}
+Plot.plot({
+  width: fullW, height: 28 * new Set(rankCells.map(d => d.ind)).size + 60, marginLeft: 190, marginBottom: 30,
+  x: {label: null, tickFormat: "d", ticks: 12, type: "band", padding: 0.06},
+  y: {label: null, domain: rankable.map(([k, m]) => m.short).filter(n => rankCells.some(d => d.ind === n))},
+  color: {type: "ordinal", domain: [1, 2, 3, 4, 5, 6], range: ["#0b7a55", "#5aa684", "#cfd8d3", "#e8dcb8", "#d8b44a", "#c2701c"], legend: true, label: "Saudi GCC rank"},
+  marks: [
+    Plot.cell(rankCells, {x: "year", y: "ind", fill: "rank", inset: 1, rx: 3}),
+    Plot.text(rankCells, {x: "year", y: "ind", text: "rank", fill: d => d.rank <= 2 || d.rank === 6 ? "#fff" : "#1d2622", fontSize: 10}),
+    Plot.tip(rankCells, Plot.pointer({x: "year", y: "ind", title: d => `${d.ind}, ${d.year}\nSaudi Arabia: ${fmt(d.value, d.decimals)} ${d.unit}\nRank ${d.rank} of ${d.of} in the GCC`}))
+  ]
+})
+```
+:::
+
+::: {.mu-two .mu-two-even}
+::: {.mu-pane .mu-insight}
+## 2. The race since 2000
+
+```{ojs}
+//| echo: false
+slopeInds = rankable.filter(([k]) => series[k])
+viewof slopeName = Inputs.select(slopeInds.map(([k, m]) => m.short), {label: "Indicator", value: "Life expectancy"})
+slopeKey = slopeInds.find(([k, m]) => m.short === slopeName)[0]
+slopeMeta = site.indicators[slopeKey]
+slopeData = {
+  const rows = series[slopeKey];
+  const out = [];
+  for (const iso of gcc) {
+    const s = rows.filter(d => d.iso3 === iso).sort((a, b) => a.year - b.year);
+    if (s.length < 2) continue;
+    const a = s.find(d => d.year >= 2000) ?? s[0], b = s.at(-1);
+    out.push({iso, name: site.countries[iso].name.replace("United Arab Emirates", "UAE"), period: "start", year: a.year, value: a.value},
+             {iso, name: site.countries[iso].name.replace("United Arab Emirates", "UAE"), period: "end", year: b.year, value: b.value});
+  }
+  return out;
+}
+md`<p class="mu-note">Each line joins a country's first value (from 2000) with its latest. ${slopeMeta.better === "lower" ? "Lower is better." : "Higher is better."} Saudi Arabia is in green.</p>`
+```
+
+```{ojs}
+//| echo: false
+{
+  const h = 420, mt = 30, mb = 30;
+  const ext = d3.extent(slopeData, d => d.value), pad = (ext[1] - ext[0]) * 0.08 || 1;
+  const y = d3.scaleLinear([ext[0] - pad, ext[1] + pad], [h - mb, mt]);
+  const lab = period => spread(slopeData.filter(d => d.period === period), y, 15);
+  return Plot.plot({
+    width: halfW, height: h, marginLeft: 130, marginRight: 130, marginTop: mt, marginBottom: mb,
+    x: {domain: ["start", "end"], tickFormat: p => p === "start" ? "2000" : "Latest", label: null, inset: 10},
+    y: {label: slopeMeta.unit, grid: true, domain: y.domain()},
+    marks: [
+      Plot.line(slopeData, {x: "period", y: "value", z: "iso", stroke: d => d.iso === "SAU" ? COLORS.focus : COLORS.gcc, strokeWidth: d => d.iso === "SAU" ? 3.5 : 1.5}),
+      Plot.dot(slopeData, {x: "period", y: "value", fill: d => d.iso === "SAU" ? COLORS.focus : COLORS.gcc, r: 4.5}),
+      Plot.text(lab("start"), {x: "period", y: "ly", text: d => `${d.name} ${fmt(d.value, slopeMeta.decimals)}`, dx: -10, textAnchor: "end", fill: d => d.iso === "SAU" ? COLORS.focus : "#5f6b66", fontWeight: 600, fontSize: 11}),
+      Plot.text(lab("end"), {x: "period", y: "ly", text: d => `${fmt(d.value, slopeMeta.decimals)} ${d.name}`, dx: 10, textAnchor: "start", fill: d => d.iso === "SAU" ? COLORS.focus : "#5f6b66", fontWeight: 600, fontSize: 11})
+    ]
+  });
+}
+```
+:::
+::: {.mu-pane .mu-insight}
+## 3. Saudization of the health workforce
+
+```{ojs}
+//| echo: false
+prof = ({workforce_physicians_saudi_pct: "Physicians", workforce_nurses_saudi_pct: "Nurses", workforce_pharmacists_saudi_pct: "Pharmacists",
+         workforce_dentists_saudi_pct: "Dentists", workforce_allied_health_saudi_pct: "Allied health", workforce_midwives_saudi_pct: "Midwives"})
+viewof wfSectorLabel = Inputs.radio(["All sectors", "Ministry of Health", "Private"], {label: "Sector", value: "All sectors"})
+wfSector = ({"All sectors": "total", "Ministry of Health": "moh", "Private": "private"})[wfSectorLabel]
+wf = odp.filter(d => prof[d.indicator_id] && d.geography_level === "national" && d.sector === wfSector).map(d => ({...d, prof: prof[d.indicator_id]}))
+md`<p class="mu-note">Share of each profession who are Saudi nationals, ${wfSectorLabel.toLowerCase()}. Source: Ministry of Health statistical yearbooks via the Saudi Open Data Platform.</p>`
+```
+
+```{ojs}
+//| echo: false
+{
+  const last = d3.groups(wf, d => d.prof).map(([p, v]) => v.sort((a, b) => a.year - b.year).at(-1));
+  const pal = ["#0b7a55", "#e07a1f", "#6a4ce2", "#2f8fbf", "#c2185b", "#8c6d1f"];
+  const names = Object.values(prof);
+  const yS = d3.scaleLinear([0, 100], [420 - 30, 30]);
+  const lab = spread(last, yS, 14);
+  return Plot.plot({
+    width: halfW, height: 420, marginRight: 140, marginTop: 30, marginBottom: 30,
+    x: {label: null, tickFormat: "d", ticks: d3.range(2017, 2025)},
+    y: {label: "% Saudi", domain: [0, 100], grid: true},
+    color: {domain: names, range: pal},
+    marks: [
+      Plot.lineY(wf, {x: "year", y: "value", stroke: "prof", strokeWidth: d => d.prof === "Physicians" ? 3.5 : 2, curve: "monotone-x"}),
+      Plot.dot(last, {x: "year", y: "value", fill: "prof", r: 4}),
+      Plot.text(lab, {x: "year", y: "ly", text: d => `${d.prof} ${fmt(d.value, 0)}%`, dx: 8, textAnchor: "start", fill: "prof", fontWeight: 600, fontSize: 11}),
+      Plot.tip(wf, Plot.pointer({x: "year", y: "value", stroke: "prof", title: d => `${d.prof}, ${d.year}: ${fmt(d.value, 1)}% Saudi`}))
+    ]
+  });
+}
+```
+:::
+:::
+
+::: {.mu-two .mu-two-even}
+::: {.mu-pane .mu-insight}
+## 4. The Kingdom as a grid
+
+```{ojs}
+//| echo: false
+tiles = [
+  {r: "Al Jawf", x: 1, y: 0}, {r: "Northern Borders", x: 2, y: 0},
+  {r: "Tabuk", x: 0, y: 1}, {r: "Hail", x: 1, y: 1}, {r: "Qassim", x: 2, y: 1}, {r: "Eastern Province", x: 3, y: 1},
+  {r: "Madinah", x: 0, y: 2}, {r: "Riyadh", x: 2, y: 2},
+  {r: "Makkah", x: 0, y: 3}, {r: "Al Baha", x: 1, y: 3},
+  {r: "Jazan", x: 0, y: 4}, {r: "Asir", x: 1, y: 4}, {r: "Najran", x: 2, y: 4}
+]
+regInds = {
+  const ids = [...new Set(odp.filter(d => d.geography_level === "region").map(d => d.indicator_id))];
+  return ids.map(id => { const r = odp.find(d => d.indicator_id === id); return {id, name: r.indicator_en, unit: r.unit}; });
+}
+viewof mapName = Inputs.select(regInds.map(d => d.name), {label: "Indicator", value: regInds.find(d => d.id === "hospital_beds")?.name})
+mapInd = regInds.find(d => d.name === mapName)
+mapRows = {
+  const rows = odp.filter(d => d.indicator_id === mapInd.id && d.geography_level === "region");
+  const sectors = [...new Set(rows.map(d => d.sector))];
+  const sec = sectors.includes("total") ? "total" : sectors[0];
+  const r2 = rows.filter(d => d.sector === sec && d.sex === "both" && d.nationality === "all");
+  const y = d3.max(r2, d => d.year);
+  return r2.filter(d => d.year === y);
+}
+md`<p class="mu-note">${mapName}, ${mapRows[0]?.year} (${mapRows[0]?.sector === "total" ? "all sectors" : mapRows[0]?.sector === "moh" ? "Ministry of Health" : mapRows[0]?.sector}). A schematic grid: each square is a region, placed roughly where it sits on the map. Darker green means a higher value.</p>`
+```
+
+```{ojs}
+//| echo: false
+{
+  const val = new Map(mapRows.map(d => [d.region_en, d.value]));
+  const data = tiles.map(t => ({...t, value: val.get(t.r)}));
+  const ext = d3.extent(mapRows, d => d.value);
+  return Plot.plot({
+    width: Math.min(halfW, 520), height: Math.min(halfW, 520) * 1.05, margin: 10, axis: null,
+    x: {domain: [0, 1, 2, 3], type: "band", padding: 0.06}, y: {domain: [0, 1, 2, 3, 4], type: "band", padding: 0.06},
+    color: {type: "sqrt", domain: ext, range: ["#e3f1ea", "#0e3b2e"], legend: true, label: mapInd.unit === "count" ? "number" : mapInd.unit, width: 300},
+    marks: [
+      Plot.cell(data, {x: "x", y: "y", fill: d => d.value, rx: 10, fillOpacity: d => d.ghost ? 0.55 : 1}),
+      Plot.text(data.filter(d => !d.ghost), {x: "x", y: "y", text: d => d.r.replace("Northern Borders", "N. Borders").replace("Eastern Province", "Eastern"), dy: -8, fill: d => d.value > (ext[0] + ext[1]) / 2.2 ? "#fff" : "#0e3b2e", fontWeight: 600, fontSize: 12}),
+      Plot.text(data.filter(d => !d.ghost), {x: "x", y: "y", text: d => d.value == null ? "–" : fmt(d.value, d.value < 100 ? 1 : 0), dy: 10, fill: d => d.value > (ext[0] + ext[1]) / 2.2 ? "#fff" : "#0e3b2e", fontSize: 12}),
+      Plot.tip(data.filter(d => !d.ghost), Plot.pointer({x: "x", y: "y", title: d => `${d.r}: ${d.value == null ? "no data" : fmt(d.value, 1)}`}))
+    ]
+  });
+}
+```
+:::
+::: {.mu-pane .mu-insight}
+## 5. Thirteen regions, thirteen trends
+
+```{ojs}
+//| echo: false
+smRows = {
+  const rows = odp.filter(d => d.indicator_id === mapInd.id && d.geography_level === "region");
+  const sectors = [...new Set(rows.map(d => d.sector))];
+  const sec = sectors.includes("total") ? "total" : sectors[0];
+  return rows.filter(d => d.sector === sec && d.sex === "both" && d.nationality === "all").sort((a, b) => a.year - b.year);
+}
+smOrder = d3.groups(smRows, d => d.region_en).sort((a, b) => d3.max(b[1], d => d.value) - d3.max(a[1], d => d.value)).map(d => d[0])
+md`<p class="mu-note">${mapName} in each region over time, ordered from largest to smallest. Each panel has its own scale, so the shape of the trend is easy to compare.</p>`
+```
+
+```{ojs}
+//| echo: false
+{
+  const cols = halfW > 520 ? 4 : 3;
+  const panels = smOrder.map((r, i) => ({r, col: i % cols, row: Math.floor(i / cols)}));
+  const pw = Math.floor(halfW / cols) - 8, ph = 90;
+  const years = d3.extent(smRows, d => d.year);
+  return html`<div class="mu-sm" style="grid-template-columns: repeat(${cols}, 1fr)">${panels.map(p => {
+    const s = smRows.filter(d => d.region_en === p.r);
+    const last = s.at(-1), first = s[0];
+    const up = last && first && last.value >= first.value;
+    return html`<div class="mu-sm-cell"><div class="mu-sm-head"><b>${p.r}</b><span>${last ? fmt(last.value, last.value < 100 ? 1 : 0) : ""}</span></div>${
+      s.length > 1 ? Plot.plot({width: pw, height: ph, margin: 4, marginBottom: 14, axis: null, x: {domain: years},
+        y: {domain: [d3.min(s, d => d.value) * 0.9, d3.max(s, d => d.value) * 1.08]},
+        marks: [Plot.areaY(s, {x: "year", y1: d3.min(s, d => d.value) * 0.9, y2: "value", fill: COLORS.focus, fillOpacity: 0.12, curve: "monotone-x"}),
+                Plot.lineY(s, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 2, curve: "monotone-x"}),
+                Plot.dot([last], {x: "year", y: "value", fill: COLORS.focus, r: 3}),
+                Plot.text([first, last], {x: "year", y: d3.min(s, d => d.value) * 0.9, text: d => String(d.year), dy: 10, fill: "#8a948f", fontSize: 9, textAnchor: d => d === first ? "start" : "end"})]})
+      : html`<p class="mu-note">One year only</p>`}</div>`;
+  })}</div>`;
+}
+```
+:::
+:::
+
+::: {.mu-insight}
+## 6. Outbreak radar: which infections surged, and when
+
+<p class="mu-note">Reported cases of notifiable diseases in Saudi Arabia, each compared with that disease's own typical (median) year. Darker clay means a bigger surge above normal; pale means a normal or quiet year. Hover for case counts.</p>
+
+```{ojs}
+//| echo: false
+outbreak = {
+  const rows = odp.filter(d => /^notifiable_.*_cases$|^visceral_leishmaniasis_cases$|^leprosy_cases$/.test(d.indicator_id) && d.geography_level === "national" && d.sector === "total" && d.sex === "both" && d.nationality === "all");
+  const out = [];
+  for (const [id, g] of d3.groups(rows, d => d.indicator_id)) {
+    const med = d3.median(g, d => d.value);
+    if (!med || g.length < 4 || d3.max(g, d => d.value) < 20) continue;
+    const name = g[0].indicator_en.replace(/^.*cases:\s*/i, "").replace(/^cases:\s*/i, "").replace(/^Reported /, "").replace(/ cases$/i, "").replace(/\(.*\)/, "").trim().replace(/^./, c => c.toUpperCase());
+    for (const d of g) out.push({name, year: d.year, value: d.value, ratio: d.value / med});
+  }
+  return out;
+}
+outbreakOrder = d3.groups(outbreak, d => d.name).sort((a, b) => d3.max(b[1], d => d.ratio) - d3.max(a[1], d => d.ratio)).map(d => d[0])
+Plot.plot({
+  width: fullW, height: 26 * outbreakOrder.length + 70, marginLeft: 230,
+  x: {label: null, type: "band", tickFormat: "d", padding: 0.06}, y: {label: null, domain: outbreakOrder},
+  color: {type: "log", domain: [0.25, 8], range: ["#f7f3ea", "#c2701c"], clamp: true, legend: true, label: "Cases vs the disease's median year", ticks: [0.25, 0.5, 1, 2, 4, 8], tickFormat: d => `${d}×`},
+  marks: [
+    Plot.cell(outbreak, {x: "year", y: "name", fill: "ratio", inset: 1, rx: 3}),
+    Plot.text(outbreak.filter(d => d.ratio >= 2.5), {x: "year", y: "name", text: d => `${fmt(d.ratio, 1)}×`, fill: "#fff", fontSize: 10, fontWeight: 600}),
+    Plot.tip(outbreak, Plot.pointer({x: "year", y: "name", title: d => `${d.name}, ${d.year}\n${fmt(d.value, 0)} cases\n${fmt(d.ratio, 1)}× its median year`}))
+  ]
+})
+```
+:::
+
+<p class="mu-src">Sources: WHO Global Health Observatory, World Bank WDI, UN SDG Global Database (charts 1–2); Saudi Open Data Platform, Ministry of Health statistical yearbooks, under the Saudi Open Data License (charts 3–6). Analysis by Meshal Al-Qahtani.</p>
+
+<div class="mu-cta"><div class="mu-cta-text"><span class="mu-promo-kicker">Need the data?</span><b>Use these numbers in your own work</b><span>Every series behind these charts is available as a clean file or a live link, with the quickest way to use it in your tools.</span></div><div class="mu-cta-actions"><a class="mu-btn mu-btn-green" href="contact.html">Get the data</a><a class="mu-btn mu-btn-outline" href="https://wa.me/966566977946" target="_blank" rel="noopener">WhatsApp</a></div></div>
