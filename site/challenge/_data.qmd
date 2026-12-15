@@ -1,0 +1,15 @@
+```{ojs}
+//| echo: false
+import {entry, dayPage, DAYS, PROMPTS, WEEKS, dayHref, dayNum, weekOf} from "./days.js"
+D = {
+  const [site, odp, le, hale, docs] = await Promise.all([
+    FileAttachment("../data/site.json").json(),
+    FileAttachment("../data/odp.csv").csv({typed: true}),
+    FileAttachment("../data/life_expectancy.csv").csv({typed: true}),
+    FileAttachment("../data/hale.csv").csv({typed: true}),
+    FileAttachment("../data/physicians_density.csv").csv({typed: true}),
+  ]);
+  return {site, odp, le, hale, docs};
+}
+lib = ({Plot, d3, html})
+```

@@ -1,0 +1,77 @@
+/* Mu'ashir chart challenge: gallery and day pages. Brand tokens come from assets/theme.scss. */
+.ch-hero { position: relative; background: var(--mu-ink-green); color: #fff; border-radius: 16px; padding: 34px 32px 30px; margin: 6px 0 18px; overflow: hidden; }
+.ch-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--mu-sand); }
+.ch-hero h1 { color: #fff; font-size: 2.3rem; margin: 2px 0 10px; }
+.ch-hero p { max-width: 760px; opacity: .92; margin: 0 0 14px; font-size: 1.05rem; }
+.ch-hero-ar { font-family: "IBM Plex Sans Arabic", sans-serif; color: var(--mu-sand); font-weight: 600; font-size: 1.1rem; }
+.ch-hero-count { font-family: "IBM Plex Mono", monospace; font-size: .85rem; color: #e9e4d6; }
+.ch-hero-count b { color: var(--mu-sand); font-size: 1.1rem; }
+
+.ch-weeknav { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; flex-wrap: wrap; padding: 10px 0; background: var(--mu-paper); border-bottom: 1px solid var(--mu-line); margin-bottom: 10px; }
+.ch-weeknav a { border: 1px solid var(--mu-line); background: #fff; border-radius: 999px; padding: 3px 12px; font-size: .88rem; color: var(--mu-ink); text-decoration: none; }
+.ch-weeknav a span { font-family: "IBM Plex Mono", monospace; color: var(--mu-sand-deep); font-size: .78rem; margin-right: 4px; }
+.ch-weeknav a:hover { border-color: var(--mu-green); color: var(--mu-green); }
+
+.ch-week { padding-top: 22px; scroll-margin-top: 60px; }
+.ch-week h2 { font-size: 1.7rem; margin-bottom: 4px; }
+.ch-week-n { font-family: "IBM Plex Mono", monospace; font-size: .9rem; color: var(--mu-sand-deep); font-weight: 500; display: block; letter-spacing: .04em; text-transform: uppercase; }
+.ch-week-ar { font-family: "IBM Plex Sans Arabic", sans-serif; font-size: 1.05rem; color: var(--mu-muted); font-weight: 600; margin-left: 8px; }
+.ch-week-intro { color: var(--mu-muted); margin-bottom: 14px; }
+
+.ch-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+@media (min-width: 992px) { .ch-grid { grid-template-columns: 1fr 1fr; } }
+.ch-card { background: #fff; border: 1px solid var(--mu-line); border-radius: 14px; padding: 20px 18px 16px; min-width: 0; }
+.ch-card.ch-full { border: 0; background: transparent; padding: 0; }
+.ch-kicker { font-family: "IBM Plex Mono", monospace; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mu-muted); display: flex; align-items: baseline; gap: 10px; }
+.ch-num { font-size: 2.1rem; line-height: 1; color: var(--mu-sand-deep); font-weight: 600; letter-spacing: 0; }
+.ch-headline { font-family: "IBM Plex Serif", serif; font-weight: 600; color: var(--mu-ink-green); font-size: 1.3rem; line-height: 1.3; margin: 10px 0 6px; }
+.ch-full .ch-headline { font-size: 2rem; margin-top: 12px; }
+.ch-headline a { color: inherit; text-decoration: none; }
+.ch-headline a:hover { color: var(--mu-green); }
+.ch-sub { color: var(--mu-muted); font-size: .93rem; margin: 0 0 8px; }
+.ch-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .82rem; color: var(--mu-ink); margin: 0 0 6px; }
+.ch-legend i, .ch-key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.ch-legend i { border: 1px solid rgba(0,0,0,.08); }
+.ch-chart { margin: 6px 0 8px; overflow-x: auto; }
+.ch-source { font-family: "IBM Plex Mono", monospace; font-size: .74rem; color: var(--mu-muted); border-top: 1px solid var(--mu-line); padding-top: 8px; }
+.ch-more { display: inline-block; margin-top: 8px; font-size: .88rem; font-weight: 600; text-decoration: none; }
+
+.ch-soon { background: transparent; border-style: dashed; }
+.ch-soon-note { font-family: "IBM Plex Mono", monospace; font-size: .8rem; color: var(--mu-muted); margin-top: 8px; }
+
+/* Day 2: pictogram */
+.ch-picto-row { margin-bottom: 10px; }
+.ch-picto-label { font-size: .85rem; color: var(--mu-muted); margin-bottom: 3px; }
+.ch-picto-label b { color: var(--mu-ink); }
+.ch-picto-label.ch-focus b, .ch-picto-label.ch-focus span { color: var(--mu-green); font-weight: 700; }
+.ch-key { font-size: .8rem; color: var(--mu-muted); margin-top: 6px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.ch-key svg { vertical-align: middle; }
+
+/* Day 5: tile map */
+.ch-tiles { display: grid; gap: 6px; }
+.ch-tile { background: var(--mu-paper); border: 1px solid var(--mu-line); border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.ch-tile-name { font-size: .78rem; font-weight: 600; color: var(--mu-ink); line-height: 1.15; }
+.ch-tile-num { font-family: "IBM Plex Serif", serif; font-weight: 600; color: var(--mu-ink-green); font-size: 1.15rem; }
+.ch-tile-bar { display: flex; height: 8px; border-radius: 2px; overflow: hidden; }
+.ch-tile-bar i { display: block; height: 100%; }
+.ch-tile-share { font-size: .72rem; color: var(--mu-muted); }
+
+/* Day page */
+.ch-page { max-width: 900px; margin: 0 auto; }
+.ch-back { font-size: .88rem; font-weight: 600; text-decoration: none; display: inline-block; margin: 8px 0 14px; }
+.ch-notes { display: grid; grid-template-columns: 1fr; gap: 18px; margin: 22px 0; }
+@media (min-width: 768px) { .ch-notes { grid-template-columns: 1fr 1fr; } }
+.ch-notes h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mu-sand-deep); font-family: "IBM Plex Mono", monospace; margin-bottom: 4px; }
+.ch-notes p { margin: 0; }
+.ch-cta { background: var(--mu-sand-light); border-left: 4px solid var(--mu-sand); border-radius: 8px; padding: 12px 16px; margin: 24px 0; }
+.ch-pager { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--mu-line); padding-top: 12px; font-size: .9rem; font-weight: 600; }
+.ch-pager a { text-decoration: none; }
+.ch-soon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-top: 14px; }
+.ch-soon-grid .ch-card { min-height: 0; padding: 12px 14px; }
+.ch-soon-grid .ch-num { font-size: 1.4rem; color: var(--mu-muted); }
+.ch-key span { margin-right: 10px; }
+@media (max-width: 600px) {
+  .ch-full .ch-headline { font-size: 1.5rem; }
+  .ch-hero { padding: 24px 20px; } .ch-hero h1 { font-size: 1.7rem; }
+  .ch-tile { padding: 6px 7px; } .ch-tile-name { font-size: .68rem; } .ch-tile-num { font-size: .95rem; } .ch-tile-share { font-size: .64rem; }
+}
