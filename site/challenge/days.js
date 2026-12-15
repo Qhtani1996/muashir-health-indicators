@@ -269,6 +269,200 @@ function day6(D, {Plot}, width) {
   });
 }
 
+// ---- Week 2 helpers -----------------------------------------------------------
+// Countries only (no World, Arab World or income groups), both sexes, one source.
+const countries = (D, rows, source) => rows.filter(d => d.source === source && d.sex === "both" && d.group !== "aggregate");
+const worldRow = (rows, source, year) => rows.find(d => d.source === source && d.sex === "both" && d.iso3 === "WLD" && (year == null || d.year === year));
+const fillOf = d => (d.iso3 === "SAU" ? GREEN : d.group === "gcc" ? GREY : LIGHT);
+
+// ---- Day 7 · Multiscale: one measure, three zoom levels ----------------------
+function multiscale(D) {
+  const intl = latestBy(countries(D, D.beds, "world_bank")).sort((a, b) => b.value - a.value);
+  const nat = D.odp.filter(d => d.indicator_id === "hospital_beds" && d.geography_level === "national" && d.sector !== "total");
+  const year = d3max(nat.filter(d => d.sector === "other_gov").map(d => d.year));
+  const sectors = SECTORS.map(s => ({...s, value: nat.find(d => d.sector === s.key && d.year === year)?.value ?? 0}));
+  const total = sectors.reduce((a, s) => a + s.value, 0);
+  const regions = beds(D).regions.sort((a, b) => b.total - a.total);
+  return {intl, year, sectors, total, regions, regionYear: beds(D).year};
+}
+function day7(D, {Plot, html}, width) {
+  const m = multiscale(D);
+  const cols = width >= 760 ? 3 : 1, pw = cols === 3 ? Math.floor((width - 40) / 3) : width;
+  const panel = (k, title, chart) => html`<div class="ch-ms-panel"><div class="ch-ms-k">${k}</div><div class="ch-ms-t">${title}</div>${chart}</div>`;
+  const a = Plot.plot({
+    width: pw, height: m.intl.length * 15 + 30, marginLeft: 92, marginRight: 30, marginTop: 22, style: {fontSize: "10.5px"},
+    x: {axis: "top", grid: true, label: null, ticks: 4}, y: {domain: m.intl.map(d => short(d.country).replace(", Islamic Rep.", "").replace(", Arab Rep.", "").replace(", Rep.", "")), label: null, tickSize: 0},
+    marks: [
+      Plot.barX(m.intl, {y: d => short(d.country).replace(", Islamic Rep.", "").replace(", Arab Rep.", "").replace(", Rep.", ""), x: "value", fill: fillOf, insetTop: 2, insetBottom: 2}),
+      Plot.text(m.intl.filter(d => d.iso3 === "SAU"), {y: d => short(d.country), x: "value", text: d => fmt(d.value, 1), dx: 4, textAnchor: "start", fill: GREEN, fontWeight: 700}),
+      Plot.tip(m.intl, Plot.pointerY({y: d => short(d.country).replace(", Islamic Rep.", "").replace(", Arab Rep.", "").replace(", Rep.", ""), x: "value", title: d => `${d.country}, ${d.year}\n${fmt(d.value, 1)} beds per 1,000 people`})),
+    ],
+  });
+  const b = Plot.plot({
+    width: pw, height: 230, marginLeft: 10, marginRight: 10, marginTop: 10, marginBottom: 10, style: {fontSize: "11px"},
+    x: {axis: null, domain: [0, 1]}, y: {axis: null, domain: [0, m.total]},
+    marks: [
+      Plot.rectY(m.sectors.map((s, i) => ({...s, y1: m.sectors.slice(0, i).reduce((a, t) => a + t.value, 0)})),
+        {x1: 0.25, x2: 0.75, y1: "y1", y2: d => d.y1 + d.value, fill: "color", stroke: "white", strokeWidth: 2}),
+      Plot.text(m.sectors.map((s, i) => ({...s, mid: m.sectors.slice(0, i).reduce((a, t) => a + t.value, 0) + s.value / 2})),
+        {x: 0.5, y: "mid", text: d => `${d.label}\n${fmt(d.value)} · ${pct(d.value / m.total)}`, fill: d => (d.color === SAND ? INK : "white"), fontWeight: 600, lineHeight: 1.2}),
+    ],
+  });
+  const c = Plot.plot({
+    width: pw, height: m.regions.length * 17 + 30, marginLeft: 104, marginRight: 40, marginTop: 22, style: {fontSize: "10.5px"},
+    x: {axis: "top", grid: true, label: null, ticks: 3, tickFormat: "s"}, y: {domain: m.regions.map(d => d.region), label: null, tickSize: 0},
+    marks: [
+      Plot.barX(m.regions, {y: "region", x: "moh", fill: GREEN, insetTop: 2, insetBottom: 2}),
+      Plot.barX(m.regions, {y: "region", x1: "moh", x2: "total", fill: INK_GREEN, insetTop: 2, insetBottom: 2}),
+      Plot.text(m.regions, {y: "region", x: "total", text: d => fmt(d.total / 1000, 1) + "k", dx: 4, textAnchor: "start", fill: MUTED}),
+      Plot.tip(m.regions, Plot.pointerY({y: "region", x: "total", title: d => `${d.region}\nMOH ${fmt(d.moh)} · private ${fmt(d.priv)}`})),
+    ],
+  });
+  return html`<div class="ch-ms" style="grid-template-columns: repeat(${cols}, minmax(0, 1fr));">
+    ${panel("1 · World", "Beds per 1,000 people, latest year", a)}
+    ${panel("2 · Saudi Arabia", `All ${fmt(m.total)} hospital beds by sector, ${m.year}`, b)}
+    ${panel("3 · Regions", `MOH (green) and private (dark) beds, ${m.regionYear}`, c)}
+  </div>`;
+}
+
+// ---- Day 8 · Circular: 25 years of under-5 mortality ------------------------
+function u5(D) {
+  const src = D.site.indicators.under5_mortality.primary;
+  const sau = D.u5.filter(d => d.source === src && d.sex === "both" && d.iso3 === "SAU" && d.year >= 2000).sort((a, b) => a.year - b.year);
+  const wld = D.u5.filter(d => d.source === src && d.sex === "both" && d.iso3 === "WLD" && d.year >= 2000).sort((a, b) => a.year - b.year);
+  return {sau, wld, first: sau[0], last: sau.at(-1)};
+}
+function day8(D, {d3, html}, width) {
+  const {sau, wld} = u5(D);
+  const size = Math.min(width, 560), r0 = size * 0.16, r1 = size / 2 - 44;
+  const max = d3.max(wld.concat(sau), d => d.value);
+  const r = d3.scaleRadial([0, max], [r0, r1]);
+  const a = d3.scaleBand(sau.map(d => d.year), [0, 2 * Math.PI]).padding(0.12);
+  const arc = d3.arc().innerRadius(r0).outerRadius(d => r(d.value)).startAngle(d => a(d.year)).endAngle(d => a(d.year) + a.bandwidth()).padAngle(0.01).cornerRadius(2);
+  const world = new Map(wld.map(d => [d.year, d.value]));
+  const svg = d3.create("svg").attr("width", size).attr("height", size).attr("viewBox", [-size / 2, -size / 2, size, size]).attr("role", "img")
+    .style("font", "11px 'IBM Plex Sans', sans-serif").style("display", "block").style("margin", "0 auto");
+  for (const t of r.ticks(4).slice(1)) {
+    svg.append("circle").attr("r", r(t)).attr("fill", "none").attr("stroke", "#e6dfcf");
+    svg.append("text").attr("y", -r(t) - 2).attr("text-anchor", "middle").attr("fill", MUTED).attr("font-size", 9.5).text(t);
+  }
+  svg.append("g").selectAll("path").data(sau).join("path").attr("d", arc).attr("fill", GREEN)
+    .attr("fill-opacity", (d, i) => 0.35 + 0.65 * (i / (sau.length - 1)))
+    .append("title").text(d => `${d.year}: ${fmt(d.value, 1)} per 1,000 live births (world ${fmt(world.get(d.year), 1)})`);
+  const wl = d3.lineRadial().angle(d => a(d.year) + a.bandwidth() / 2).radius(d => r(d.value)).curve(d3.curveCardinalClosed.tension(0.6));
+  svg.append("path").attr("d", d3.lineRadial().angle(d => a(d.year) + a.bandwidth() / 2).radius(d => r(d.value))(wld.filter(d => world.has(d.year) && a(d.year) != null)))
+    .attr("fill", "none").attr("stroke", INK).attr("stroke-width", 1.25).attr("stroke-dasharray", "4 3");
+  for (const d of sau.filter((d, i) => i % 4 === 0 || i === sau.length - 1)) {
+    const ang = a(d.year) + a.bandwidth() / 2 - Math.PI / 2, rr = r1 + 16;
+    svg.append("text").attr("x", Math.cos(ang) * rr).attr("y", Math.sin(ang) * rr).attr("dy", "0.35em").attr("text-anchor", "middle").attr("fill", MUTED).text(d.year);
+  }
+  svg.append("text").attr("text-anchor", "middle").attr("dy", "-0.2em").attr("font-family", "IBM Plex Serif").attr("font-size", size * 0.06).attr("font-weight", 600).attr("fill", GREEN).text(fmt(sau.at(-1).value, 1));
+  svg.append("text").attr("text-anchor", "middle").attr("dy", "1.3em").attr("fill", MUTED).attr("font-size", 10).text(`in ${sau.at(-1).year}`);
+  return svg.node();
+}
+
+// ---- Day 9 · Wealth: health spending vs life expectancy ---------------------
+function wealth(D) {
+  const sp = countries(D, D.spend, "world_bank"), le = countries(D, D.le, "world_bank");
+  const year = d3max(sp.filter(d => d.iso3 === "SAU").map(d => d.year));
+  const pts = [...new Set(sp.map(d => d.iso3))].map(iso => {
+    const a = sp.find(d => d.iso3 === iso && d.year === year), b = le.find(d => d.iso3 === iso && d.year === year);
+    return a && b ? {iso3: iso, group: a.group, country: short(a.country).replace(/, (Islamic|Arab) Rep\.|, Rep\./, ""), spend: a.value, le: b.value} : null;
+  }).filter(Boolean);
+  return {year, pts};
+}
+function day9(D, {Plot}, width) {
+  const {pts} = wealth(D);
+  const label = pts.filter(d => d.iso3 === "SAU" || (width >= 520 ? d.group === "gcc" || ["USA", "JPN", "GBR", "YEM", "MYS"].includes(d.iso3) : ["USA", "JPN", "YEM", "QAT"].includes(d.iso3)));
+  return Plot.plot({
+    width, height: Math.min(460, width * 0.75), marginLeft: 44, marginRight: 20, marginBottom: 40, style: {fontSize: "11px"},
+    x: {label: "Health spending, % of GDP →", grid: true, nice: true}, y: {label: "↑ Life expectancy (years)", grid: true, nice: true},
+    marks: [
+      Plot.dot(pts.filter(d => d.iso3 !== "SAU"), {x: "spend", y: "le", r: 5.5, fill: fillOf, stroke: "white"}),
+      Plot.dot(pts.filter(d => d.iso3 === "SAU"), {x: "spend", y: "le", r: 7.5, fill: GREEN, stroke: "white", strokeWidth: 1.5}),
+      Plot.text(label, {x: "spend", y: "le", text: "country", dy: -10, fill: d => (d.iso3 === "SAU" ? GREEN : MUTED), fontWeight: d => (d.iso3 === "SAU" ? 700 : 500)}),
+      Plot.tip(pts, Plot.pointer({x: "spend", y: "le", title: d => `${d.country}\nHealth spending ${fmt(d.spend, 1)}% of GDP\nLife expectancy ${fmt(d.le, 1)} years`})),
+    ],
+  });
+}
+
+// ---- Day 10 · Pop culture: heat illness at Hajj ------------------------------
+// Hajj fell in these Gregorian months (the Hijri calendar moves about 11 days earlier each year).
+const HAJJ_MONTH = {2017: "Aug", 2018: "Aug", 2019: "Aug", 2020: "Jul", 2021: "Jul", 2022: "Jul", 2023: "Jun", 2024: "Jun", 2025: "Jun", 2026: "May"};
+function hajj(D) {
+  const rows = D.odp.filter(d => d.theme === "hajj" && d.geography_level === "national");
+  const years = [...new Set(rows.map(d => d.year))].sort();
+  const heat = years.map(y => ({year: y, value: rows.find(d => d.indicator_id === "hajj_heat_exhaustion_cases" && d.year === y)?.value ?? null,
+    month: HAJJ_MONTH[y], restricted: y === 2020 || y === 2021})).filter(d => d.value != null);
+  return {heat};
+}
+function day10(D, {Plot}, width) {
+  const {heat} = hajj(D);
+  return Plot.plot({
+    width, height: 340, marginLeft: 50, marginTop: 34, marginBottom: 46, style: {fontSize: "12px"},
+    x: {domain: heat.map(d => d.year), label: null, tickFormat: d => `${d}`, padding: 0.25},
+    y: {label: "↑ Heat illness cases", grid: true, tickFormat: "s"},
+    marks: [
+      Plot.barY(heat, {x: "year", y: "value", fill: d => (d.value === d3max(heat.map(h => h.value)) ? "#c2701c" : SAND), rx: 2}),
+      Plot.text(heat, {x: "year", y: "value", text: d => (d.restricted ? (width < 520 ? "–" : "few pilgrims") : fmt(d.value)), dy: -10, fill: INK, fontWeight: 600}),
+      Plot.axisX({tickSize: 0, fontWeight: 600, tickFormat: "d"}),
+      Plot.axisX({tickSize: 0, tickFormat: d => HAJJ_MONTH[d] ? `Hajj in ${HAJJ_MONTH[d]}` : "", dy: 16, fill: MUTED, fontSize: 10.5}),
+      Plot.ruleY([0]),
+      Plot.tip(heat, Plot.pointerX({x: "year", y: "value", title: d => `Hajj ${d.year} (${d.month})\n${fmt(d.value)} heat illness cases`})),
+    ],
+  });
+}
+
+// ---- Day 11 · Physical: road traffic deaths, 2000 to latest -----------------
+function roads(D) {
+  const rows = countries(D, D.rtd, "who_gho");
+  const end = d3max(rows.filter(d => d.iso3 === "SAU").map(d => d.year));
+  const out = [...new Set(rows.map(d => d.iso3))].map(iso => {
+    const a = rows.find(d => d.iso3 === iso && d.year === 2000), b = rows.find(d => d.iso3 === iso && d.year === end);
+    return a && b ? {iso3: iso, group: a.group, country: short(a.country).replace(/, (Islamic|Arab) Rep\.|, Rep\./, ""), v0: a.value, v1: b.value} : null;
+  }).filter(Boolean).sort((a, b) => b.v1 - a.v1);
+  return {end, rows: out};
+}
+function day11(D, {Plot}, width) {
+  const {rows} = roads(D);
+  return Plot.plot({
+    width, height: rows.length * 22 + 50, marginLeft: 136, marginRight: 40, marginTop: 34, style: {fontSize: "11.5px"},
+    x: {axis: "top", grid: true, label: "deaths per 100,000 people", nice: true}, y: {domain: rows.map(d => d.country), label: null, tickSize: 0},
+    marks: [
+      Plot.arrow(rows, {y: "country", x1: "v0", x2: "v1", stroke: d => (d.iso3 === "SAU" ? GREEN : d.v1 > d.v0 ? "#c62828" : GREY), strokeWidth: d => (d.iso3 === "SAU" ? 2.75 : 1.5), headLength: 7}),
+      Plot.dot(rows, {y: "country", x: "v0", r: 2.5, fill: d => (d.iso3 === "SAU" ? GREEN : GREY)}),
+      ...[[d => d.v1 < d.v0, -8, "end"], [d => d.v1 >= d.v0, 8, "start"]].map(([f, dx, anchor]) =>
+        Plot.text(rows.filter(f), {y: "country", x: "v1", text: d => fmt(d.v1, 1), dx, textAnchor: anchor, fill: d => (d.iso3 === "SAU" ? GREEN : MUTED), fontWeight: d => (d.iso3 === "SAU" ? 700 : 400)})),
+      Plot.tip(rows, Plot.pointerY({y: "country", x: "v1", title: d => `${d.country}\n2000: ${fmt(d.v0, 1)}\nLatest: ${fmt(d.v1, 1)} per 100,000`})),
+    ],
+  });
+}
+
+// ---- Day 12 · Partner: World Bank: newborn deaths, three snapshots ----------
+function neonatal(D) {
+  const rows = countries(D, D.neo, "world_bank");
+  const end = d3max(rows.filter(d => d.iso3 === "SAU").map(d => d.year));
+  const years = [2000, Math.round((2000 + end) / 2), end];
+  const pts = rows.filter(d => years.includes(d.year)).map(d => ({...d, country: short(d.country).replace(/, (Islamic|Arab) Rep\.|, Rep\./, ""), yr: String(d.year)}));
+  const world = years.map(y => worldRow(D.neo, "world_bank", y)).filter(Boolean).map(d => ({...d, yr: String(d.year)}));
+  const rank = y => { const s = pts.filter(d => d.year === y).sort((a, b) => a.value - b.value); return {r: s.findIndex(d => d.iso3 === "SAU") + 1, n: s.length}; };
+  return {years, pts, world, r0: rank(years[0]), r1: rank(end), end};
+}
+function day12(D, {Plot}, width) {
+  const {years, pts, world} = neonatal(D);
+  return Plot.plot({
+    width, height: 330, marginLeft: 50, marginRight: 20, marginTop: 10, marginBottom: 40, style: {fontSize: "12px"},
+    x: {label: "Newborn deaths in the first 28 days, per 1,000 live births →", grid: true, nice: true},
+    fy: {domain: years.map(String), label: null, padding: 0.1},
+    marks: [
+      Plot.ruleX(world, {x: "value", fy: "yr", stroke: INK, strokeDasharray: "3 2", strokeWidth: 1.25}),
+      Plot.text(world, {x: "value", fy: "yr", text: () => "World", frameAnchor: "top", dx: 4, textAnchor: "start", fill: INK, fontSize: 10.5}),
+      Plot.dot(pts, Plot.dodgeY("middle", {x: "value", fy: "yr", r: 5.5, fill: fillOf, stroke: "white", sort: d => (d.iso3 === "SAU" ? 1 : 0)})),
+      Plot.tip(pts, Plot.pointerX(Plot.dodgeY("middle", {x: "value", fy: "yr", r: 5.5, title: d => `${d.country}, ${d.year}\n${fmt(d.value, 1)} per 1,000 live births`}))),
+    ],
+  });
+}
+
 // ---- The built days ----------------------------------------------------------
 export const DAYS = {
   1: {
@@ -349,9 +543,78 @@ export const DAYS = {
     source: "WHO Global Health Observatory",
     draw: day6,
   },
+  7: {
+    headline: D => {
+      const m = multiscale(D), s = m.intl.find(d => d.iso3 === "SAU"), moh = m.sectors.find(d => d.key === "moh");
+      const top2 = m.regions.slice(0, 2), share = (top2[0].total + top2[1].total) / m.regions.reduce((a, r) => a + r.total, 0);
+      return `Saudi Arabia has ${fmt(s.value, 1)} hospital beds per 1,000 people. ${pct(moh.value / m.total)} are Ministry of Health beds, and ${top2[0].region} and ${top2[1].region} hold ${pct(share)} of the regional total`;
+    },
+    sub: () => "One measure at three scales: Saudi Arabia among 20 comparison countries, then its beds by sector, then by region.",
+    note: "Saudi Arabia sits in the upper half of the comparison group, level with the UK and a little below the US; Japan is far ahead of everyone. Inside the Kingdom, beds follow the population: the two biggest regions hold about a third of them.",
+    method: "Panel 1 is World Bank beds per 1,000 people, latest year each country reports. Panels 2 and 3 are counts from the Ministry of Health Statistical Yearbook. Regional figures cover MOH and private beds only, because other government beds are not reported by region.",
+    source: "World Bank; Ministry of Health via the Saudi Open Data Platform",
+    draw: day7,
+  },
+  8: {
+    headline: D => {
+      const {first, last} = u5(D);
+      return `Under-5 deaths in Saudi Arabia fell from ${fmt(first.value, 1)} to ${fmt(last.value, 1)} per 1,000 births since ${first.year}, a ${pct(1 - last.value / first.value)} drop`;
+    },
+    sub: D => `Under-5 mortality per 1,000 live births, Saudi Arabia, ${u5(D).first.year}–${u5(D).last.year}. One wedge per year, clockwise from the top; the dashed line is the world average.`,
+    legend: [["Saudi Arabia", GREEN], ["World", INK]],
+    note: "Each year's wedge is shorter than the last. The Saudi rate has stayed far inside the world line the whole time, and the gap has narrowed only because the world improved too.",
+    method: "UN Inter-agency Group for Child Mortality Estimation (IGME) modelled estimates, published by the World Bank. Wedge length uses a radial scale so area tracks the value.",
+    source: "World Bank / UN IGME",
+    draw: day8,
+  },
+  9: {
+    headline: D => {
+      const {pts} = wealth(D), s = pts.find(d => d.iso3 === "SAU"), us = pts.find(d => d.iso3 === "USA");
+      return `Saudi Arabia spends ${fmt(s.spend, 1)}% of GDP on health${us ? `, a third of the US share of ${fmt(us.spend, 1)}%,` : ""} and lives ${us && s.le - us.le > 1 ? "longer" : "about as long"}`;
+    },
+    sub: D => `Current health spending as a share of GDP against life expectancy at birth, ${wealth(D).year}, 20 comparison countries.`,
+    note: "More spending does not buy proportionally longer lives. The United States spends the most by far, while Kuwait, the UAE and Qatar reach higher life expectancy on a third or less of that share.",
+    method: "World Bank indicators SH.XPD.CHEX.GD.ZS (from the WHO Global Health Expenditure Database) and SP.DYN.LE00.IN, same year for both. Share of GDP falls when GDP rises, so oil-price swings move the Gulf points left and right.",
+    source: "World Bank",
+    draw: day9,
+  },
+  10: {
+    headline: D => {
+      const {heat} = hajj(D), pre = heat.filter(d => !d.restricted && d.year < 2023), last = heat.at(-1);
+      return `Heat illness at Hajj jumped from ${fmt(pre.at(-1)?.value)} cases in ${pre.at(-1)?.year} to ${fmt(last.value)} in ${last.year}, as the pilgrimage moved into June`;
+    },
+    sub: () => "Heat exhaustion and heat stroke cases treated by the Ministry of Health during each Hajj season, with the Gregorian month the Hajj fell in. Few pilgrims were allowed in 2020 and 2021.",
+    note: "Hajj follows the lunar calendar, so it moves about 11 days earlier each year and is now passing through the hottest weeks of the Saudi summer. Pilgrim numbers were sharply limited in 2020 and 2021, and back to full size from 2023.",
+    method: "Ministry of Health Hajj season statistics via the Saudi Open Data Platform. The source reports the same totals under 'heat exhaustion' and 'heat stroke', so they are shown here as one series of heat illness cases.",
+    source: "Ministry of Health, via the Saudi Open Data Platform",
+    draw: day10,
+  },
+  11: {
+    headline: D => {
+      const {rows, end} = roads(D), s = rows.find(d => d.iso3 === "SAU");
+      return `Saudi road deaths fell from ${fmt(s.v0, 1)} to ${fmt(s.v1, 1)} per 100,000 people between 2000 and ${end}, yet still rank ${ordinal(rows.indexOf(s) + 1) ?? rows.indexOf(s) + 1} highest of ${rows.length} countries`;
+    },
+    sub: D => `Road traffic deaths per 100,000 people, 2000 (dot) to ${roads(D).end} (arrowhead). Red arrows went up.`,
+    note: "Most of the Saudi fall came after 2016, the same years that camera enforcement (Saher) expanded and seat-belt and phone-use rules tightened. The UAE fell even further, from a similar start.",
+    method: "WHO Global Health Observatory road traffic death rate estimates (SDG 3.6.1), both sexes. WHO models these figures, so they differ from police-reported counts.",
+    source: "WHO Global Health Observatory",
+    draw: day11,
+  },
+  12: {
+    headline: D => {
+      const n = neonatal(D), s0 = n.pts.find(d => d.iso3 === "SAU" && d.year === 2000), s1 = n.pts.find(d => d.iso3 === "SAU" && d.year === n.end);
+      return `Saudi newborn deaths fell from ${fmt(s0.value, 1)} to ${fmt(s1.value, 1)} per 1,000 births, moving from ${ordinal(n.r0.r) ?? n.r0.r} to ${ordinal(n.r1.r) ?? n.r1.r} lowest of ${n.r1.n} countries`;
+    },
+    sub: D => `Neonatal mortality per 1,000 live births in ${neonatal(D).years.join(", ")}. Each dot is a country; the dashed tick is the world average.`,
+    legend: [["Saudi Arabia", GREEN], ["Other GCC", GREY], ["Other countries", LIGHT]],
+    note: "The whole group moved left and drew closer together. Saudi Arabia started mid-pack and is now among the lowest, alongside the UAE, Japan and the UK.",
+    method: "UN IGME neonatal mortality estimates, published by the World Bank (SH.DYN.NMRT). Countries are the 20 Mu'ashir comparison countries.",
+    source: "World Bank / UN IGME",
+    draw: day12,
+  },
 };
 
-function ordinal(n) { return ["", "first", "second", "third", "fourth", "fifth", "sixth"][n] ?? `${n}th`; }
+function ordinal(n) { return ["", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"][n] ?? `${n}th`; }
 function listWords(xs) { return xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`; }
 
 export function dayHref(n) { return `day-${pad2(n)}.html`; }

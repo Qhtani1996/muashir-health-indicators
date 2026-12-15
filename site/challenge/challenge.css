@@ -75,3 +75,8 @@
   .ch-hero { padding: 24px 20px; } .ch-hero h1 { font-size: 1.7rem; }
   .ch-tile { padding: 6px 7px; } .ch-tile-name { font-size: .68rem; } .ch-tile-num { font-size: .95rem; } .ch-tile-share { font-size: .64rem; }
 }
+/* Day 7: multiscale panels */
+.ch-ms { display: grid; gap: 20px; }
+.ch-ms-panel { min-width: 0; }
+.ch-ms-k { font-family: "IBM Plex Mono", monospace; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mu-sand-deep); }
+.ch-ms-t { font-size: .82rem; font-weight: 600; margin-bottom: 4px; }

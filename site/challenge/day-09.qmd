@@ -1,0 +1,13 @@
+---
+title: ""
+pagetitle: "Day 9 · Wealth | Mu'ashir chart challenge"
+css: challenge.css
+---
+
+{{< include _data.qmd >}}
+
+```{ojs}
+//| echo: false
+n = 9
+dayPage(n, D, lib, Math.min(width, 900))
+```
