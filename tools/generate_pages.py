@@ -406,12 +406,16 @@ groups.length && hasWorld ? html`<div class="mu-sm mu-sm-3">${groups.map(g => {
 
 ```{ojs}
 //| echo: false
-ageBands = ["<1 year", "1-4 years", "5-9 years", "10-14 years", "15-19 years", "20-24 years", "25-29 years", "30-34 years",
+ageBands = ["<5 years", "5-9 years", "10-14 years", "15-19 years", "20-24 years", "25-29 years", "30-34 years",
   "35-39 years", "40-44 years", "45-49 years", "50-54 years", "55-59 years", "60-64 years", "65-69 years",
   "70-74 years", "75-79 years", "80-84 years", "85-89 years", "90-94 years", "95+ years"]
 grpNum = grp.filter(d => d.metric === "number" && ageBands.includes(d.age) && d.year === grpLast)
-viewof mixPlace = !grpNum.length ? Inputs.input("Saudi Arabia") : Inputs.radio(["Saudi Arabia", "Global"].filter(p => grpNum.some(d => d.country === p)), {label: "Show", value: "Saudi Arabia"})
 groups.length && grpNum.length ? html`<h3>What drives ${measure === "deaths" ? "deaths" : "healthy years lost"} at each age, ${grpLast}</h3><p class="mu-note">Share of ${measure === "deaths" ? "deaths" : "DALYs"} in each age group by cause group. Injuries dominate from late childhood to the mid-30s; non-communicable diseases take over from middle age.</p>` : html``
+```
+
+```{ojs}
+//| echo: false
+viewof mixPlace = !grpNum.length ? Inputs.input("Saudi Arabia") : Inputs.radio(["Saudi Arabia", "Global"].filter(p => grpNum.some(d => d.country === p)), {label: "Show", value: "Saudi Arabia"})
 ```
 
 ```{ojs}
@@ -465,6 +469,8 @@ import {fmt, COLORS} from "./assets/mu.js"
 ctaRegions = html`<div class="mu-cta"><div class="mu-cta-text"><span class="mu-promo-kicker">Need this data?</span><b>Regional health data for your project</b><span>All 130 Saudi Open Data series, cleaned and joined by region and year. Contact me and I will send what you need.</span></div><div class="mu-cta-actions"><a class="mu-btn mu-btn-green" href="mailto:alqahtanimeshal96@gmail.com?subject=Mu%27ashir%20data%20request%3A%20Saudi%20regions">Email</a><a class="mu-btn mu-btn-outline" href="https://wa.me/966566977946" target="_blank" rel="noopener">WhatsApp</a><a class="mu-btn mu-btn-outline" href="https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3" target="_blank" rel="noopener">LinkedIn</a></div></div>`
 odp = FileAttachment("data/odp.csv").csv({typed: true})
 ometa = FileAttachment("data/odp.json").json()
+pop = FileAttachment("data/population.csv").csv({typed: true})
+popKey = new Map(pop.map(d => [`${d.region_en}|${d.year}`, d]))
 themeLabels = ({hospitals_beds: "Hospitals and beds", workforce: "Health workforce", primary_care: "Primary care", activity: "Hospital activity", births: "Births", insurance: "Health insurance", emergency_services: "Red Crescent", registered_practitioners: "Registered practitioners", communicable_disease: "Infectious diseases", prevention: "Prevention", finance: "Health spending", hajj: "Hajj health"})
 themeOrder = Object.keys(themeLabels)
 themes = [...new Set(Object.values(ometa.indicators).map(m => m.theme))].sort((a, b) => (themeOrder.indexOf(a) + 99) % 99 - (themeOrder.indexOf(b) + 99) % 99)
@@ -480,12 +486,21 @@ sector = m.sectors.find(s => (sectorLabels[s] ?? s) === sectorLabel)
 natLabels = ({all: "All", saudi: "Saudi", non_saudi: "Non-Saudi"})
 viewof natLabel = m.nationalities.length > 1 ? Inputs.radio(m.nationalities.map(s => natLabels[s] ?? s), {label: "Nationality", value: natLabels[m.nationalities.includes("all") ? "all" : m.nationalities[0]]}) : Inputs.input(natLabels[m.nationalities[0]] ?? m.nationalities[0])
 nationality = m.nationalities.find(s => (natLabels[s] ?? s) === natLabel)
-rows = odp.filter(d => d.indicator_id === ind && d.sector === sector && d.sex === (m.sexes.includes("both") ? "both" : m.sexes[0]) && d.nationality === nationality)
+canRate = (m.unit === "count" || m.unit === "persons") && pop.length > 0
+viewof showAs = canRate ? Inputs.radio(["Number", "Per 10,000 people"], {label: "Show", value: "Per 10,000 people"}) : Inputs.input("Number")
+perPop = canRate && showAs !== "Number"
+rowsRaw = odp.filter(d => d.indicator_id === ind && d.sector === sector && d.sex === (m.sexes.includes("both") ? "both" : m.sexes[0]) && d.nationality === nationality)
+rows = !perPop ? rowsRaw : rowsRaw.flatMap(d => {
+  const p = popKey.get(`${d.geography_level === "national" ? "Saudi Arabia" : d.region_en}|${d.year}`);
+  return p ? [{...d, count: d.value, population: p.population, approx: p.approx, value: d.value / p.population * 10000}] : [];
+})
+anyApprox = perPop && rows.some(d => d.approx)
+u = perPop ? "per 10,000 people" : m.unit
 nat = rows.filter(d => d.geography_level === "national").sort((a, b) => a.year - b.year)
 reg = rows.filter(d => d.geography_level === "region")
 regYears = [...new Set(reg.map(d => d.year))].sort()
-unitText = ({count: "", persons: "people"})[m.unit] ?? m.unit
-yLabel = m.unit === "count" ? "number" : m.unit
+unitText = ({count: "", persons: "people"})[u] ?? u
+yLabel = u === "count" ? "number" : u
 yearTicks = rs => { const ys = [...new Set(rs.map(d => d.year))].sort(); return ys.length > 12 ? undefined : ys; }
 defSector = regSectors.includes("total") ? "total" : regSectors.length ? regSectors[0] : m.sectors.includes("total") ? "total" : m.sectors[0]
 regSectors = m.sectors.filter(sc => odp.some(d => d.indicator_id === ind && d.sector === sc && d.geography_level === "region"))
@@ -506,7 +521,7 @@ sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 ```{ojs}
 //| echo: false
 viewof regYear = regYears.length ? Inputs.range([regYears[0], regYears.at(-1)], {label: "Year", step: 1, value: regYears.at(-1)}) : Inputs.input(null)
-html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time, Saudi Arabia"}</h3>${!regYears.length && regSectors.length ? html`<p class="mu-note">Regional figures exist for: ${regSectors.map(sc => sectorLabels[sc] ?? sc).join(", ")}. Choose one above to see them.</p>` : ""}`
+html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time, Saudi Arabia"}</h3>${perPop ? html`<p class="mu-note">Rates use GASTAT population figures (Census 2022 series).${reg.some(d => d.year === regYear && d.approx) ? ` GASTAT has not published regional population for ${regYear}, so each region's population is estimated from its 2022 share of the national total.` : ""}</p>` : ""}${!regYears.length && regSectors.length ? html`<p class="mu-note">Regional figures exist for: ${regSectors.map(sc => sectorLabels[sc] ?? sc).join(", ")}. Choose one above to see them.</p>` : ""}`
 ```
 
 ```{ojs}
@@ -515,7 +530,7 @@ html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time, Saudi Arabia"
   if (!regYears.length) {
     return Plot.plot({width: paneW, height: 380, marginLeft: 70, y: {label: yLabel, grid: true, nice: true, zero: true}, x: {tickFormat: "d", label: null, ticks: yearTicks(nat)},
       marks: [Plot.lineY(nat, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 3}), Plot.dot(nat, {x: "year", y: "value", fill: COLORS.focus, r: 3}),
-              Plot.tip(nat, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${m.unit}`}))]});
+              Plot.tip(nat, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${u}`}))]});
   }
   const cur = reg.filter(d => d.year === regYear).sort((a, b) => b.value - a.value);
   const natV = nat.find(d => d.year === regYear);
@@ -525,9 +540,9 @@ html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time, Saudi Arabia"
     marks: [
       Plot.barX(cur, {x: "value", y: "region_en", fill: COLORS.focus, rx: 4, insetTop: 6, insetBottom: 6}),
       Plot.text(cur, {x: "value", y: "region_en", text: d => fmt(d.value, d.value < 100 ? 1 : 0), dx: 6, textAnchor: "start", fill: "#3b4a44"}),
-      natV && /per|%|rate/i.test(m.unit) ? Plot.ruleX([natV.value], {stroke: COLORS.world, strokeDasharray: "4,3"}) : null,
-      natV && /per|%|rate/i.test(m.unit) ? Plot.text([natV], {x: "value", text: d => `Saudi Arabia ${fmt(d.value, 1)}`, frameAnchor: "top", dy: -12, fill: COLORS.world, fontSize: 11}) : null,
-      Plot.tip(cur, Plot.pointerY({x: "value", y: "region_en", title: d => `${d.region_en} (${d.region_ar}), ${d.year}\\n${fmt(d.value, 1)} ${m.unit}`})),
+      natV && /per|%|rate/i.test(u) ? Plot.ruleX([natV.value], {stroke: COLORS.world, strokeDasharray: "4,3"}) : null,
+      natV && /per|%|rate/i.test(u) ? Plot.text([natV], {x: "value", text: d => `Saudi Arabia ${fmt(d.value, 1)}`, frameAnchor: "top", dy: -12, fill: COLORS.world, fontSize: 11}) : null,
+      Plot.tip(cur, Plot.pointerY({x: "value", y: "region_en", title: d => `${d.region_en} (${d.region_ar}), ${d.year}\\n${fmt(d.value, 1)} ${u}` + (perPop ? `\\n${fmt(d.count, 0)} in a population of ${fmt(d.population, 0)}${d.approx ? " (estimated)" : ""}` : "")})),
       Plot.ruleX([0])
     ].filter(Boolean)
   });
@@ -547,7 +562,7 @@ regYears.length ? html`<h3>${region}: trend</h3>` : html``
 //| echo: false
 !regYears.length ? html`` : trend.length > 1 ? Plot.plot({width: sideW, height: 320, marginLeft: 70, y: {label: yLabel, grid: true, nice: true, zero: true}, x: {tickFormat: "d", label: null, ticks: yearTicks(trend)},
   marks: [Plot.lineY(trend, {x: "year", y: "value", stroke: COLORS.focus, strokeWidth: 3}), Plot.dot(trend, {x: "year", y: "value", fill: COLORS.focus, r: 3.5}),
-          Plot.tip(trend, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${m.unit}`}))]})
+          Plot.tip(trend, Plot.pointerX({x: "year", y: "value", title: d => `${d.year}: ${fmt(d.value, 1)} ${u}`}))]})
   : html`<p class="mu-note">Only one year is available for this selection.</p>`
 ```
 :::

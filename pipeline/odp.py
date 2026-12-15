@@ -92,8 +92,42 @@ def build(raw: Path, out: Path, site: Path, api: Path, base_url="https://muashir
             "regions": REGIONS, "indicators": catalogue(df), "csv": f"{base_url}/api/v1/odp.csv"}
     (site / "odp.json").write_text(json.dumps(meta, ensure_ascii=False, default=list))
     (api / "v1" / "odp.json").write_text(json.dumps(meta, ensure_ascii=False, default=list))
-    print(f"wrote {len(df)} ODP rows ({len(meta['indicators'])} indicators)")
+    pop = population(raw)
+    if not pop.empty:
+        pop.to_csv(out / "population.csv", index=False)
+        pop.to_csv(site / "population.csv", index=False)
+    print(f"wrote {len(df)} ODP rows ({len(meta['indicators'])} indicators), {len(pop)} population rows")
     return df
+
+
+def population(raw: Path) -> pd.DataFrame:
+    """Total population (both sexes, all nationalities) by region and year, from GASTAT.
+
+    GASTAT publishes regional figures up to 2022 and national figures after that. For later
+    years each region is estimated as its 2022 share of the national total; those rows carry
+    approx=True so the site can label them as approximations."""
+    f = raw / "population.csv"
+    if not f.exists():
+        return pd.DataFrame(columns=["region_en", "year", "population", "approx"])
+    p = pd.read_csv(f)
+    p = p[(p.sex == "both") & (p.nationality == "all")].copy()
+    p["region_en"] = p["region_en"].where(p.geography_level == "region", "Saudi Arabia")
+    if (p.population <= 0).any():
+        raise ValueError("population.csv has non-positive values")
+    unknown = set(p.loc[p.geography_level == "region", "region_en"]) - set(REGIONS)
+    if unknown:
+        raise ValueError(f"population.csv has unknown regions: {sorted(unknown)}")
+    p = p[["region_en", "year", "population"]].astype({"year": int, "population": int})
+    p["approx"] = False
+    reg = p[p.region_en != "Saudi Arabia"]
+    nat = p[p.region_en == "Saudi Arabia"].set_index("year").population
+    last = reg.year.max()
+    if pd.notna(last):
+        share = reg[reg.year == last].set_index("region_en").population / nat[last]
+        extra = [{"region_en": r, "year": y, "population": int(round(sh * nat[y])), "approx": True}
+                 for y in nat.index if y > last for r, sh in share.items()]
+        p = pd.concat([p, pd.DataFrame(extra)], ignore_index=True)
+    return p.sort_values(["region_en", "year"]).reset_index(drop=True)
 
 
 def main():

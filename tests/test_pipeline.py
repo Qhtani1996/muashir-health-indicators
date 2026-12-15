@@ -216,3 +216,20 @@ def test_odp_skips_when_absent(tmp_path):
     from pipeline import odp
     (tmp_path / "raw").mkdir()
     assert odp.build(tmp_path / "raw", tmp_path / "d", tmp_path / "s", tmp_path / "a").empty
+
+
+def test_population_carries_regional_shares_forward(tmp_path):
+    from pipeline import odp
+    rows = [
+        {"geography_level": "national", "region_en": "", "year": 2022, "sex": "both", "nationality": "all", "population": 100},
+        {"geography_level": "region", "region_en": "Riyadh", "year": 2022, "sex": "both", "nationality": "all", "population": 40},
+        {"geography_level": "region", "region_en": "Makkah", "year": 2022, "sex": "both", "nationality": "all", "population": 60},
+        {"geography_level": "national", "region_en": "", "year": 2023, "sex": "both", "nationality": "all", "population": 200},
+        {"geography_level": "national", "region_en": "", "year": 2023, "sex": "male", "nationality": "all", "population": 120},
+    ]
+    pd.DataFrame(rows).to_csv(tmp_path / "population.csv", index=False)
+    p = odp.population(tmp_path)
+    r23 = p[(p.region_en == "Riyadh") & (p.year == 2023)].iloc[0]
+    assert r23.population == 80 and bool(r23.approx)
+    assert not p[(p.region_en == "Saudi Arabia") & (p.year == 2023)].approx.iloc[0]
+    assert len(p) == 6  # 2 national + 2 regions x 2 years
