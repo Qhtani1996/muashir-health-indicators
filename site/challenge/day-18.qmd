@@ -1,0 +1,13 @@
+---
+title: ""
+pagetitle: "Day 18 · Partner: Saudi Open Data | Mu'ashir chart challenge"
+css: challenge.css
+---
+
+{{< include _data.qmd >}}
+
+```{ojs}
+//| echo: false
+n = 18
+dayPage(n, D, lib, Math.min(width, 900))
+```

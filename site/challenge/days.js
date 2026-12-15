@@ -463,6 +463,177 @@ function day12(D, {Plot}, width) {
   });
 }
 
+// ---- Day 13 · Ecosystems: the primary care network --------------------------
+const odpRegion = (D, id, year, sector) => D.odp.filter(d => d.indicator_id === id && d.geography_level === "region" && d.year === year && (sector == null || d.sector === sector));
+function phc(D) {
+  const cy = D.odp.filter(d => d.indicator_id === "phc_centres").map(d => d.year), vy = D.odp.filter(d => d.indicator_id === "phc_visits").map(d => d.year);
+  const year = d3max(cy.filter(y => vy.includes(y)));
+  const c = odpRegion(D, "phc_centres", year), v = odpRegion(D, "phc_visits", year);
+  const rows = c.map(d => {
+    const vis = v.find(x => x.region_en === d.region_en)?.value;
+    return vis ? {region: d.region_en, centres: d.value, visits: vis, per: vis / d.value} : null;
+  }).filter(Boolean).sort((a, b) => b.per - a.per);
+  return {year, rows};
+}
+function day13(D, {Plot, d3}, width) {
+  const {rows} = phc(D);
+  const avg = d3.sum(rows, d => d.visits) / d3.sum(rows, d => d.centres);
+  const xmax = d3.max(rows, d => d.centres) * 1.08;
+  const narrow = width < 520;
+  return Plot.plot({
+    width, height: Math.min(440, width * 0.78), marginLeft: 48, marginRight: 16, marginBottom: 40, style: {fontSize: "11px"},
+    x: {label: "Ministry of Health primary care centres →", domain: [0, xmax], grid: true},
+    y: {label: "↑ Visits a year (millions)", grid: true, transform: v => v / 1e6, domain: [0, d3.max(rows, d => d.visits) * 1.1 / 1e6]},
+    marks: [
+      Plot.line([[0, 0], [xmax, xmax * avg]], {x: d => d[0], y: d => d[1], stroke: SAND, strokeDasharray: "4 3"}),
+      Plot.text([d3.max(rows, d => d.visits) * 0.3 / avg], {x: d => d, y: d => d * avg, text: () => `National average: ${fmt(avg / 1000, 0)}k visits per centre`, textAnchor: "start", dx: 10, dy: 4, fill: SAND_DEEP, fontSize: 10.5}),
+      Plot.dot(rows, {x: "centres", y: "visits", r: 6, fill: d => (d.per > avg ? GREEN : GREY), stroke: "white"}),
+      Plot.text(rows.filter(d => !narrow || d.centres > 200 || d.per === rows[0].per || d.per === rows.at(-1).per), {x: "centres", y: "visits", text: "region", dy: -10, fill: INK}),
+      Plot.tip(rows, Plot.pointer({x: "centres", y: "visits", title: d => `${d.region}\n${fmt(d.centres)} centres, ${fmt(d.visits)} visits\n${fmt(d.per)} visits per centre`})),
+    ],
+  });
+}
+
+// ---- Day 14 · Trade: the imported workforce ----------------------------------
+function saudization(D) {
+  const ids = Object.keys(PROF).map(k => k + "_saudi_pct");
+  const rows = D.odp.filter(d => ids.includes(d.indicator_id) && d.geography_level === "national" && d.sector === "total")
+    .map(d => ({prof: PROF[d.indicator_id.replace("_saudi_pct", "")], year: d.year, value: d.value}));
+  const by = Object.values(PROF).map(p => { const s = rows.filter(d => d.prof === p).sort((a, b) => a.year - b.year); return {prof: p, first: s[0], last: s.at(-1)}; });
+  return {rows, by};
+}
+function day14(D, {Plot, d3}, width) {
+  const {rows, by} = saudization(D);
+  const narrow = width < 520;
+  const ends = spread(by.map(b => ({...b, value: b.last.value})), d3.scaleLinear([0, 100], [300, 20]), 14);
+  return Plot.plot({
+    width, height: 340, marginLeft: 40, marginRight: narrow ? 104 : 130, marginTop: 20, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", ticks: 4}, y: {domain: [0, 100], label: "↑ Saudi share of staff (%)", grid: true},
+    marks: [
+      Plot.ruleY([50], {stroke: INK, strokeOpacity: 0.3, strokeDasharray: "3 3"}),
+      Plot.line(rows, {x: "year", y: "value", z: "prof", stroke: d => (d.prof === "Pharmacists" ? GREEN : d.prof === "Nurses" ? INK_GREEN : LIGHT), strokeWidth: d => (["Pharmacists", "Nurses"].includes(d.prof) ? 2.75 : 1.75)}),
+      Plot.text(ends, {x: d => d.last.year, y: "ly", text: d => `${fmt(d.last.value, 0)}% ${d.prof}`, dx: 8, textAnchor: "start", fill: d => (d.prof === "Pharmacists" ? GREEN : d.prof === "Nurses" ? INK_GREEN : MUTED), fontWeight: d => (["Pharmacists", "Nurses"].includes(d.prof) ? 700 : 500)}),
+      Plot.tip(rows, Plot.pointer({x: "year", y: "value", title: d => `${d.prof}, ${d.year}\n${fmt(d.value, 1)}% Saudi`})),
+    ],
+  });
+}
+
+// ---- Day 15 · Correlation: coverage and healthy years ------------------------
+function uhcHale(D) {
+  const u = countries(D, D.uhc, D.site.indicators.uhc_index.primary), h = countries(D, D.hale, "who_gho");
+  const year = d3max(u.filter(d => d.iso3 === "SAU").map(d => d.year).filter(y => h.some(x => x.year === y)));
+  const pts = [...new Set(u.map(d => d.iso3))].map(iso => {
+    const a = u.find(d => d.iso3 === iso && d.year === year), b = h.find(d => d.iso3 === iso && d.year === year);
+    return a && b ? {iso3: iso, group: a.group, country: short(a.country).replace(/, (Islamic|Arab) Rep\.|, Rep\./, ""), uhc: a.value, hale: b.value} : null;
+  }).filter(Boolean);
+  const mx = pts.reduce((a, d) => a + d.uhc, 0) / pts.length, my = pts.reduce((a, d) => a + d.hale, 0) / pts.length;
+  const sxy = pts.reduce((a, d) => a + (d.uhc - mx) * (d.hale - my), 0), sxx = pts.reduce((a, d) => a + (d.uhc - mx) ** 2, 0), syy = pts.reduce((a, d) => a + (d.hale - my) ** 2, 0);
+  const slope = sxy / sxx;
+  return {year, pts, r: sxy / Math.sqrt(sxx * syy), slope, icpt: my - slope * mx};
+}
+function day15(D, {Plot, d3}, width) {
+  const {pts, slope, icpt, r} = uhcHale(D);
+  const ext = d3.extent(pts, d => d.uhc);
+  const label = pts.filter(d => d.iso3 === "SAU" || ["JPN", "YEM", "USA", "ARE", "EGY", "IRQ"].includes(d.iso3));
+  return Plot.plot({
+    width, height: Math.min(440, width * 0.75), marginLeft: 44, marginRight: 20, marginBottom: 40, style: {fontSize: "11px"},
+    x: {label: "UHC service coverage index (0–100) →", grid: true, nice: true}, y: {label: "↑ Healthy life expectancy (years)", grid: true, nice: true},
+    marks: [
+      Plot.line([ext[0], ext[1]].map(x => ({x, y: icpt + slope * x})), {x: "x", y: "y", stroke: SAND, strokeWidth: 2}),
+      Plot.text([{x: ext[1], y: icpt + slope * ext[1]}], {x: "x", y: "y", text: () => `r = ${fmt(r, 2)}`, dy: -10, textAnchor: "end", fill: SAND_DEEP, fontWeight: 700}),
+      Plot.dot(pts.filter(d => d.iso3 !== "SAU"), {x: "uhc", y: "hale", r: 5.5, fill: fillOf, stroke: "white"}),
+      Plot.dot(pts.filter(d => d.iso3 === "SAU"), {x: "uhc", y: "hale", r: 7.5, fill: GREEN, stroke: "white", strokeWidth: 1.5}),
+      Plot.text(label, {x: "uhc", y: "hale", text: "country", dy: -10, fill: d => (d.iso3 === "SAU" ? GREEN : MUTED), fontWeight: d => (d.iso3 === "SAU" ? 700 : 500)}),
+      Plot.tip(pts, Plot.pointer({x: "uhc", y: "hale", title: d => `${d.country}\nUHC index ${fmt(d.uhc, 0)}\nHealthy life expectancy ${fmt(d.hale, 1)}`})),
+    ],
+  });
+}
+
+// ---- Day 16 · Causation: vaccines did not cause the whole fall ---------------
+function measlesU5(D) {
+  const m = D.measles.filter(d => d.source === "world_bank" && d.sex === "both" && d.iso3 === "SAU");
+  const src = D.site.indicators.under5_mortality.primary;
+  const u = D.u5.filter(d => d.source === src && d.sex === "both" && d.iso3 === "SAU");
+  const path = m.map(d => ({year: d.year, cov: d.value, u5: u.find(x => x.year === d.year)?.value})).filter(d => d.u5 != null && d.year >= 2000).sort((a, b) => a.year - b.year);
+  return {path, first: path[0], last: path.at(-1)};
+}
+function day16(D, {Plot}, width) {
+  const {path} = measlesU5(D);
+  const lab = path.filter((d, i) => i === 0 || i === path.length - 1 || d.year % 5 === 0);
+  return Plot.plot({
+    width, height: Math.min(420, width * 0.78), marginLeft: 44, marginRight: 30, marginBottom: 40, style: {fontSize: "11px"},
+    x: {label: "Measles vaccine coverage, % of children →", domain: [90, 100], grid: true},
+    y: {label: "↑ Under-5 deaths per 1,000 live births", domain: [0, Math.ceil(path[0].u5 / 5) * 5 + 2], grid: true},
+    marks: [
+      Plot.line(path, {x: "cov", y: "u5", stroke: GREEN, strokeOpacity: 0.55, marker: "dot"}),
+      Plot.dot([path[0], path.at(-1)], {x: "cov", y: "u5", r: 6, fill: GREEN, stroke: "white"}),
+      Plot.text(lab, {x: "cov", y: "u5", text: d => String(d.year), dx: -10, textAnchor: "end", fill: MUTED}),
+      Plot.tip(path, Plot.pointer({x: "cov", y: "u5", title: d => `${d.year}\nMeasles coverage ${fmt(d.cov, 0)}%\nUnder-5 mortality ${fmt(d.u5, 1)}`})),
+    ],
+  });
+}
+
+// ---- Day 17 · Remake: the health budget, without the pie ---------------------
+function budget(D) {
+  const g = id => D.odp.filter(d => d.indicator_id === id && d.geography_level === "national").sort((a, b) => a.year - b.year);
+  const moh = g("moh_budget_bn_sar"), share = g("moh_budget_share_pct");
+  const rows = moh.map(d => ({year: d.year, moh: d.value, share: share.find(s => s.year === d.year)?.value}));
+  return {rows, first: rows[0], last: rows.at(-1)};
+}
+function day17(D, {Plot, html, d3}, width) {
+  const {rows, last} = budget(D);
+  const narrow = width < 560, pieW = narrow ? width : 170, barW = narrow ? width : width - pieW - 24;
+  const pie = d3.pie().sort(null)([last.share, 100 - last.share]), arc = d3.arc().innerRadius(0).outerRadius(60);
+  const svg = d3.create("svg").attr("width", 140).attr("height", 140).attr("viewBox", [-70, -70, 140, 140]);
+  svg.selectAll("path").data(pie).join("path").attr("d", arc).attr("fill", (d, i) => (i === 0 ? "#c9c9c9" : "#ececec")).attr("stroke", "white");
+  svg.append("text").attr("text-anchor", "middle").attr("dy", "0.35em").attr("fill", "#999").attr("font-size", 11).text(`${last.share}%`);
+  const after = Plot.plot({
+    width: barW, height: 300, marginLeft: 40, marginTop: 34, marginBottom: 30, style: {fontSize: "11.5px"},
+    x: {label: null, tickFormat: "d", padding: 0.3}, y: {label: "↑ MOH budget, billion SAR", grid: true, domain: [0, Math.ceil(last.moh / 20) * 20 + 10]},
+    marks: [
+      Plot.barY(rows, {x: "year", y: "moh", fill: d => (d.year === last.year ? GREEN : "#9fc9b8"), rx: 2}),
+      Plot.text(rows, {x: "year", y: "moh", text: d => fmt(d.moh, 0), dy: -8, fill: INK, fontWeight: 600}),
+      Plot.text(rows, {x: "year", y: "moh", text: d => `${fmt(d.share, 1)}%`, dy: 12, fill: "white", fontSize: 10.5}),
+      Plot.ruleY([0]),
+      Plot.tip(rows, Plot.pointerX({x: "year", y: "moh", title: d => `${d.year}\n${fmt(d.moh, 1)} billion SAR\n${fmt(d.share, 1)}% of government spending`})),
+    ],
+  });
+  return html`<div class="ch-remake" style="grid-template-columns:${narrow ? "1fr" : `${pieW}px 1fr`}">
+    <div class="ch-remake-before"><div class="ch-ms-k">Before</div><div class="ch-ms-t">The usual pie: one year, one share</div>${svg.node()}</div>
+    <div><div class="ch-ms-k">After</div><div class="ch-ms-t">The budget over time, with its share of government spending inside each bar</div>${after}</div>
+  </div>`;
+}
+
+// ---- Day 18 · Partner: Saudi Open Data: caesarean births ---------------------
+function csection(D) {
+  const b = D.odp.filter(d => d.indicator_id === "live_births"), c = D.odp.filter(d => d.indicator_id === "live_births_caesarean");
+  const year = d3max(c.map(d => d.year));
+  const rate = (region, sector) => {
+    const x = b.find(d => d.year === year && d.region_en === region && d.sector === sector)?.value, y = c.find(d => d.year === year && d.region_en === region && d.sector === sector)?.value;
+    return x && y != null ? y / x : null;
+  };
+  const regions = [...new Set(b.filter(d => d.geography_level === "region" && d.year === year).map(d => d.region_en))];
+  const rows = regions.map(r => ({region: r, total: rate(r, "total"), moh: rate(r, "moh"), private: rate(r, "private")})).filter(d => d.total != null).sort((a, z) => z.total - a.total);
+  return {year, rows, nat: {total: rate("Saudi Arabia", "total"), moh: rate("Saudi Arabia", "moh"), private: rate("Saudi Arabia", "private")}};
+}
+function day18(D, {Plot}, width) {
+  const {rows, nat} = csection(D);
+  const long = rows.flatMap(d => [["moh", "Ministry of Health", GREEN], ["private", "Private", INK_GREEN]].filter(([k]) => d[k] != null).map(([k, label, color]) => ({region: d.region, label, color, v: d[k]})));
+  return Plot.plot({
+    width, height: rows.length * 26 + 60, marginLeft: 112, marginRight: 20, marginTop: 40, style: {fontSize: "11.5px"},
+    x: {axis: "top", domain: [0.2, 0.7], tickFormat: "%", grid: true, label: "share of live births by caesarean section"},
+    y: {domain: rows.map(d => d.region), label: null, tickSize: 0},
+    marks: [
+      Plot.ruleX([nat.total], {stroke: SAND_DEEP, strokeDasharray: "4 3"}),
+      Plot.text([nat.total], {x: d => d, frameAnchor: "bottom", dy: 14, text: d => `National ${pct(d)}`, fill: SAND_DEEP, fontWeight: 600}),
+      Plot.link(rows.filter(d => d.moh != null && d.private != null), {y1: "region", y2: "region", x1: "moh", x2: "private", stroke: "#d9d3c4", strokeWidth: 3}),
+      Plot.dot(long, {y: "region", x: "v", r: 6, fill: "color", stroke: "white"}),
+      Plot.dot(rows, {y: "region", x: "total", r: 3, fill: SAND}),
+      Plot.tip(rows, Plot.pointerY({y: "region", x: "total", title: d => `${d.region}\nAll births ${pct(d.total)} caesarean\nMOH ${d.moh != null ? pct(d.moh) : "–"} · private ${d.private != null ? pct(d.private) : "–"}`})),
+    ],
+  });
+}
+
 // ---- The built days ----------------------------------------------------------
 export const DAYS = {
   1: {
@@ -611,6 +782,73 @@ export const DAYS = {
     method: "UN IGME neonatal mortality estimates, published by the World Bank (SH.DYN.NMRT). Countries are the 20 Mu'ashir comparison countries.",
     source: "World Bank / UN IGME",
     draw: day12,
+  },
+  13: {
+    headline: D => {
+      const {rows} = phc(D), a = rows[0], z = rows.at(-1);
+      return `Each primary care centre in ${a.region} handles ${fmt(a.per / 1000, 0)}k visits a year; in ${z.region} it is ${fmt(z.per / 1000, 0)}k`;
+    },
+    sub: D => `Ministry of Health primary care centres and the visits they receive, by region, ${phc(D).year}. Green regions are busier than the national average.`,
+    note: "The network is not built to the same load everywhere. Some regions have many small centres serving scattered villages; others have fewer, busier centres. A low figure can also mean people use hospitals or private clinics instead.",
+    method: "PHC centre counts and PHC visits from the Ministry of Health Statistical Yearbook. Only Ministry of Health centres are counted; private clinics are not.",
+    source: "Ministry of Health, via the Saudi Open Data Platform",
+    draw: day13,
+  },
+  14: {
+    headline: D => {
+      const {by} = saudization(D), ph = by.find(b => b.prof === "Pharmacists"), nu = by.find(b => b.prof === "Nurses");
+      return `The Saudi share of pharmacists rose from ${fmt(ph.first.value, 0)}% to ${fmt(ph.last.value, 0)}% in ${ph.last.year - ph.first.year} years; nursing moved from ${fmt(nu.first.value, 0)}% to ${fmt(nu.last.value, 0)}%`;
+    },
+    sub: D => `Share of health workers who are Saudi nationals, all sectors, ${saudization(D).rows[0].year}–${d3max(saudization(D).rows.map(d => d.year))}. The rest are recruited from abroad.`,
+    note: "Saudization targets have moved every profession up, but at very different speeds. Pharmacy and dentistry, where the private sector dominates, moved fastest after 2019. The sudden drop for midwives in 2021 looks more like a change in how they were counted than a real fall, so read that line with care.",
+    method: "Saudi share of each profession across Ministry of Health, other government and private sectors, from the Ministry of Health Statistical Yearbook.",
+    source: "Ministry of Health, via the Saudi Open Data Platform",
+    draw: day14,
+  },
+  15: {
+    headline: D => {
+      const {pts, r} = uhcHale(D), s = pts.find(d => d.iso3 === "SAU");
+      return `Where health services reach more people, healthy lives are longer (r = ${fmt(r, 2)}). Saudi Arabia scores ${fmt(s.uhc, 0)} on coverage and ${fmt(s.hale, 1)} healthy years`;
+    },
+    sub: D => `UHC service coverage index against healthy life expectancy at birth, ${uhcHale(D).year}, 20 comparison countries. The line is the best straight-line fit.`,
+    note: "The relationship is strong, but it is a correlation. Richer countries tend to have both better coverage and healthier populations, so part of the link runs through income, education and safer living conditions.",
+    method: "UHC service coverage index (SDG 3.8.1) from the UN SDG database and WHO HALE estimates, same year. r is the Pearson correlation across the countries shown.",
+    source: "UN SDG Global Database; WHO Global Health Observatory",
+    draw: day15,
+  },
+  16: {
+    headline: D => {
+      const {first, last} = measlesU5(D);
+      return `Measles vaccine coverage barely moved (${fmt(first.cov, 0)}% to ${fmt(last.cov, 0)}%), while under-5 deaths fell ${pct(1 - last.u5 / first.u5)}. Something else drove most of the drop`;
+    },
+    sub: D => `Saudi Arabia's path, ${measlesU5(D).first.year}–${measlesU5(D).last.year}: measles vaccine coverage against under-5 mortality, one dot per year.`,
+    note: "A cross-country chart would show high vaccination and low child deaths together, and invite a causal reading. Following one country over time breaks that: Saudi coverage was already high in 2000, so the later fall in child deaths came from other things, such as better newborn care, hospital deliveries and safer pregnancies. Vaccines still matter: they keep outbreaks from undoing those gains.",
+    method: "WHO/UNICEF measles first-dose coverage and UN IGME under-5 mortality, both via the World Bank. This chart shows why a correlation across countries is not proof of cause.",
+    source: "World Bank (WHO/UNICEF, UN IGME)",
+    draw: day16,
+  },
+  17: {
+    headline: D => {
+      const {first, last} = budget(D);
+      return `The Ministry of Health budget rose from ${fmt(first.moh, 0)} to ${fmt(last.moh, 0)} billion riyals between ${first.year} and ${last.year}, and from ${fmt(first.share, 1)}% to ${fmt(last.share, 1)}% of government spending`;
+    },
+    sub: () => "A remake of the familiar budget pie. The pie shows one year's share; the bars show the trend and keep the share as a label.",
+    note: "A pie can only show one year, and a 10% slice is hard to read. The bars show both the money and its share, so the 2023 dip and the 2024 jump are obvious.",
+    method: "Ministry of Health budget and total government budget, in billion riyals, from the budget statements published on the Saudi Open Data Platform. Budgets are allocations, not actual spending.",
+    source: "Ministry of Health, via the Saudi Open Data Platform",
+    draw: day17,
+  },
+  18: {
+    headline: D => {
+      const {nat, rows} = csection(D);
+      return `${pct(nat.total)} of Saudi births are by caesarean section, rising to ${pct(nat.private)} in private hospitals. ${rows[0].region} has the highest rate, ${pct(rows[0].total)}`;
+    },
+    sub: D => `Caesarean births as a share of live births by region and sector, ${csection(D).year}. Sand dot: all sectors.`,
+    legend: [["Ministry of Health", GREEN], ["Private", INK_GREEN], ["All sectors", SAND]],
+    note: "WHO suggests that rates above about 10 to 15% at population level do not further reduce maternal or newborn deaths. Every Saudi region is well above that. Private hospitals perform caesareans more often than Ministry of Health hospitals in most regions.",
+    method: "Live births and caesarean live births by sector and region from the Ministry of Health Statistical Yearbook, via the Saudi Open Data Platform. Some regions have no private maternity data.",
+    source: "Ministry of Health, via the Saudi Open Data Platform",
+    draw: day18,
   },
 };
 

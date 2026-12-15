@@ -80,3 +80,7 @@
 .ch-ms-panel { min-width: 0; }
 .ch-ms-k { font-family: "IBM Plex Mono", monospace; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mu-sand-deep); }
 .ch-ms-t { font-size: .82rem; font-weight: 600; margin-bottom: 4px; }
+/* Day 17: remake */
+.ch-remake { display: grid; gap: 24px; align-items: start; }
+.ch-remake-before { opacity: .85; }
+.ch-remake-before svg { display: block; margin-top: 10px; }
