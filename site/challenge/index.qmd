@@ -1,7 +1,7 @@
 ---
 title: ""
 pagetitle: "Mu'ashir chart challenge | تحدي مؤشر للرسوم البيانية"
-description: "Thirty charts in five themed weeks, each built from Mu'ashir's open health data for Saudi Arabia and the GCC."
+description: "Thirty charts in five themes, each built from Mu'ashir's open health data for Saudi Arabia and the GCC."
 css: challenge.css
 ---
 
@@ -9,32 +9,81 @@ css: challenge.css
 
 ```{ojs}
 //| echo: false
-html`<section class="ch-hero">
-  <div class="ch-hero-ar">تحدي مؤشر للرسوم البيانية</div>
-  <h1>The Mu'ashir chart challenge</h1>
-  <p>Thirty charts in five themed weeks, one prompt a day, in the spirit of the community #30DayChartChallenge. Every chart is built from the open health data behind Mu'ashir: WHO, the World Bank, the Saudi Open Data Platform, GASTAT and IHME. The sixth day of each week belongs to one of those data partners.</p>
-  <div class="ch-hero-count"><b>${Object.keys(DAYS).length}</b> of 30 charts published</div>
+FEATURED = [
+  {n: 4, tag: "Compare", how: ["Hover any line for its values"]},
+  {n: 10, tag: "Spot the signal", how: ["Hover a bar for the season"]},
+  {n: 18, tag: "Break it down", how: ["Hover a region to compare sectors"]},
+  {n: 23, tag: "See the pattern", how: ["Hover any year for the date"]},
+  {n: 27, tag: "Watch it move", how: ["Press play", "Drag the slider"]},
+]
+html`<section class="sx-hero sx-bleed">
+  <div class="sx-wrap">
+    <div class="sx-hero-ar">تحدي مؤشر للرسوم البيانية</div>
+    <h1>Saudi health data has a story.<br><span>Thirty charts tell it.</span></h1>
+    <p class="sx-lead">The Mu'ashir chart challenge turns open data from WHO, the World Bank, the Saudi Open Data Platform, GASTAT and IHME into thirty interactive charts, one idea each.</p>
+    <div class="sx-hero-cta"><a class="sx-btn" href="#featured">See it in action</a><a class="sx-btn sx-btn-ghost" href="#all">Browse all 30</a></div>
+    <ul class="sx-pills"><li>Open data</li><li>Interactive</li><li>Saudi Arabia and the GCC</li></ul>
+    <div class="sx-stats">
+      <div><b>30</b><span>charts</span></div><div><b>5</b><span>themes</span></div><div><b>6</b><span>open sources</span></div><div><b>13</b><span>Saudi regions</span></div>
+    </div>
+  </div>
 </section>`
 ```
 
 ```{ojs}
 //| echo: false
-html`<nav class="ch-weeknav" aria-label="Weeks">${WEEKS.map(w => html`<a href=${`#week-${w.n}`}><span>Week ${w.n}</span> ${w.name}</a>`)}</nav>`
+featW = width >= 992 ? Math.floor(width * 0.56) : width - 8
+html`<section id="featured" class="sx-featured">${FEATURED.map((f, i) => {
+  const day = DAYS[f.n];
+  return html`<article class="sx-feature${i % 2 ? " sx-flip" : ""}">
+    <div class="sx-feature-text">
+      <div class="sx-feature-num">${String(i + 1).padStart(2, "0")} — ${f.tag}</div>
+      <h2>${day.headline(D)}</h2>
+      <p>${day.note}</p>
+      <ul class="sx-how">${f.how.map(h => html`<li>${h}</li>`)}</ul>
+      <a class="sx-more" href=${dayHref(f.n)}>Day ${f.n} · ${PROMPTS[f.n - 1]} →</a>
+    </div>
+    <div class="sx-feature-chart">
+      ${day.legend ? html`<div class="ch-legend">${day.legend.map(([l, c]) => html`<span><i style="background:${c}"></i>${l}</span>`)}</div>` : ""}
+      ${day.draw(D, lib, featW)}
+      <div class="ch-source">Source: ${day.source}</div>
+    </div>
+  </article>`;
+})}</section>`
 ```
 
 ```{ojs}
 //| echo: false
-cardW = width >= 992 ? Math.floor((width - 28) / 2) - 36 : width - 32
-html`<div>${WEEKS.map(w => html`<section class="ch-week" id=${`week-${w.n}`}>
-  <h2><span class="ch-week-n">Week ${w.n}</span> ${w.name} <span class="ch-week-ar">${w.ar}</span></h2>
-  <p class="ch-week-intro">${w.intro}</p>
-  ${(() => { const ns = [1, 2, 3, 4, 5, 6].map(i => (w.n - 1) * 6 + i);
-    const built = ns.filter(n => DAYS[n]), soon = ns.filter(n => !DAYS[n]);
-    return html`${built.length ? html`<div class="ch-grid">${built.map(n => entry(n, D, lib, cardW))}</div>` : ""}
-      ${soon.length ? html`<div class="ch-soon-grid">${soon.map(n => entry(n, D, lib, cardW))}</div>` : ""}`; })()}
-</section>`)}</div>`
+gridW = width >= 1100 ? Math.floor((width - 2 * 20) / 3) - 34 : width >= 700 ? Math.floor((width - 20) / 2) - 34 : width - 34
+{
+  const grid = html`<div class="sx-grid">${Array.from({length: 30}, (_, i) => i + 1).map(n => {
+    const day = DAYS[n], w = weekOf(n);
+    return html`<a class="sx-card" data-week=${w.n} href=${dayHref(n)}>
+      <div class="ch-kicker"><span class="ch-num">${dayNum(n)}</span> ${PROMPTS[n - 1]}</div>
+      <h3>${day.headline(D)}</h3>
+      <div class="sx-thumb">${day.draw(D, lib, gridW)}</div>
+    </a>`;
+  })}</div>`;
+  const chips = [{n: 0, name: "All"}, ...WEEKS];
+  const bar = html`<div class="sx-filter" role="tablist">${chips.map(w => html`<button type="button" data-week=${w.n} class=${w.n === 0 ? "on" : ""}>${w.n ? html`<span>${w.n}</span> ${w.name}` : "All 30"}</button>`)}</div>`;
+  bar.querySelectorAll("button").forEach(b => b.onclick = () => {
+    bar.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+    const wk = +b.dataset.week;
+    grid.querySelectorAll(".sx-card").forEach(c => { c.style.display = !wk || +c.dataset.week === wk ? "" : "none"; });
+  });
+  return html`<section id="all" class="sx-all">
+    <div class="sx-section-head"><div class="sx-feature-num">All charts</div><h2>Thirty prompts, five themes</h2>
+    <p>Comparisons, distributions, relationships, change over time and uncertainty. Pick a theme, or open any chart for its notes and method.</p></div>
+    ${bar}${grid}
+  </section>`;
+}
 ```
 
-::: {.ch-cta}
-**Want the data behind a chart?** Mu'ashir prepares any series on this page for your report, dashboard or research. [Get in touch](../contact.qmd).
-:::
+```{ojs}
+//| echo: false
+html`<section class="sx-close sx-bleed"><div class="sx-wrap">
+  <p class="sx-close-kicker">Everything on this page can be built for your data.</p>
+  <h2>Need a chart like these for your report, dashboard or briefing?</h2>
+  <a class="sx-btn" href="../contact.html">Get in touch</a>
+</div></section>`
+```

@@ -271,7 +271,8 @@ function day6(D, {Plot}, width) {
 
 // ---- Week 2 helpers -----------------------------------------------------------
 // Countries only (no World, Arab World or income groups), both sexes, one source.
-const countries = (D, rows, source) => rows.filter(d => d.source === source && d.sex === "both" && d.group !== "aggregate");
+// The 20 Mu'ashir comparison countries (GCC, Arab region, benchmarks); G20-only members are left out so the notes stay true.
+const countries = (D, rows, source) => rows.filter(d => d.source === source && d.sex === "both" && d.group !== "aggregate" && d.group !== "g20");
 const worldRow = (rows, source, year) => rows.find(d => d.source === source && d.sex === "both" && d.iso3 === "WLD" && (year == null || d.year === year));
 const fillOf = d => (d.iso3 === "SAU" ? GREEN : d.group === "gcc" ? GREY : LIGHT);
 
