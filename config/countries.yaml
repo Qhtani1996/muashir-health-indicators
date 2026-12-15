@@ -4,6 +4,10 @@ groups:
   gcc: [SAU, ARE, BHR, KWT, OMN, QAT]
   arab_region: [EGY, JOR, IRQ, LBN, MAR, TUN, DZA, YEM]
   benchmarks: [GBR, USA, JPN, TUR, IRN, MYS]
+  # G20 members not already listed above (the EU and African Union are blocs, not countries)
+  g20: [ARG, AUS, BRA, CAN, CHN, FRA, DEU, IND, IDN, ITA, MEX, RUS, ZAF, KOR]
+# All 19 G20 member countries, for the G20 comparison page
+g20_members: [ARG, AUS, BRA, CAN, CHN, FRA, DEU, IND, IDN, ITA, JPN, KOR, MEX, RUS, SAU, ZAF, TUR, GBR, USA]
 # World Bank aggregates (WHO GHO publishes these under different codes; added later)
 aggregates: [WLD, ARB, HIC, UMC]
 # UN M49 codes, used by the UN SDG Global Database API
@@ -28,4 +32,18 @@ m49:
   TUR: 792
   IRN: 364
   MYS: 458
+  ARG: 32
+  AUS: 36
+  BRA: 76
+  CAN: 124
+  CHN: 156
+  FRA: 250
+  DEU: 276
+  IND: 356
+  IDN: 360
+  ITA: 380
+  MEX: 484
+  RUS: 643
+  ZAF: 710
+  KOR: 410
   WLD: 1

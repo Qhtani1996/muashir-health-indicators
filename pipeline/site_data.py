@@ -122,7 +122,7 @@ def build(data_dir: Path, out: Path, api: Path | None = None, base_url="https://
     out.mkdir(parents=True, exist_ok=True)
     gcc = countries["groups"]["gcc"]
     site = {"sources": SOURCE_LABELS, "licences": SOURCE_LICENCES, "countries": ctab, "focus": countries["focus"],
-            "gcc": gcc, "indicators": {}, "headlines": {c: {} for c in gcc}}
+            "gcc": gcc, "g20": countries.get("g20_members", []), "indicators": {}, "headlines": {c: {} for c in gcc}}
     for ind, spec in indicators.items():
         part = df[df.indicator == ind]
         if part.empty:

@@ -33,7 +33,7 @@ sex = sexKeys.find(s => sexLabels[s] === sexLabel)
 
 ```{ojs}
 //| echo: false
-groupOrder = ({gcc: 0, aggregate: 1, arab_region: 2, benchmarks: 3})
+groupOrder = ({gcc: 0, aggregate: 1, arab_region: 2, benchmarks: 3, g20: 4})
 choices = Array.from(new Map(raw.filter(d => d.source === source && d.iso3 !== focus).map(d => [d.country, d])).values())
   .sort((a, b) => (groupOrder[a.group] ?? 9) - (groupOrder[b.group] ?? 9) || a.country.localeCompare(b.country))
   .map(d => d.country)

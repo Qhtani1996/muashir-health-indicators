@@ -199,3 +199,5 @@ svg[class^="plot-"] text { font-variant-numeric: tabular-nums; }
 .mu-contact-item:hover { border-color: #0b7a55; }
 .mu-contact-k { display: block; font-family: "IBM Plex Mono", monospace; font-size: .75rem; color: #a87d1e; text-transform: uppercase; letter-spacing: .06em; }
 .mu-contact-item b { font-size: 1.1rem; color: #0e3b2e; }
+.mu-sm-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 760px) { .mu-sm-3 { grid-template-columns: minmax(0, 1fr); } }
