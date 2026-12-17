@@ -207,3 +207,39 @@ svg[class^="plot-"] text { font-variant-numeric: tabular-nums; }
 .mu-code { background: #0e3b2e; color: #f3efe3; border-radius: 10px; padding: 14px 16px; font-size: .78rem; white-space: pre-wrap; margin-top: 10px; }
 .mu-code code { color: inherit; background: none; }
 .observablehq select[multiple] { min-width: 420px; }
+/* Landing intro */
+.mu-intro { padding: 44px 44px 38px; margin-top: 8px; }
+.mu-intro h1 { font-family: "IBM Plex Serif", serif; color: #fff; font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.1; margin: 4px 0 14px; font-weight: 700; max-width: 22ch; }
+.mu-intro p { font-size: 1.08rem; max-width: 70ch; line-height: 1.6; }
+.mu-section-title { font-family: "IBM Plex Serif", serif; color: #0e3b2e; font-size: 1.55rem; margin: 34px 0 14px; }
+.mu-glance-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.mu-glance-tile { background: #fff; border: 1px solid var(--mu-line); border-top: 4px solid #0b7a55; border-radius: 12px; padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 2px; }
+.mu-glance-tile b { font-family: "IBM Plex Serif", serif; font-size: 2.1rem; color: #0e3b2e; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.mu-glance-label { font-weight: 600; color: #0b7a55; }
+.mu-glance-sub { font-size: .82rem; color: #5b6a63; line-height: 1.35; margin-top: 4px; }
+.mu-source-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.mu-source { display: flex; gap: 14px; align-items: center; background: #fff; border: 1px solid var(--mu-line); border-radius: 12px; padding: 14px 16px; text-decoration: none; color: inherit; transition: border-color .15s, box-shadow .15s; }
+.mu-source:hover { border-color: #0b7a55; box-shadow: 0 2px 10px rgba(14,59,46,.08); }
+.mu-source-mark { flex: 0 0 64px; height: 64px; border-radius: 12px; background: #0e3b2e; color: #d8b44a; display: grid; place-items: center; font-family: "IBM Plex Mono", monospace; font-weight: 700; font-size: .95rem; letter-spacing: .02em; }
+.mu-source-text { display: flex; flex-direction: column; line-height: 1.35; min-width: 0; }
+.mu-source-text b { color: #0e3b2e; }
+.mu-source-text span { font-size: .88rem; color: #3b4a44; }
+.mu-source-text .mu-source-meta { font-size: .78rem; color: #8a6d1f; margin-top: 2px; }
+.mu-source-pubs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+.mu-source-pubs-label { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: #5b6a63; margin-right: 6px; }
+.mu-pub { background: #f1ece0; border-radius: 999px; padding: 5px 12px; font-size: .85rem; color: #3b4a44; }
+.mu-pub b { color: #0e3b2e; margin-right: 4px; font-family: "IBM Plex Mono", monospace; }
+.mu-pub i { color: #8a6d1f; font-style: normal; margin-left: 6px; font-size: .78rem; }
+.mu-story-title { font-family: "IBM Plex Serif", serif; font-size: clamp(2rem, 4vw, 3.2rem); color: #0e3b2e; font-weight: 700; line-height: 1.08; margin: 6px 0 14px; border: 0; }
+.mu-story-hero { margin-top: 40px; }
+@media (max-width: 1100px) { .mu-glance-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .mu-source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .mu-intro { padding: 28px 22px; } .mu-glance-grid, .mu-source-grid { grid-template-columns: minmax(0, 1fr); } }
+.mu-intro { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 36px; align-items: center; }
+.mu-intro-nav { display: flex; flex-direction: column; gap: 8px; position: relative; z-index: 1; }
+.mu-intro-nav > span { font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; color: #d8b44a; font-weight: 600; }
+.mu-intro-nav a { display: flex; flex-direction: column; padding: 11px 14px; border: 1px solid rgba(255,255,255,.18); border-radius: 10px; background: rgba(255,255,255,.04); text-decoration: none; color: #fff; }
+.mu-intro-nav a:hover { background: rgba(255,255,255,.1); border-color: #d8b44a; }
+.mu-intro-nav b { color: #fff; }
+.mu-intro-nav i { font-style: normal; font-size: .85rem; opacity: .8; }
+.mu-mark-long { font-size: .72rem; }
+@media (max-width: 1100px) { .mu-intro { grid-template-columns: minmax(0, 1fr); } }
