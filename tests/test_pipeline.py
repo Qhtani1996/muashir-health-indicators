@@ -233,3 +233,18 @@ def test_population_carries_regional_shares_forward(tmp_path):
     assert r23.population == 80 and bool(r23.approx)
     assert not p[(p.region_en == "Saudi Arabia") & (p.year == 2023)].approx.iloc[0]
     assert len(p) == 6  # 2 national + 2 regions x 2 years
+
+
+def test_share_exports_add_rates(tmp_path):
+    from pipeline import share
+    data, site = tmp_path / "data", tmp_path / "site"
+    data.mkdir(); site.mkdir()
+    pd.DataFrame([{"indicator_id": "beds", "indicator_en": "Beds", "indicator_ar": "", "theme": "t", "unit": "count",
+                   "geography_level": "region", "region_en": "Riyadh", "region_ar": "", "year": 2022, "sector": "total",
+                   "sex": "both", "nationality": "all", "value": 50, "publisher": "MOH", "dataset_id": "x",
+                   "dataset_title_en": "", "source_url": "", "notes": ""}]).to_csv(data / "odp.csv", index=False)
+    pd.DataFrame([{"region_en": "Riyadh", "year": 2022, "population": 100000, "approx": False}]).to_csv(data / "population.csv", index=False)
+    sheets = share.build(data, site)
+    assert sheets["saudi_regions"].value_per_10k.iloc[0] == 5.0
+    assert (site / "share/muashir_open_data.xlsx").exists()
+    assert (site / "share/muashir_saudi_regions.csv").read_bytes()[:3] == b"\xef\xbb\xbf"

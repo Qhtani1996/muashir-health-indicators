@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
   - data/*
+  - data/share/*
   - assets/*.js
   - assets/*.svg
   - favicon.svg
@@ -85,8 +86,6 @@ website:
         text: Qatar
     - href: regions.qmd
       text: Saudi regions
-    - href: challenge/index.qmd
-      text: Chart challenge
     - href: causes.qmd
       text: Burden of disease
     - href: contact.qmd

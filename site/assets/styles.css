@@ -201,3 +201,9 @@ svg[class^="plot-"] text { font-variant-numeric: tabular-nums; }
 .mu-contact-item b { font-size: 1.1rem; color: #0e3b2e; }
 .mu-sm-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 760px) { .mu-sm-3 { grid-template-columns: minmax(0, 1fr); } }
+.mu-builder-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 6px 0 14px; }
+.mu-builder-actions .mu-btn, .mu-insight > button.mu-btn { cursor: pointer; border: 1px solid #0b7a55; }
+.mu-insight .mu-btn-outline { color: #0b7a55; background: #fff; }
+.mu-code { background: #0e3b2e; color: #f3efe3; border-radius: 10px; padding: 14px 16px; font-size: .78rem; white-space: pre-wrap; margin-top: 10px; }
+.mu-code code { color: inherit; background: none; }
+.observablehq select[multiple] { min-width: 420px; }

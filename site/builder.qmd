@@ -1,0 +1,219 @@
+---
+title: "Data builder"
+subtitle: "Pick the indicators, places and years you need. The table fills in, ready to copy into Excel, download, share as a link or connect to Power BI."
+search: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+```{ojs}
+//| echo: false
+site = FileAttachment("data/site.json").json()
+parseCsv = async f => d3.csvParse((await f.text()).replace(/^\ufeff/, ""), d3.autoType)
+params = new URLSearchParams(location.search)
+listParam = k => (params.get(k) ?? "").split(",").map(s => s.trim()).filter(Boolean)
+BASE = "https://muashir.org/data/share/"
+viewof dataset = Inputs.radio(["Countries (WHO, World Bank, UN)", "Saudi regions (Open Data Platform)"], {label: "Data", value: params.get("ds") === "regions" ? "Saudi regions (Open Data Platform)" : "Countries (WHO, World Bank, UN)"})
+isReg = dataset.startsWith("Saudi")
+```
+
+```{ojs}
+//| echo: false
+raw = isReg ? parseCsv(FileAttachment("data/share/muashir_saudi_regions.csv")) : parseCsv(FileAttachment("data/share/muashir_indicators.csv"))
+```
+
+::: {.mu-insight}
+## 1. Choose
+
+<p class="mu-note">To pick several indicators or places, hold Ctrl (Cmd on a Mac) while clicking.</p>
+
+```{ojs}
+//| echo: false
+indOptions = isReg
+  ? [...new Map(raw.map(d => [d.indicator_id, d.indicator_en])).entries()].sort((a, b) => a[1].localeCompare(b[1]))
+  : Object.entries(site.indicators).map(([k, m]) => [k, m.name])
+indWanted = listParam("ind").filter(k => indOptions.some(o => o[0] === k))
+viewof indNames = Inputs.select(indOptions.map(o => o[1]), {label: "Indicators", multiple: true, size: 8,
+  value: (indWanted.length ? indWanted : [isReg ? "hospital_beds" : "life_expectancy"]).map(k => indOptions.find(o => o[0] === k)?.[1]).filter(Boolean)})
+indIds = indNames.map(n => indOptions.find(o => o[1] === n)[0])
+```
+
+```{ojs}
+//| echo: false
+groupSets = ({
+  "GCC": site.gcc,
+  "G20": site.g20,
+  "Arab region": Object.entries(site.countries).filter(([k, c]) => c.group === "arab_region").map(([k]) => k),
+  "Global benchmarks": Object.entries(site.countries).filter(([k, c]) => c.group === "benchmarks" || c.group === "aggregate").map(([k]) => k)
+})
+placeOptions = isReg
+  ? ["Saudi Arabia", ...[...new Set(raw.filter(d => d.geography_level === "region").map(d => d.region_en))].sort()].map(r => [r, r === "Saudi Arabia" ? "Saudi Arabia (national)" : r])
+  : Object.entries(site.countries).map(([k, c]) => [k, c.name]).sort((a, b) => a[0] === "SAU" ? -1 : b[0] === "SAU" ? 1 : a[1].localeCompare(b[1]))
+viewof preset = isReg ? Inputs.radio(["All regions", "National only", "Custom"], {label: "Quick pick", value: listParam("c").length ? "Custom" : "All regions"})
+  : Inputs.radio(["GCC", "G20", "Arab region", "Global benchmarks", "Custom"], {label: "Quick pick", value: listParam("c").length ? "Custom" : "GCC"})
+```
+
+```{ojs}
+//| echo: false
+presetCodes = preset === "Custom" ? (listParam("c").length ? listParam("c") : [isReg ? "Saudi Arabia" : "SAU"])
+  : isReg ? (preset === "National only" ? ["Saudi Arabia"] : placeOptions.map(o => o[0])) : groupSets[preset]
+viewof placeNames = Inputs.select(placeOptions.map(o => o[1]), {label: isReg ? "Regions" : "Countries", multiple: true, size: 10,
+  value: presetCodes.map(c => placeOptions.find(o => o[0] === c)?.[1]).filter(Boolean)})
+placeCodes = placeNames.map(n => placeOptions.find(o => o[1] === n)[0])
+```
+
+```{ojs}
+//| echo: false
+yearsAll = d3.extent(raw, d => d.year)
+viewof yearFrom = Inputs.number([yearsAll[0], yearsAll[1]], {label: "From year", step: 1, value: +(params.get("from") ?? (isReg ? yearsAll[0] : 2010))})
+viewof yearTo = Inputs.number([yearsAll[0], yearsAll[1]], {label: "To year", step: 1, value: +(params.get("to") ?? yearsAll[1])})
+viewof sexLabel = Inputs.radio(["Both sexes", "Female", "Male", "All"], {label: "Sex", value: ({female: "Female", male: "Male", all: "All"})[params.get("sex")] ?? "Both sexes"})
+sexCode = ({"Both sexes": "both", Female: "female", Male: "male", All: null})[sexLabel]
+```
+
+```{ojs}
+//| echo: false
+viewof mainOnly = isReg ? Inputs.input(false) : Inputs.toggle({label: "Main source only", value: params.get("src") !== "all"})
+viewof regOpts = isReg ? Inputs.checkbox(["Add per 10,000 people", "Include sector breakdown", "Include Saudi / non-Saudi split"], {label: "Options", value: ["Add per 10,000 people"]}) : Inputs.input([])
+viewof layout = Inputs.radio(["Long (one row per year)", "Wide (years as columns)"], {label: "Layout", value: params.get("layout") === "wide" ? "Wide (years as columns)" : "Long (one row per year)"})
+```
+:::
+
+```{ojs}
+//| echo: false
+primaryOf = Object.fromEntries(Object.entries(site.indicators).map(([k, m]) => [k, m.primary]))
+picked = {
+  const lo = Math.min(yearFrom, yearTo), hi = Math.max(yearFrom, yearTo);
+  const ind = new Set(indIds), pl = new Set(placeCodes);
+  if (!isReg) {
+    return raw.filter(d => ind.has(d.indicator) && pl.has(d.iso3) && d.year >= lo && d.year <= hi
+      && (!sexCode || d.sex === sexCode) && (!mainOnly || d.source === primaryOf[d.indicator]))
+      .map(d => ({Indicator: d.indicator_name, Country: d.country, ISO3: d.iso3, Year: d.year, Sex: d.sex, Value: d.value,
+                  Lower: d.lower ?? null, Upper: d.upper ?? null, Unit: d.unit, Source: d.source}));
+  }
+  const perK = regOpts.includes("Add per 10,000 people"), sectors = regOpts.includes("Include sector breakdown"), nat = regOpts.includes("Include Saudi / non-Saudi split");
+  const sectorsOf = d3.group(raw.filter(d => ind.has(d.indicator_id)), d => d.indicator_id);
+  const kept = raw.filter(d => {
+    if (!ind.has(d.indicator_id) || !pl.has(d.region_en) || d.year < lo || d.year > hi) return false;
+    if (sexCode && d.sex !== sexCode) return false;
+    if (!nat && d.nationality !== "all" && sectorsOf.get(d.indicator_id).some(x => x.nationality === "all")) return false;
+    if (!sectors && d.sector !== "total" && sectorsOf.get(d.indicator_id).some(x => x.sector === "total" && x.region_en === d.region_en)) return false;
+    return true;
+  });
+  return kept.map(d => ({_id: d.indicator_id, Indicator: d.indicator_en, Region: d.region_en, Year: d.year, Sector: d.sector, Sex: d.sex, Nationality: d.nationality,
+    Value: d.value, ...(perK ? {"Per 10,000": d.value_per_10k ?? null, "Population": d.population ?? null, "Population estimated": d.population_estimated ?? null} : {}),
+    Unit: d.unit, Publisher: d.publisher, Dataset: d.dataset_id}));
+}
+placeKey = d => d.Country ?? d.Region
+shown = picked.map(({_id, ...r}) => r).sort((a, b) => d3.ascending(a.Indicator, b.Indicator)
+  || d3.ascending(!["Saudi Arabia"].includes(placeKey(a)), !["Saudi Arabia"].includes(placeKey(b)))
+  || d3.ascending(placeKey(a), placeKey(b)) || d3.ascending(a.Year, b.Year))
+wide = {
+  if (!layout.startsWith("Wide")) return shown;
+  const keyCols = Object.keys(shown[0] ?? {}).filter(k => !["Year", "Value", "Lower", "Upper", "Per 10,000", "Population", "Population estimated", "Dataset"].includes(k));
+  const years = [...new Set(picked.map(d => d.Year))].sort();
+  const valCol = isReg && regOpts.includes("Add per 10,000 people") ? "Per 10,000" : "Value";
+  const out = d3.groups(shown, d => keyCols.map(k => d[k]).join("|")).map(([, rows]) => {
+    const r = Object.fromEntries(keyCols.map(k => [k, rows[0][k]]));
+    if (valCol !== "Value") r.Measure = "per 10,000 people";
+    for (const y of years) { const hit = rows.find(x => x.Year === y); r[String(y)] = hit ? hit[valCol] : null; }
+    return r;
+  });
+  return out;
+}
+cols = {
+  const ks = Object.keys(wide[0] ?? {});
+  const yrs = ks.filter(k => /^\d{4}$/.test(k)).sort();
+  return [...ks.filter(k => !/^\d{4}$/.test(k)), ...yrs];
+}
+```
+
+::: {.mu-insight}
+## 2. Your table
+
+```{ojs}
+//| echo: false
+html`<p class="mu-headline"><b>${d3.format(",")(wide.length)}</b> rows${wide.length && picked.length !== wide.length ? ` (from ${d3.format(",")(picked.length)} values)` : ""}. ${!wide.length ? "Nothing matches yet: try more years, another sex, or turn off “Main source only”." : ""}</p>`
+```
+
+```{ojs}
+//| echo: false
+toDelim = (rows, sep) => {
+  if (!rows.length) return "";
+  const esc = v => v == null ? "" : sep === "," && /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+  return [cols.join(sep), ...rows.map(r => cols.map(c => esc(r[c])).join(sep))].join("\n");
+}
+shareUrl = {
+  const p = new URLSearchParams();
+  if (isReg) p.set("ds", "regions");
+  p.set("ind", indIds.join(","));
+  p.set("c", placeCodes.join(","));
+  p.set("from", Math.min(yearFrom, yearTo)); p.set("to", Math.max(yearFrom, yearTo));
+  if (sexCode !== "both") p.set("sex", sexCode ?? "all");
+  if (!isReg && !mainOnly) p.set("src", "all");
+  if (layout.startsWith("Wide")) p.set("layout", "wide");
+  return `${location.origin}${location.pathname}?${p.toString()}`;
+}
+{
+  const status = html`<span class="mu-note" style="margin-left:10px"></span>`;
+  const flash = t => { status.textContent = t; setTimeout(() => status.textContent = "", 2500); };
+  const copyBtn = html`<button class="mu-btn mu-btn-green">Copy table for Excel</button>`;
+  copyBtn.onclick = async () => { await navigator.clipboard.writeText(toDelim(wide, "\t")); flash("Copied. Paste into Excel with Ctrl+V."); };
+  const dl = html`<button class="mu-btn mu-btn-outline">Download CSV</button>`;
+  dl.onclick = () => {
+    const blob = new Blob(["\ufeff" + toDelim(wide, ",")], {type: "text/csv;charset=utf-8"});
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "muashir_selection.csv"; a.click();
+  };
+  const link = html`<button class="mu-btn mu-btn-outline">Copy link to this table</button>`;
+  link.onclick = async () => { await navigator.clipboard.writeText(shareUrl); flash("Link copied. Anyone with it sees the same table."); };
+  return html`<div class="mu-builder-actions">${copyBtn}${dl}${link}${status}</div>`;
+}
+```
+
+```{ojs}
+//| echo: false
+Inputs.table(wide, {columns: cols, rows: 18, maxWidth: width, layout: "auto",
+  format: Object.assign({Year: y => String(y)}, Object.fromEntries(Object.keys(wide[0] ?? {}).filter(k => /^\d{4}$/.test(k) || ["Value", "Lower", "Upper", "Per 10,000"].includes(k)).map(k => [k, v => v == null ? "" : d3.format(",.4~f")(v)])))})
+```
+:::
+
+::: {.mu-insight}
+## 3. Keep it up to date in Excel or Power BI
+
+<p class="mu-note">Paste this into Excel (Data → Get Data → From Other Sources → Blank Query → Advanced Editor) or Power BI (Get Data → Blank Query → Advanced Editor). It loads the same selection straight from Mu'ashir, and <b>Refresh</b> brings in new years as they are published. Put your internal figures next to it and compare.</p>
+
+```{ojs}
+//| echo: false
+mQuery = {
+  const list = a => `{${a.map(x => `"${String(x).replace(/"/g, '""')}"`).join(", ")}}`;
+  const lo = Math.min(yearFrom, yearTo), hi = Math.max(yearFrom, yearTo);
+  const file = isReg ? "muashir_saudi_regions.csv" : "muashir_indicators.csv";
+  const conds = isReg
+    ? [`List.Contains(${list(indIds)}, [indicator_id])`, `List.Contains(${list(placeCodes)}, [region_en])`]
+    : [`List.Contains(${list(indIds)}, [indicator])`, `List.Contains(${list(placeCodes)}, [iso3])`];
+  conds.push(`[year] >= ${lo}`, `[year] <= ${hi}`);
+  if (sexCode) conds.push(`[sex] = "${sexCode}"`);
+  if (!isReg && mainOnly) conds.push(`[source] = Record.Field(${"[" + indIds.map(k => `${k} = "${primaryOf[k]}"`).join(", ") + "]"}, [indicator])`);
+  if (isReg) conds.push(`List.Contains(${list([...new Set(picked.map(d => `${d._id}|${d.Sector}|${d.Nationality}`))])}, [indicator_id] & "|" & [sector] & "|" & [nationality])`);
+  const typed = isReg ? `{{"year", Int64.Type}, {"value", type number}, {"value_per_10k", type number}, {"population", type number}}` : `{{"year", Int64.Type}, {"value", type number}, {"lower", type number}, {"upper", type number}}`;
+  return `let
+    Source = Csv.Document(Web.Contents("${BASE}${file}"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, ${isReg ? `{"value_per_10k", "population", "population_estimated"}` : `{"lower", "upper"}`}),
+    Typed = Table.TransformColumnTypes(Blanks, ${typed}, "en-US"),
+    Selection = Table.SelectRows(Typed, each ${conds.join("\n        and ")})
+in
+    Selection`;
+}
+{
+  const pre = html`<pre class="mu-code"><code>${mQuery}</code></pre>`;
+  const btn = html`<button class="mu-btn mu-btn-outline">Copy query</button>`;
+  btn.onclick = async () => { await navigator.clipboard.writeText(mQuery); btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy query", 2000); };
+  return html`${btn}${pre}`;
+}
+```
+
+<p class="mu-note">Prefer the whole file? These links always hold the latest data: <a href="https://muashir.org/data/share/muashir_open_data.xlsx">Excel workbook (all sheets)</a> · <a href="https://muashir.org/data/share/muashir_indicators.csv">countries CSV</a> · <a href="https://muashir.org/data/share/muashir_saudi_regions.csv">Saudi regions CSV</a> · <a href="https://muashir.org/data/share/muashir_population.csv">population CSV</a> · <a href="https://muashir.org/data/share/muashir_gbd.csv">burden of disease CSV</a>.</p>
+:::
+
+<p class="mu-note">Sources and licences: WHO Global Health Observatory and World Bank WDI (CC BY 4.0), UN SDG Global Database, Saudi Open Data Platform (Saudi Open Data License; credit the publisher in each row), GASTAT population, and IHME GBD 2023 (non-commercial use only). Please cite the original source and Mu'ashir (muashir.org) when you use these numbers. Questions: <a href="mailto:alqahtanimeshal96@gmail.com?subject=Mu%27ashir%20data%20builder">alqahtanimeshal96@gmail.com</a>.</p>

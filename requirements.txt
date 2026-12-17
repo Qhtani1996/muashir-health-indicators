@@ -4,3 +4,4 @@ pyarrow>=17
 pandera>=0.24
 pyyaml>=6
 pytest>=8
+openpyxl>=3.1
