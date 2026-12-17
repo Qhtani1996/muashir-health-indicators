@@ -1,10 +1,8 @@
 {
-  "built_at": "2026-12-17T13:25:39Z",
+  "built_at": "2026-12-17T17:37:42Z",
   "rows": 40046,
   "failed_calls": [
-    "hospital_beds: world_bank SH.MED.BEDS.ZS: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
-    "health_spending: world_bank SH.XPD.CHEX.GD.ZS: 502 Server Error: Bad Gateway for url: https://api.worldbank.org/v2/country/IRQ;ITA;JOR;JPN;KOR;KWT;LBN;MAR;MEX;MYS;OMN;QAT;RUS;SAU;TUN/indicator/SH.XPD.CHEX.GD.ZS?format=json&per_page=1000&date=2000%3A2030&page=1",
-    "measles_immunization: world_bank SH.IMM.MEAS: 502 Server Error: Bad Gateway for url: https://api.worldbank.org/v2/country/TUR;USA;YEM;ZAF;WLD;ARB;HIC;UMC/indicator/SH.IMM.MEAS?format=json&per_page=1000&date=2000%3A2030&page=1"
+    "measles_immunization: world_bank SH.IMM.MEAS: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)"
   ],
   "indicators": {
     "life_expectancy": {

@@ -1,516 +1,516 @@
 indicator,source,source_code,iso3,country,year,sex,value,lower,upper,unit,retrieved_at
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2004,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2013,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2014,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2015,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2018,both,99.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2019,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2020,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2021,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2022,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2000,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2001,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2002,both,98.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2003,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2004,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2005,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2006,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2007,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2008,both,94.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2009,both,97.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2010,both,95.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2011,both,97.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2012,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2013,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2014,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2015,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2016,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2017,both,93.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2018,both,99.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2019,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2020,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2021,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2022,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2023,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2000,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2001,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2002,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2003,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2004,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2005,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2006,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2007,both,99.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2008,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2009,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2010,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2011,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2012,both,99.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2013,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2014,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2015,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2016,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2017,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2018,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2019,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2020,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2021,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2022,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2023,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2000,both,97.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2001,both,97.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2002,both,97.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2003,both,97.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2004,both,97.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2005,both,97.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2006,both,97.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2007,both,97.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2008,both,97.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2009,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2010,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2011,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2012,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2013,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2014,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2015,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2016,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2017,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2018,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2019,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2020,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2021,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2022,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2000,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2001,both,98.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2002,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2003,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2004,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2005,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2006,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2007,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2008,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2009,both,98.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2010,both,98.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2011,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2012,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2013,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2014,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2015,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2016,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2017,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2018,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2019,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2020,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2021,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2022,both,98.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2023,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2024,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2000,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2001,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2002,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2003,both,98.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2004,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2005,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2006,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2007,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2008,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2009,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2010,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2011,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2012,both,98.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2013,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2014,both,97.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2015,both,97.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2016,both,97.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2017,both,97.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2018,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2019,both,98.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2020,both,97.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2021,both,97.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2022,both,97.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2023,both,97.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2000,both,96.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2001,both,97.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2002,both,96.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2003,both,95.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2004,both,97.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2005,both,97.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2006,both,97.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2007,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2008,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2009,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2010,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2011,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2012,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2013,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2014,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2015,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2016,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2000,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2001,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2002,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2003,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2004,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2005,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2006,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2007,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2008,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2009,both,98.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2010,both,96.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2011,both,96.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2012,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2013,both,96.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2014,both,96.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2015,both,97.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2016,both,96.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2017,both,97.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2018,both,96.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2019,both,96.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2020,both,96.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2021,both,96.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2023,both,96.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DZA,Algeria,2006,both,95.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DZA,Algeria,2013,both,96.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,DZA,Algeria,2019,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2000,both,60.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2003,both,69.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2005,both,74.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2008,both,78.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2014,both,91.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2021,both,97.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2001,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2004,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2005,both,97.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2006,both,98.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2007,both,98.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2008,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2009,both,97.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2010,both,97.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2011,both,96.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2012,both,97.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2013,both,98.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2014,both,98.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2015,both,97.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2016,both,97.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2017,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2018,both,98.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2019,both,97.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2020,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2021,both,97.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2023,both,97.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2003,both,66.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2007,both,73.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2012,both,83.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2013,both,87.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2016,both,92.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2017,both,90.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2018,both,93.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2019,both,94.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2023,both,95.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2024,both,96.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2000,both,42.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2006,both,46.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2008,both,52.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2014,both,81.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2016,both,81.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2021,both,89.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2000,both,89.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2005,both,97.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2009,both,97.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2010,both,96.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2011,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2012,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2013,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2014,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2023,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2000,both,65.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2006,both,88.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2007,both,79.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2011,both,90.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2012,both,70.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2017,both,93.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2018,both,95.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2019,both,90.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2020,both,90.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2021,both,96.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2000,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2002,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2003,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2004,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2005,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2006,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2007,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2008,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2009,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2010,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2011,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2013,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2014,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2015,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2016,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2017,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2018,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2019,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2020,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2021,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2022,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2023,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2002,both,99.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2007,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2012,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2018,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2023,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2000,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2001,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2002,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2003,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2004,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2005,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2006,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2007,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2008,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2009,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2010,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2011,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2012,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2014,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2015,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2016,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2017,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2018,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2019,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2020,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2021,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2022,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2023,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2000,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2003,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2009,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2012,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2015,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2021,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2024,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2004,both,98.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2005,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2006,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2007,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2008,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2009,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2010,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2011,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2012,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2013,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2014,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2015,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2016,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2017,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2018,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2019,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2020,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2021,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2022,both,99.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2023,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2024,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,LBN,Lebanon,2000,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,LBN,Lebanon,2004,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2004,both,62.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2010,both,74.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2011,both,73.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2018,both,86.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2000,both,88.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2001,both,88.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2002,both,88.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2003,both,89.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2004,both,90.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2005,both,91.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2006,both,93.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2007,both,92.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2008,both,93.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2009,both,95.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2010,both,94.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2011,both,95.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2012,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2013,both,96.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2014,both,95.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2015,both,97.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2016,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2017,both,96.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2018,both,92.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2019,both,89.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2020,both,88.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2021,both,85.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2022,both,87.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2000,both,96.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2001,both,96.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2002,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2003,both,97.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2004,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2005,both,98.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2006,both,98.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2007,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2008,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2009,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2010,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2011,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2012,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2013,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2014,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2015,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2016,both,99.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2017,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2018,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2021,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2022,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2000,both,94.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2005,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2006,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2007,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2008,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2009,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2010,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2011,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2012,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2013,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2014,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2015,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2016,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2017,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2018,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2019,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2020,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2021,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2022,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2023,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2024,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2000,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2001,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2002,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2003,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2004,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2005,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2006,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2007,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2008,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2009,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2010,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2011,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2012,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2014,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2015,both,99.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2016,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2017,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2018,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2019,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2020,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2021,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2023,both,100.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2000,both,99.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2001,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2002,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2003,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2004,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2005,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2006,both,99.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2007,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2008,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2009,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2010,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2011,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2012,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2013,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2014,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2015,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2016,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2017,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2018,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2019,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2020,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2021,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2022,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2023,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2000,both,91.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2005,both,96.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2006,both,96.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2007,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2008,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2009,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2010,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2013,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2015,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2016,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2017,both,99.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2018,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2019,both,94.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2023,both,99.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2024,both,99.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2000,both,89.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2001,both,89.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2006,both,94.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2012,both,73.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2018,both,99.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2023,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2003,both,83.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2008,both,91.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2013,both,98.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2014,both,97.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2015,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2017,both,98.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2018,both,99.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2019,both,97.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2000,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2001,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2002,both,99.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2003,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2004,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2005,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2006,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2007,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2008,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2009,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2010,both,99.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2011,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2012,both,99.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2013,both,99.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2014,both,98.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2015,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2016,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2017,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2018,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2019,both,99.0,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2020,both,99.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2021,both,98.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2022,both,98.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2023,both,98.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2000,both,60.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2001,both,61.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2002,both,61.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2003,both,62.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2004,both,63.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2005,both,64.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2006,both,65.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2007,both,67.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2008,both,68.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2009,both,70.6,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2010,both,72.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2011,both,73.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2012,both,75.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2013,both,76.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2014,both,78.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2015,both,79.5,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2016,both,80.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2017,both,81.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2018,both,82.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2019,both,83.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2020,both,83.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2021,both,84.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2022,both,85.1,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2023,both,85.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2024,both,86.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2025,both,87.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2003,both,26.8,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2006,both,35.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2012,both,34.4,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2013,both,44.7,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2023,both,60.9,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ZAF,South Africa,2004,both,91.2,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ZAF,South Africa,2008,both,94.3,,,% of births,2026-12-17T13:25:39Z
-skilled_birth_attendance,un_sdg,SH_STA_BRTC,ZAF,South Africa,2016,both,96.7,,,% of births,2026-12-17T13:25:39Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2004,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2013,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2014,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2015,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2018,both,99.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2019,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2020,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2021,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARE,United Arab Emirates,2022,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2000,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2001,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2002,both,98.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2003,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2004,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2005,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2006,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2007,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2008,both,94.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2009,both,97.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2010,both,95.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2011,both,97.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2012,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2013,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2014,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2015,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2016,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2017,both,93.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2018,both,99.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2019,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2020,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2021,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2022,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ARG,Argentina,2023,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2000,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2001,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2002,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2003,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2004,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2005,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2006,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2007,both,99.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2008,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2009,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2010,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2011,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2012,both,99.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2013,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2014,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2015,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2016,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2017,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2018,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2019,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2020,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2021,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2022,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,AUS,Australia,2023,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2000,both,97.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2001,both,97.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2002,both,97.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2003,both,97.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2004,both,97.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2005,both,97.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2006,both,97.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2007,both,97.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2008,both,97.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2009,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2010,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2011,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2012,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2013,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2014,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2015,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2016,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2017,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2018,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2019,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2020,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2021,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BHR,Bahrain,2022,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2000,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2001,both,98.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2002,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2003,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2004,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2005,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2006,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2007,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2008,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2009,both,98.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2010,both,98.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2011,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2012,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2013,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2014,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2015,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2016,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2017,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2018,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2019,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2020,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2021,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2022,both,98.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2023,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,BRA,Brazil,2024,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2000,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2001,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2002,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2003,both,98.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2004,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2005,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2006,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2007,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2008,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2009,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2010,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2011,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2012,both,98.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2013,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2014,both,97.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2015,both,97.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2016,both,97.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2017,both,97.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2018,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2019,both,98.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2020,both,97.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2021,both,97.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2022,both,97.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CAN,Canada,2023,both,97.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2000,both,96.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2001,both,97.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2002,both,96.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2003,both,95.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2004,both,97.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2005,both,97.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2006,both,97.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2007,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2008,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2009,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2010,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2011,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2012,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2013,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2014,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2015,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,CHN,China,2016,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2000,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2001,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2002,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2003,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2004,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2005,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2006,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2007,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2008,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2009,both,98.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2010,both,96.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2011,both,96.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2012,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2013,both,96.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2014,both,96.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2015,both,97.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2016,both,96.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2017,both,97.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2018,both,96.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2019,both,96.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2020,both,96.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2021,both,96.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DEU,Germany,2023,both,96.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DZA,Algeria,2006,both,95.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DZA,Algeria,2013,both,96.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,DZA,Algeria,2019,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2000,both,60.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2003,both,69.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2005,both,74.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2008,both,78.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2014,both,91.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,EGY,"Egypt, Arab Rep.",2021,both,97.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2001,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2004,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2005,both,97.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2006,both,98.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2007,both,98.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2008,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2009,both,97.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2010,both,97.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2011,both,96.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2012,both,97.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2013,both,98.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2014,both,98.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2015,both,97.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2016,both,97.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2017,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2018,both,98.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2019,both,97.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2020,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2021,both,97.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,FRA,France,2023,both,97.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2003,both,66.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2007,both,73.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2012,both,83.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2013,both,87.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2016,both,92.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2017,both,90.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2018,both,93.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2019,both,94.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2023,both,95.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IDN,Indonesia,2024,both,96.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2000,both,42.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2006,both,46.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2008,both,52.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2014,both,81.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2016,both,81.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IND,India,2021,both,89.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2000,both,89.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2005,both,97.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2009,both,97.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2010,both,96.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2011,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2012,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2013,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2014,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRN,"Iran, Islamic Rep.",2023,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2000,both,65.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2006,both,88.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2007,both,79.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2011,both,90.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2012,both,70.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2017,both,93.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2018,both,95.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2019,both,90.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2020,both,90.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,IRQ,Iraq,2021,both,96.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2000,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2002,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2003,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2004,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2005,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2006,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2007,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2008,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2009,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2010,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2011,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2013,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2014,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2015,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2016,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2017,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2018,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2019,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2020,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2021,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2022,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ITA,Italy,2023,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2002,both,99.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2007,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2012,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2018,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JOR,Jordan,2023,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2000,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2001,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2002,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2003,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2004,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2005,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2006,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2007,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2008,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2009,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2010,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2011,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2012,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2014,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2015,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2016,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2017,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2018,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2019,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2020,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2021,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2022,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,JPN,Japan,2023,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2000,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2003,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2009,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2012,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2015,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2021,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KOR,"Korea, Rep.",2024,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2004,both,98.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2005,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2006,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2007,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2008,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2009,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2010,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2011,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2012,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2013,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2014,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2015,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2016,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2017,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2018,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2019,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2020,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2021,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2022,both,99.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2023,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,KWT,Kuwait,2024,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,LBN,Lebanon,2000,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,LBN,Lebanon,2004,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2004,both,62.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2010,both,74.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2011,both,73.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MAR,Morocco,2018,both,86.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2000,both,88.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2001,both,88.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2002,both,88.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2003,both,89.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2004,both,90.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2005,both,91.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2006,both,93.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2007,both,92.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2008,both,93.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2009,both,95.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2010,both,94.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2011,both,95.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2012,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2013,both,96.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2014,both,95.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2015,both,97.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2016,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2017,both,96.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2018,both,92.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2019,both,89.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2020,both,88.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2021,both,85.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MEX,Mexico,2022,both,87.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2000,both,96.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2001,both,96.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2002,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2003,both,97.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2004,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2005,both,98.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2006,both,98.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2007,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2008,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2009,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2010,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2011,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2012,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2013,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2014,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2015,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2016,both,99.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2017,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2018,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2021,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,MYS,Malaysia,2022,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2000,both,94.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2005,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2006,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2007,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2008,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2009,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2010,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2011,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2012,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2013,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2014,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2015,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2016,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2017,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2018,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2019,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2020,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2021,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2022,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2023,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,OMN,Oman,2024,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2000,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2001,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2002,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2003,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2004,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2005,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2006,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2007,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2008,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2009,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2010,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2011,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2012,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2014,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2015,both,99.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2016,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2017,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2018,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2019,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2020,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2021,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,QAT,Qatar,2023,both,100.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2000,both,99.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2001,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2002,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2003,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2004,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2005,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2006,both,99.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2007,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2008,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2009,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2010,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2011,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2012,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2013,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2014,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2015,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2016,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2017,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2018,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2019,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2020,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2021,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2022,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,RUS,Russian Federation,2023,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2000,both,91.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2005,both,96.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2006,both,96.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2007,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2008,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2009,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2010,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2013,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2015,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2016,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2017,both,99.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2018,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2019,both,94.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2023,both,99.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,SAU,Saudi Arabia,2024,both,99.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2000,both,89.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2001,both,89.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2006,both,94.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2012,both,73.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2018,both,99.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUN,Tunisia,2023,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2003,both,83.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2008,both,91.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2013,both,98.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2014,both,97.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2015,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2017,both,98.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2018,both,99.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,TUR,Turkiye,2019,both,97.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2000,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2001,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2002,both,99.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2003,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2004,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2005,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2006,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2007,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2008,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2009,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2010,both,99.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2011,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2012,both,99.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2013,both,99.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2014,both,98.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2015,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2016,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2017,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2018,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2019,both,99.0,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2020,both,99.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2021,both,98.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2022,both,98.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,USA,United States,2023,both,98.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2000,both,60.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2001,both,61.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2002,both,61.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2003,both,62.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2004,both,63.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2005,both,64.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2006,both,65.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2007,both,67.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2008,both,68.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2009,both,70.6,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2010,both,72.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2011,both,73.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2012,both,75.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2013,both,76.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2014,both,78.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2015,both,79.5,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2016,both,80.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2017,both,81.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2018,both,82.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2019,both,83.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2020,both,83.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2021,both,84.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2022,both,85.1,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2023,both,85.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2024,both,86.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,WLD,World,2025,both,87.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2003,both,26.8,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2006,both,35.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2012,both,34.4,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2013,both,44.7,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,YEM,"Yemen, Rep.",2023,both,60.9,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ZAF,South Africa,2004,both,91.2,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ZAF,South Africa,2008,both,94.3,,,% of births,2026-12-17T17:37:42Z
+skilled_birth_attendance,un_sdg,SH_STA_BRTC,ZAF,South Africa,2016,both,96.7,,,% of births,2026-12-17T17:37:42Z
