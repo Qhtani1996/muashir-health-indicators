@@ -145,6 +145,23 @@ def test_collect_skips_a_failing_call(monkeypatch):
     assert len(failures) == 1 and set(df.source) == {"world_bank"}
 
 
+def test_collect_keeps_last_snapshot_when_a_source_is_down(monkeypatch):
+    def boom(*a):
+        raise ConnectionError("down")
+    monkeypatch.setattr(who_gho, "fetch", lambda code, iso3s: [])
+    monkeypatch.setattr(world_bank, "fetch", boom)
+    monkeypatch.setattr(un_sdg, "fetch", lambda code, areas: [])
+    countries, indicators, iso3s = build.load_config()
+    only = {"life_expectancy": indicators["life_expectancy"]}
+    prev = pd.DataFrame([{"indicator": "life_expectancy", "source": "world_bank", "source_code": code,
+                          "iso3": "SAU", "country": "Saudi Arabia", "year": 2020, "sex": sex, "value": 76.0,
+                          "lower": None, "upper": None, "unit": "years", "retrieved_at": "2026-01-01T00:00:00Z"}
+                         for code, sex in [("SP.DYN.LE00.IN", "both"), ("SP.DYN.LE00.FE.IN", "female"), ("SP.DYN.LE00.MA.IN", "male")]])
+    df, failures = build.collect(only, iso3s, countries, NOW, previous=prev, max_strikes=1)
+    assert len(df) == 3 and set(df.value) == {76.0} and len(failures) == 3
+    assert all("down" in f or "skipped" in f for f in failures)
+
+
 def _gbd_rows():
     rows = []
     for loc in ("Saudi Arabia", "Kuwait", "Atlantis"):

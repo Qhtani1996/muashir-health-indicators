@@ -47,25 +47,44 @@ def _calls(ind, spec, iso3s, countries, retrieved_at):
             ind, unit, s["code"], back, retrieved_at, dims=s.get("dims"), scale=s.get("scale", 1.0))
 
 
-def collect(indicators, iso3s, countries, retrieved_at):
-    frames, failures, calls = [], [], 0
+def collect(indicators, iso3s, countries, retrieved_at, previous=None, max_strikes=3):
+    """Fetch every source call. A call that fails falls back to the previous snapshot's rows for
+    that indicator and source code, so one provider's outage does not blank the site. After
+    max_strikes consecutive failures a source is treated as down and its remaining calls are
+    served from the snapshot without waiting on more timeouts."""
+    frames, failures, calls, lost = [], [], 0, 0
+    strikes = {}
     for ind, spec in indicators.items():
         if not spec.get("enabled"):
             continue
         for label, fn in _calls(ind, spec, iso3s, countries, retrieved_at):
             calls += 1
+            source, code = label.split(" ", 1)
             t = time.monotonic()
             try:
+                if strikes.get(source, 0) >= max_strikes:
+                    raise RuntimeError(f"{source} looks down; skipped")
                 df = fn()
+                strikes[source] = 0
             except Exception as e:  # noqa: BLE001 - log and continue, see module docstring
+                strikes[source] = strikes.get(source, 0) + 1
                 failures.append(f"{ind}: {label}: {e}")
-                print(f"FAILED {label}: {e}", flush=True)
+                kept = None
+                if previous is not None and len(previous):
+                    kept = previous[(previous.indicator == ind) & (previous.source == source)
+                                    & (previous.source_code == code)]
+                if kept is not None and len(kept):
+                    frames.append(kept)
+                    print(f"FAILED {label}: {e}; kept {len(kept)} rows from the last snapshot", flush=True)
+                else:
+                    lost += 1
+                    print(f"FAILED {label}: {e}; no earlier data", flush=True)
                 continue
             print(f"{label}: {len(df)} rows in {time.monotonic() - t:.1f}s", flush=True)
             if len(df):
                 frames.append(df)
-    if calls and len(failures) > calls / 4:
-        raise RuntimeError(f"{len(failures)} of {calls} source calls failed:\n" + "\n".join(failures))
+    if calls and lost > calls / 4:
+        raise RuntimeError(f"{lost} of {calls} source calls failed with no earlier data:\n" + "\n".join(failures))
     return pd.concat(frames, ignore_index=True), failures
 
 
@@ -99,7 +118,9 @@ def main():
     args = p.parse_args()
     countries, indicators, iso3s = load_config()
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    df, failures = collect(indicators, iso3s, countries, now)
+    prev_f = Path(args.out) / "indicators.csv"
+    previous = pd.read_csv(prev_f) if prev_f.exists() else None
+    df, failures = collect(indicators, iso3s, countries, now, previous)
     df = validate(fill_country_names(df))
     write(df, Path(args.out), indicators, failures)
     print(f"wrote {len(df)} rows to {args.out}; {len(failures)} failed calls")
