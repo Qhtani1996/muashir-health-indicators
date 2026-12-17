@@ -1,7 +1,11 @@
 {
-  "built_at": "2026-12-15T08:56:39Z",
+  "built_at": "2026-12-17T10:50:21Z",
   "rows": 40046,
-  "failed_calls": [],
+  "failed_calls": [
+    "hospital_beds: world_bank SH.MED.BEDS.ZS: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
+    "health_spending: world_bank SH.XPD.CHEX.GD.ZS: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
+    "measles_immunization: world_bank SH.IMM.MEAS: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)"
+  ],
   "indicators": {
     "life_expectancy": {
       "name": "Life expectancy at birth",
