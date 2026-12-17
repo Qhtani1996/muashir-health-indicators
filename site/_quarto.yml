@@ -6,6 +6,7 @@ project:
   - data/share/*
   - assets/*.js
   - assets/*.svg
+  - assets/logos/*
   - favicon.svg
   - CNAME
 website:

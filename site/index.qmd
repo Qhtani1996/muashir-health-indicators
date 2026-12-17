@@ -69,6 +69,21 @@ html`<section class="mu-glance">
 
 ```{ojs}
 //| echo: false
+// Official logo files in assets/logos; an entity without one shows its abbreviation
+logos = ({WHO: "who.svg", UN: "un.svg"})
+mark = (abbr, cls = "mu-source-mark") => logos[abbr]
+  ? html`<span class="${cls} mu-has-logo"><img src="assets/logos/${logos[abbr]}" alt="${abbr} logo"></span>`
+  : html`<span class="${cls}${abbr.length > 4 ? " mu-mark-long" : ""}">${abbr}</span>`
+entities = [
+  ["MOH", "Ministry of Health", 1377], ["SFDA", "Saudi Food and Drug Authority", 265], ["SRCA", "Saudi Red Crescent Authority", 168],
+  ["KFSHRC", "King Faisal Specialist Hospital and Research Centre", 104], ["CHI", "Council of Health Insurance", 92],
+  ["SCFHS", "Saudi Commission for Health Specialties", 73], ["SHC", "Saudi Health Council", 32], ["NCCAM", "National Center for Complementary and Alternative Medicine", 23],
+  ["CBAHI", "Saudi Central Board for Accreditation of Healthcare Institutions", 17], ["SCOT", "Saudi Center for Organ Transplantation", 16],
+  ["KKESH", "King Khaled Eye Specialist Hospital", 16], ["MNGHA", "Ministry of National Guard Health Affairs", 15],
+  ["NCMH", "National Center for Mental Health Promotion", 13], ["CNHI", "Center for National Health Insurance", 12],
+  ["SPSC", "Saudi Patient Safety Center", 9], ["PHA", "Public Health Authority (Weqaya)", 8], ["SNIH", "Saudi National Institute of Health", 4],
+  ["HC", "Health clusters (Jazan, Riyadh First and Second, Al Baha)", 97]
+]
 sources = {
   const intlBy = s => Object.values(site.indicators).filter(m => Object.keys(m.sources).includes(s)).length;
   const pubs = d3.rollup(Object.values(ometa.indicators).flatMap(m => m.publishers), v => v.length, d => d);
@@ -84,8 +99,10 @@ sources = {
 html`<section class="mu-sources">
   <h2 class="mu-section-title">Where the data comes from</h2>
   <p class="mu-note">Every number on Mu'ashir is credited to the organisation that published it. Mu'ashir is independent and is not endorsed by any of them.</p>
-  <div class="mu-source-grid">${sources.filter(s => !s.sub).map(s => html`<a class="mu-source" href="${s.url}" target="_blank" rel="noopener"><span class="mu-source-mark${s.abbr.length > 4 ? " mu-mark-long" : ""}">${s.abbr}</span><span class="mu-source-text"><b>${s.name}</b><span>${s.what}</span><span class="mu-source-meta">${s.n} · ${s.lic}</span></span></a>`)}</div>
-  <div class="mu-source-pubs"><span class="mu-source-pubs-label">Publishers on the Saudi Open Data Platform</span>${sources.filter(s => s.sub).map(s => html`<span class="mu-pub"><b>${s.abbr}</b> ${s.name} <i>${s.n}</i></span>`)}</div>
+  <div class="mu-source-grid">${sources.filter(s => !s.sub).map(s => html`<a class="mu-source" href="${s.url}" target="_blank" rel="noopener">${mark(s.abbr)}<span class="mu-source-text"><b>${s.name}</b><span>${s.what}</span><span class="mu-source-meta">${s.n} · ${s.lic}</span></span></a>`)}</div>
+  <h3 class="mu-sub-title">Health entities on the Saudi Open Data Platform</h3>
+  <p class="mu-note">Mu'ashir has collected the health datasets these entities publish on open.data.gov.sa. The regional pages draw mainly on the Ministry of Health, SCFHS, CHI and the Red Crescent; more are being added.</p>
+  <div class="mu-entity-grid">${entities.map(([abbr, name, n]) => html`<div class="mu-entity">${mark(abbr, "mu-entity-mark")}<span><b>${name}</b><i>${d3.format(",")(n)} datasets</i></span></div>`)}</div>
 </section>`
 ```
 
