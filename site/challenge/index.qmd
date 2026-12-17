@@ -6,21 +6,12 @@ page-layout: custom
 css:
   - challenge.css
   - showcase.css
+  - story/story.css
+resources:
+  - story/story.js
 ---
 
 {{< include _data.qmd >}}
-
-```{ojs}
-//| echo: false
-// The five scenes: a short title, the mono label, what the reader can do, and how bars grow in.
-SCENES = [
-  {n: 4, tag: "Compare", title: "Overtaken by the <em>neighbours</em>", how: ["Hover any line"], anim: true},
-  {n: 10, tag: "Spot the signal", title: "When Hajj met the <em>summer</em>", how: ["Hover a season"], anim: true},
-  {n: 18, tag: "Break it down", title: "Caesareans, <em>region by region</em>", how: ["Hover a region"], anim: true},
-  {n: 23, tag: "See the pattern", title: "The calendar that <em>walks backwards</em>", how: ["Hover any year"], anim: true},
-  {n: 27, tag: "Watch it move", title: "Thirty years, <em>one ranking</em>", how: ["Press play", "Drag the slider"], anim: false},
-]
-```
 
 ```{ojs}
 //| echo: false
@@ -75,74 +66,9 @@ SCENES = [
 }
 ```
 
-```{ojs}
-//| echo: false
-// The scenes: a full-screen stage per chart, with a glass card floating over it.
-stageW = width >= 992 ? Math.floor((Math.min(width, 1320) - 80) * 8 / 13 * 0.74) : width - 52
-{
-  const bold = s => s.replace(/(?<![-\w])(\d[\d,.]*\d%?|\d%?)/g, "<b>$1</b>");
-  const scenes = SCENES.map((s, i) => {
-    const day = DAYS[s.n], num = String(i + 1).padStart(2, "0");
-    const card = html`<div class="sx-card-glass">
-      <div class="sx-kicker">${num} — ${s.tag}</div>
-      <h2></h2>
-      <p class="sx-body"></p>
-      <ul class="sx-how">${s.how.map(h => html`<li>${h}</li>`)}</ul>
-      <a class="sx-more" href=${dayHref(s.n)}>Day ${s.n} · ${PROMPTS[s.n - 1]} <span>→</span></a>
-    </div>`;
-    card.querySelector("h2").innerHTML = s.title;
-    card.querySelector(".sx-body").innerHTML = bold(day.headline(D)) + ".";
-    const chart = day.draw(D, lib, stageW);
-    const stage = html`<div class="sx-stage"><div class="sx-big-num">${num}</div><div class="sx-stage-frame sx-dark${s.anim ? " sx-anim" : ""}">
-      <div class="sx-stage-meta"><b>${day.sub(D)}</b></div>
-      ${day.legend ? html`<div class="ch-legend">${day.legend.map(([l, c]) => html`<span><i style="background:${c}"></i>${l}</span>`)}</div>` : ""}
-      ${chart}
-      <div class="ch-source">Source · ${day.source}</div>
-    </div></div>`;
-    // number the marks so they can stagger in, and let lines draw themselves
-    if (s.anim) stage.querySelectorAll("svg g[aria-label]").forEach(g => {
-      [...g.children].forEach((el, k) => {
-        el.style.setProperty("--i", k);
-        if (g.getAttribute("aria-label") === "line" && el.tagName === "path") el.setAttribute("pathLength", 1);
-      });
-    });
-    return html`<section class="sx-scene${i % 2 ? " sx-flip" : ""}" id=${`scene-${i + 1}`} data-n=${s.n}>
-      <div class="sx-scene-glow"></div>
-      <div class="sx-wrap"><div class="sx-scene-grid">${card}${stage}</div></div>
-    </section>`;
-  });
-
-  const rail = html`<nav class="sx-rail" aria-label="Scenes">${SCENES.map((s, i) => html`<a href=${`#scene-${i + 1}`}><span>${String(i + 1).padStart(2, "0")} ${s.tag}</span><i></i></a>`)}</nav>`;
-  const prog = html`<div class="sx-progress"></div>`;
-  const root = html`<div class="sx-page sx-scenes">${prog}${rail}${scenes}</div>`;
-
-  // reveal each scene as it arrives; autoplay the animated chart the first time
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add("is-in");
-    const play = e.target.querySelector(".ch-play");
-    if (play && !e.target.dataset.played) { e.target.dataset.played = 1; setTimeout(() => play.click(), 900); }
-  }), {threshold: 0.3});
-  scenes.forEach(s => io.observe(s));
-
-  // gentle parallax on the cards, the rail position and the reading progress bar
-  const onScroll = () => {
-    const vh = innerHeight, doc = document.documentElement;
-    prog.style.setProperty("--sx-prog", Math.min(1, scrollY / Math.max(1, doc.scrollHeight - vh)));
-    let active = -1;
-    scenes.forEach((s, i) => {
-      const r = s.getBoundingClientRect(), mid = r.top + r.height / 2 - vh / 2;
-      s.querySelector(".sx-card-glass").style.setProperty("--sx-par", Math.max(-60, Math.min(60, -mid * 0.12)));
-      if (r.top < vh * 0.5 && r.bottom > vh * 0.5) active = i;
-    });
-    rail.classList.toggle("on", active >= 0);
-    rail.querySelectorAll("a").forEach((a, i) => a.classList.toggle("on", i === active));
-  };
-  addEventListener("scroll", onScroll, {passive: true});
-  invalidation.then(() => { removeEventListener("scroll", onScroll); io.disconnect(); });
-  requestAnimationFrame(onScroll);
-  return root;
-}
+```{=html}
+<div class="sx-page"><div id="st-root" data-base="../data/"><p class="st-error">Loading the scroll story…</p></div></div>
+<script type="module" src="story/story.js"></script>
 ```
 
 ```{ojs}
@@ -173,7 +99,7 @@ gridW = width >= 1100 ? Math.floor((Math.min(width, 1320) - 80 - 2 * 22) / 3) - 
   tiles.forEach(t => io.observe(t));
   invalidation.then(() => io.disconnect());
   return html`<div class="sx-page"><section id="all" class="sx-all"><div class="sx-wrap">
-    <div class="sx-section-head"><div class="sx-kicker">06 — The full collection</div><h2>Thirty prompts, five themes</h2>
+    <div class="sx-section-head"><div class="sx-kicker">05 — The full collection</div><h2>Thirty prompts, five themes</h2>
     <p>Comparisons, distributions, relationships, change over time and uncertainty. Pick a theme, or open any chart for its notes, method and source.</p></div>
     ${bar}${grid}
   </div></section>
