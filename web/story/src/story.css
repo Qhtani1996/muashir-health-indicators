@@ -1,0 +1,61 @@
+/* Scroll story: a pinned chart beside steps that scroll past it. Uses the showcase palette (showcase.css). */
+.st-story { position: relative; }
+.st-chapter { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 0 48px; max-width: 1400px; margin: 0 auto; padding: 0 40px; border-top: 1px solid var(--sx-line); }
+.st-chapter.st-flip { grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); }
+.st-chapter.st-flip .st-steps { order: 2; }
+.st-graphic { position: sticky; top: 9vh; height: 82vh; align-self: start; grid-row: 1; grid-column: 2; display: flex; flex-direction: column; }
+.st-chapter.st-flip .st-graphic { grid-column: 1; }
+.st-steps { grid-row: 1; grid-column: 1; position: relative; z-index: 2; padding: 10vh 0 30vh; }
+.st-chapter.st-flip .st-steps { grid-column: 2; }
+.st-step { min-height: 88vh; display: flex; align-items: center; }
+.st-scrub .st-step:nth-child(2) { min-height: 190vh; }
+.st-card { width: 100%; padding: 38px 38px 32px; border-radius: 22px; background: linear-gradient(160deg, rgba(14, 44, 34, .82), rgba(6, 20, 15, .78));
+  border: 1px solid rgba(255, 255, 255, .09); box-shadow: 0 30px 80px rgba(0, 0, 0, .45); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  opacity: .28; transform: scale(.96) translateY(10px); transition: opacity .6s, transform .6s cubic-bezier(.2, .7, .2, 1), border-color .6s; }
+.st-step.is-active .st-card { opacity: 1; transform: none; border-color: rgba(216, 180, 74, .35); }
+.st-card h2 { font-family: "IBM Plex Serif", serif; font-weight: 700; font-size: clamp(1.8rem, 2.8vw, 2.5rem); line-height: 1.1; margin: 16px 0 16px; padding: 0; color: var(--sx-text); }
+.st-card h2 em { font-style: normal; color: var(--sx-sand-2); }
+.st-card p { color: var(--sx-soft); font-size: 1.08rem; line-height: 1.7; margin: 0 0 4px; }
+.st-card p b { color: var(--sx-text); font-weight: 600; }
+.st-card .sx-more { margin-top: 18px; }
+.st-count { font-family: var(--sx-mono); font-size: .75rem; letter-spacing: .18em; color: var(--sx-sand); margin-bottom: 10px; }
+.k-green { color: var(--sx-green); font-weight: 600; }
+.k-mint { color: var(--sx-mint); font-weight: 600; }
+
+.st-big { position: absolute; top: -2vh; right: 0; font-family: "IBM Plex Serif", serif; font-weight: 700; font-size: clamp(7rem, 15vw, 14rem); line-height: 1; color: transparent;
+  -webkit-text-stroke: 1px rgba(216, 180, 74, .12); pointer-events: none; z-index: 0; }
+.st-flip .st-big { right: auto; left: 0; }
+.st-frame { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; min-height: 0; padding-top: 4vh; }
+.st-meta { display: flex; justify-content: space-between; align-items: center; font-family: var(--sx-mono); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--sx-dim); margin-bottom: 8px; }
+.st-dots { display: flex; gap: 6px; }
+.st-dots i { width: 18px; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, .12); transition: background .4s; }
+.st-dots i.on { background: var(--sx-sand); }
+.st-chart { position: relative; flex: 1; min-height: 0; }
+.st-chart svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; font-family: "IBM Plex Sans", sans-serif; }
+.st-chart svg text { fill-opacity: 1; }
+.st-tip { position: absolute; left: 0; top: 0; z-index: 5; pointer-events: none; opacity: 0; transition: opacity .15s; min-width: 150px; max-width: 260px;
+  background: rgba(8, 28, 21, .94); border: 1px solid rgba(216, 180, 74, .35); border-radius: 12px; padding: 10px 12px; font-size: .84rem; color: var(--sx-soft);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .5); backdrop-filter: blur(8px); line-height: 1.5; }
+.st-tip .k { font-family: var(--sx-mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--sx-sand); margin-bottom: 4px; }
+.st-tip b { color: var(--sx-text); }
+.st-tip div:not(.k) { display: flex; justify-content: space-between; gap: 14px; }
+.st-tip div.me span, .st-tip div.me b { color: var(--sx-green); }
+.st-tip .up { color: var(--sx-green); font-weight: 600; }
+.st-error { color: var(--sx-soft); text-align: center; padding: 60px 20px; }
+
+.sx-progress-bar { position: fixed; left: 0; top: 0; height: 3px; width: 100%; z-index: 1100; transform-origin: left; transform: scaleX(0); background: linear-gradient(90deg, var(--sx-green), var(--sx-sand)); }
+
+@media (max-width: 991px) {
+  .st-chapter, .st-chapter.st-flip { grid-template-columns: minmax(0, 1fr); padding: 0 16px; }
+  .st-graphic, .st-chapter.st-flip .st-graphic { grid-column: 1; top: 62px; height: 58vh; }
+  .st-steps, .st-chapter.st-flip .st-steps { grid-column: 1; padding: 30vh 0 20vh; }
+  .st-step { min-height: 80vh; align-items: flex-end; padding-bottom: 4vh; }
+  .st-card { padding: 22px 22px 20px; opacity: .0; }
+  .st-step.is-active .st-card { opacity: 1; }
+  .st-card h2 { font-size: 1.6rem; }
+  .st-card p { font-size: 1rem; }
+  .st-big { font-size: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-card, .st-dots i, .st-tip { transition: none; }
+}

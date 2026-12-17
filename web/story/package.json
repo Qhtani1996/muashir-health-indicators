@@ -1,0 +1,9 @@
+{
+  "name": "muashir-challenge-story",
+  "private": true,
+  "type": "module",
+  "description": "Scroll-driven React + D3 story for muashir.org/challenge. Builds to site/challenge/story/.",
+  "scripts": { "build": "vite build", "dev": "vite build --watch" },
+  "dependencies": { "d3": "^7.9.0", "react": "^18.3.1", "react-dom": "^18.3.1" },
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^5.4.11" }
+}

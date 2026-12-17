@@ -159,7 +159,7 @@ function day3(D, {Plot}, width) {
 }
 
 // ---- Day 4 · Slope ----------------------------------------------------------
-function slopeData(D) {
+export function slopeData(D) {
   const rows = gccRows(D, D.le, "who_gho");
   const end = d3max(rows.filter(d => d.iso3 === "SAU").map(d => d.year));
   const pts = [];
@@ -389,8 +389,8 @@ function day9(D, {Plot}, width) {
 
 // ---- Day 10 · Pop culture: heat illness at Hajj ------------------------------
 // Hajj fell in these Gregorian months (the Hijri calendar moves about 11 days earlier each year).
-const HAJJ_MONTH = {2017: "Aug", 2018: "Aug", 2019: "Aug", 2020: "Jul", 2021: "Jul", 2022: "Jul", 2023: "Jun", 2024: "Jun", 2025: "Jun", 2026: "May"};
-function hajj(D) {
+export const HAJJ_MONTH = {2017: "Aug", 2018: "Aug", 2019: "Aug", 2020: "Jul", 2021: "Jul", 2022: "Jul", 2023: "Jun", 2024: "Jun", 2025: "Jun", 2026: "May"};
+export function hajj(D) {
   const rows = D.odp.filter(d => d.theme === "hajj" && d.geography_level === "national");
   const years = [...new Set(rows.map(d => d.year))].sort();
   const heat = years.map(y => ({year: y, value: rows.find(d => d.indicator_id === "hajj_heat_exhaustion_cases" && d.year === y)?.value ?? null,
@@ -407,7 +407,7 @@ function day10(D, {Plot}, width) {
       Plot.barY(heat, {x: "year", y: "value", fill: d => (d.value === d3max(heat.map(h => h.value)) ? "#c2701c" : SAND), rx: 2}),
       Plot.text(heat, {x: "year", y: "value", text: d => (d.restricted ? (width < 520 ? "–" : "few pilgrims") : fmt(d.value)), dy: -10, fill: INK, fontWeight: 600}),
       Plot.axisX({tickSize: 0, fontWeight: 600, tickFormat: "d"}),
-      Plot.axisX({tickSize: 0, tickFormat: d => HAJJ_MONTH[d] ? `Hajj in ${HAJJ_MONTH[d]}` : "", dy: 16, fill: MUTED, fontSize: 10.5}),
+      Plot.axisX({tickSize: 0, tickFormat: d => HAJJ_MONTH[d] ? (width < 520 ? HAJJ_MONTH[d] : `Hajj in ${HAJJ_MONTH[d]}`) : "", dy: 16, fill: MUTED, fontSize: 10.5}),
       Plot.ruleY([0]),
       Plot.tip(heat, Plot.pointerX({x: "year", y: "value", title: d => `Hajj ${d.year} (${d.month})\n${fmt(d.value)} heat illness cases`})),
     ],
@@ -606,7 +606,7 @@ function day17(D, {Plot, html, d3}, width) {
 }
 
 // ---- Day 18 · Partner: Saudi Open Data: caesarean births ---------------------
-function csection(D) {
+export function csection(D) {
   const b = D.odp.filter(d => d.indicator_id === "live_births"), c = D.odp.filter(d => d.indicator_id === "live_births_caesarean");
   const year = d3max(c.map(d => d.year));
   const rate = (region, sector) => {
@@ -745,7 +745,7 @@ function hijriToDate(y, m, d) {
   const jd = d + Math.ceil(29.5 * (m - 1)) + (y - 1) * 354 + Math.floor((3 + 11 * y) / 30) + 1948439.5 - 1;
   return new Date((jd - 2440587.5) * 86400000);
 }
-function hajjDates(from = 1990, to = 2060) {
+export function hajjDates(from = 1990, to = 2060) {
   const out = [];
   for (let h = 1405; h <= 1490; h++) {
     const dt = hijriToDate(h, 12, 9);
@@ -775,7 +775,7 @@ function day23(D, {Plot}, width) {
     ],
   });
 }
-function hajjSeasonFacts() {
+export function hajjSeasonFacts() {
   const now = new Date().getUTCFullYear();
   const pts = hajjDates(now, 2075);
   const summer = d => d.month >= 5 && d.month <= 7;
@@ -879,7 +879,7 @@ function day26(D, {Plot}, width) {
 }
 
 // ---- Day 27 · Animation: GCC under-5 mortality, year by year -----------------
-function u5gcc(D) {
+export function u5gcc(D) {
   const src = D.site.indicators.under5_mortality.primary;
   const rows = D.u5.filter(d => d.source === src && d.sex === "both" && D.site.gcc.includes(d.iso3) && d.year >= 2000);
   const years = [...new Set(rows.map(d => d.year))].sort();
