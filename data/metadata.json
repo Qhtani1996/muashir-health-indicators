@@ -1,7 +1,8 @@
 {
-  "built_at": "2026-12-17T17:37:42Z",
+  "built_at": "2026-12-18T11:24:55Z",
   "rows": 40046,
   "failed_calls": [
+    "neonatal_mortality: world_bank SH.DYN.NMRT: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
     "measles_immunization: world_bank SH.IMM.MEAS: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)"
   ],
   "indicators": {
