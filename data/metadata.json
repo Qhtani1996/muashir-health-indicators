@@ -1,9 +1,27 @@
 {
-  "built_at": "2026-12-18T11:24:55Z",
+  "built_at": "2026-12-19T10:29:40Z",
   "rows": 40046,
   "failed_calls": [
-    "neonatal_mortality: world_bank SH.DYN.NMRT: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
-    "measles_immunization: world_bank SH.IMM.MEAS: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)"
+    "life_expectancy: world_bank SP.DYN.LE00.IN: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
+    "life_expectancy: world_bank SP.DYN.LE00.FE.IN: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
+    "life_expectancy: world_bank SP.DYN.LE00.MA.IN: 503 Server Error: Service Unavailable for url: https://api.worldbank.org/v2/country/IRQ;ITA;JOR;JPN;KOR;KWT;LBN;MAR;MEX;MYS;OMN;QAT;RUS;SAU;TUN/indicator/SP.DYN.LE00.MA.IN?format=json&per_page=1000&date=2000%3A2030&page=1",
+    "under5_mortality: world_bank SH.DYN.MORT: world_bank looks down; skipped",
+    "under5_mortality: world_bank SH.DYN.MORT.FE: world_bank looks down; skipped",
+    "under5_mortality: world_bank SH.DYN.MORT.MA: world_bank looks down; skipped",
+    "infant_mortality: world_bank SP.DYN.IMRT.IN: world_bank looks down; skipped",
+    "infant_mortality: world_bank SP.DYN.IMRT.FE.IN: world_bank looks down; skipped",
+    "infant_mortality: world_bank SP.DYN.IMRT.MA.IN: world_bank looks down; skipped",
+    "neonatal_mortality: world_bank SH.DYN.NMRT: world_bank looks down; skipped",
+    "maternal_mortality: world_bank SH.STA.MMRT: world_bank looks down; skipped",
+    "adult_mortality: world_bank SP.DYN.AMRT.FE: world_bank looks down; skipped",
+    "adult_mortality: world_bank SP.DYN.AMRT.MA: world_bank looks down; skipped",
+    "ncd_mortality: world_bank SH.DYN.NCOM.ZS: world_bank looks down; skipped",
+    "ncd_mortality: world_bank SH.DYN.NCOM.FE.ZS: world_bank looks down; skipped",
+    "ncd_mortality: world_bank SH.DYN.NCOM.MA.ZS: world_bank looks down; skipped",
+    "crude_death_rate: world_bank SP.DYN.CDRT.IN: world_bank looks down; skipped",
+    "hospital_beds: world_bank SH.MED.BEDS.ZS: world_bank looks down; skipped",
+    "health_spending: world_bank SH.XPD.CHEX.GD.ZS: world_bank looks down; skipped",
+    "measles_immunization: world_bank SH.IMM.MEAS: world_bank looks down; skipped"
   ],
   "indicators": {
     "life_expectancy": {
