@@ -70,7 +70,7 @@ html`<section class="mu-glance">
 ```{ojs}
 //| echo: false
 // Official logo files in assets/logos; an entity without one shows its abbreviation
-logos = ({WHO: "who.svg", UN: "un.svg", WB: "worldbank.png", GBD: "ihme.png", GASTAT: "gastat.png", MOH: "moh.png", SFDA: "sfda.png", SRCA: "srca.png", CHI: "chi.png", SCFHS: "scfhs.png", MNGHA: "mngha.png"})
+logos = ({WHO: "who.svg", UN: "un.svg", WB: "worldbank.png", GBD: "ihme.png", GASTAT: "gastat.png", MOH: "moh.png", SFDA: "sfda.png", SRCA: "srca.png", CHI: "chi.png", SCFHS: "scfhs.png", MNGHA: "mngha.png", KFSHRC: "kfshrc.png", SHC: "shc.png", SCOT: "scot.png", NCMH: "ncmh.png", PHA: "pha.png", KKESH: "kkesh.png", CNHI: "cnhi.png", SNIH: "snih.png"})
 mark = (abbr, cls = "mu-source-mark") => logos[abbr]
   ? html`<span class="${cls} mu-has-logo"><img src="assets/logos/${logos[abbr]}" alt="${abbr} logo"></span>`
   : html`<span class="${cls}${abbr.length > 4 ? " mu-mark-long" : ""}">${abbr}</span>`
