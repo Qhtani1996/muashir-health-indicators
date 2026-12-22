@@ -6,6 +6,8 @@ pagetitle: "Mu'ashir | Open health indicators for Saudi Arabia"
 ```{ojs}
 //| echo: false
 import {storyLine, storyBars, fmt, COLORS} from "./assets/mu.js"
+import {askBox} from "./assets/ask.js"
+ask = askBox({load: () => FileAttachment("data/readings.json").json()})
 site = FileAttachment("data/site.json").json()
 le = FileAttachment("data/life_expectancy.csv").csv({typed: true})
 u5 = FileAttachment("data/under5_mortality.csv").csv({typed: true})
@@ -30,17 +32,19 @@ html`<section class="mu-hero mu-intro"><div class="mu-intro-main">
   <div class="mu-hero-ar">مؤشر · مؤشرات صحية مفتوحة</div>
   <h1>Saudi Arabia's open health data, in one place</h1>
   <p>Mu'ashir brings together health indicators from WHO, the World Bank, the United Nations, the Global Burden of Disease study and the Saudi Open Data Platform. It cleans and joins them, then shows how the Kingdom compares with the Gulf, the G20 and the world, and how its 13 regions compare with each other. Free and non-commercial, built for researchers, students and decision makers.</p>
-  <div class="mu-hero-actions">
-    <a class="mu-btn mu-btn-sand" href="#saudi-health-in-five-charts">Read the story</a>
-    <a class="mu-btn mu-btn-ghost" href="dashboard.html">Open the dashboard</a>
-    <a class="mu-btn mu-btn-ghost" href="contact.html">Get the data</a>
-  </div></div>
+  </div>
   <nav class="mu-intro-nav"><span>Explore</span>
     <a href="insights.html"><b>Insights</b><i>Six charts on ranks, Saudization, regions and outbreaks</i></a>
     <a href="g20.html"><b>G20</b><i>Saudi Arabia against the world's largest economies</i></a>
     <a href="regions.html"><b>Saudi regions</b><i>130 indicators across 13 regions</i></a>
     <a href="causes.html"><b>Burden of disease</b><i>Deaths and healthy years lost since 1980</i></a>
   </nav>
+  ${ask}
+  <div class="mu-hero-actions">
+    <a class="mu-btn mu-btn-sand" href="#saudi-health-in-five-charts">Read the story</a>
+    <a class="mu-btn mu-btn-ghost" href="dashboard.html">Open the dashboard</a>
+    <a class="mu-btn mu-btn-ghost" href="contact.html">Get the data</a>
+  </div>
 </section>`
 ```
 

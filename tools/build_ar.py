@@ -234,6 +234,7 @@ def data_files(ar, src, dst):
 
     if (src / "odp.json").exists():
         odp = json.loads((src / "odp.json").read_text(encoding="utf-8"))
+        odp["region_codes"] = {region(r): r for r in odp["regions"]}
         odp["regions"] = [region(r) for r in odp["regions"]]
         for m in odp["indicators"].values():
             m["name"], m["unit"] = m["name_ar"] or m["name"], unit(m["unit"])

@@ -33,6 +33,7 @@ $headings-color: $mu-ink-green;
 :root {
   --mu-font-text: "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif;
   --mu-font-head: "IBM Plex Serif", "IBM Plex Sans Arabic", serif;
+  --mu-font-arabic: "IBM Plex Sans Arabic", sans-serif;
   --mu-font-label: "IBM Plex Mono", "IBM Plex Sans Arabic", monospace;
   --mu-ink-green: #{$mu-ink-green}; --mu-green: #{$mu-green}; --mu-sand: #{$mu-sand}; --mu-sand-deep: #{$mu-sand-deep};
   --mu-sand-light: #{$mu-sand-light}; --mu-paper: #{$mu-paper}; --mu-ink: #{$mu-ink}; --mu-muted: #{$mu-muted};
