@@ -10,7 +10,7 @@ $mu-ar-font: "Cairo", "IBM Plex Sans Arabic", system-ui, "Segoe UI", Tahoma, san
 /*-- scss:rules --*/
 @import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400..800&display=swap");
 
-:root { --mu-font-text: #{$mu-ar-font}; --mu-font-head: #{$mu-ar-font}; --mu-font-label: #{$mu-ar-font}; }
+:root { --mu-font-text: #{$mu-ar-font}; --mu-font-head: #{$mu-ar-font}; --mu-font-label: #{$mu-ar-font}; --mu-font-arabic: #{$mu-ar-font}; }
 
 body, button, input, select, textarea, .btn, .tooltip { font-family: var(--mu-font-text); }
 h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .mu-section { font-family: var(--mu-font-head); font-weight: 700; }

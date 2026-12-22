@@ -157,7 +157,7 @@ indicators:
     short: Crude death rate
     unit: per 1,000 people
     decimals: 1
-    better: lower
+    better: neutral
     primary: world_bank
     headline: false
     definition: Deaths per 1,000 people in a year. It depends strongly on age structure, so young populations such as the

@@ -8,6 +8,7 @@ subtitle: "Deaths of women from pregnancy-related causes during pregnancy or wit
 import {trendChart, rankChart, fmt, COLORS} from "../assets/mu.js"
 site = FileAttachment("../data/site.json").json()
 raw = FileAttachment("../data/maternal_mortality.csv").csv({typed: true})
+readings = FileAttachment("../data/readings_gcc.json").json()
 meta = site.indicators["maternal_mortality"]
 focus = site.focus
 paneW = width >= 1200 ? Math.floor((width - 36) * 1.55 / 2.55) : width
@@ -16,8 +17,9 @@ sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 
 ```{ojs}
 //| echo: false
-h = site.headlines[focus]["maternal_mortality"]
-html`<p class="mu-headline">${h ? html`In <b>${h.year}</b>, Saudi Arabia: <b>${fmt(h.value, meta.decimals)} ${meta.unit}</b>${h.rank ? html`, rank <b>${h.rank} of ${h.rank_of}</b> in the GCC (${meta.better} is better)` : ""}${h.improved == null ? html`, compared with ${fmt(h.base_value, meta.decimals)} in ${h.base_year}.` : html`, ${h.improved ? "better" : "worse"} than in ${h.base_year} (${fmt(h.base_value, meta.decimals)}).`}` : html`No recent data for Saudi Arabia in this indicator.`}</p>`
+reading = readings["maternal_mortality"]
+lang = document.documentElement.lang.startsWith("ar") ? "ar" : "en"
+html`<p class="mu-headline mu-reading">${reading?.readings[focus] ? reading.readings[focus][lang] : "No recent data for Saudi Arabia in this indicator."}</p>${reading?.note ? html`<p class="mu-note">${reading.note[lang]}</p>` : ""}`
 ```
 
 ```{ojs}

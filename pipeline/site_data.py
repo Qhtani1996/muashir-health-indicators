@@ -55,19 +55,22 @@ def headline(df, ind, spec, iso3, gcc):
     last, base = own.iloc[-1], own.iloc[0]
     change = float(last.value - base.value)
     rank = rank_of = improved = None
+    tied = False
     if spec["better"] in ("higher", "lower"):
         ascending = spec["better"] == "lower"
-        year_vals = sub[(sub.year == last.year) & sub.iso3.isin(gcc)]
-        ranked = year_vals.sort_values("value", ascending=ascending).reset_index(drop=True)
-        rank = int(ranked.index[ranked.iso3 == iso3][0]) + 1
-        rank_of = int(len(ranked))
+        # rank the figures as displayed, so countries showing the same number share a rank
+        year_vals = sub[(sub.year == last.year) & sub.iso3.isin(gcc)].value.round(spec.get("decimals", 1))
+        own_val = round(float(last.value), spec.get("decimals", 1))
+        rank = 1 + int((year_vals < own_val).sum() if ascending else (year_vals > own_val).sum())
+        rank_of = int(len(year_vals))
+        tied = bool((year_vals == own_val).sum() > 1)
         if change:
             improved = bool(change < 0 if ascending else change > 0)
     return {
         "year": int(last.year), "value": round(float(last.value), 3),
         "base_year": int(base.year), "base_value": round(float(base.value), 3),
         "change": round(change, 3), "improved": improved,
-        "rank": rank, "rank_of": rank_of, "source": source,
+        "rank": rank, "rank_of": rank_of, "tied": tied, "source": source,
         "spark": [[int(y), round(float(v), 3)] for y, v in zip(own.year, own.value)],
     }
 
