@@ -25,6 +25,7 @@ subtitle: "{definition}"
 import {{trendChart, rankChart, fmt, COLORS}} from "../assets/mu.js"
 site = FileAttachment("../data/site.json").json()
 raw = FileAttachment("../data/{ind}.csv").csv({{typed: true}})
+readings = FileAttachment("../data/readings_gcc.json").json()
 meta = site.indicators["{ind}"]
 focus = site.focus
 paneW = width >= 1200 ? Math.floor((width - 36) * 1.55 / 2.55) : width
@@ -33,8 +34,9 @@ sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 
 ```{{ojs}}
 //| echo: false
-h = site.headlines[focus]["{ind}"]
-html`<p class="mu-headline">${{h ? html`In <b>${{h.year}}</b>, Saudi Arabia: <b>${{fmt(h.value, meta.decimals)}} ${{meta.unit}}</b>${{h.rank ? html`, rank <b>${{h.rank}} of ${{h.rank_of}}</b> in the GCC (${{meta.better}} is better)` : ""}}${{h.improved == null ? html`, compared with ${{fmt(h.base_value, meta.decimals)}} in ${{h.base_year}}.` : html`, ${{h.improved ? "better" : "worse"}} than in ${{h.base_year}} (${{fmt(h.base_value, meta.decimals)}}).`}}` : html`No recent data for Saudi Arabia in this indicator.`}}</p>`
+reading = readings["{ind}"]
+lang = document.documentElement.lang.startsWith("ar") ? "ar" : "en"
+html`<p class="mu-headline mu-reading">${{reading?.readings[focus] ? reading.readings[focus][lang] : "No recent data for Saudi Arabia in this indicator."}}</p>${{reading?.note ? html`<p class="mu-note">${{reading.note[lang]}}</p>` : ""}}`
 ```
 
 ```{{ojs}}
@@ -470,14 +472,20 @@ ctaRegions = html`<div class="mu-cta"><div class="mu-cta-text"><span class="mu-p
 odp = FileAttachment("data/odp.csv").csv({typed: true})
 ometa = FileAttachment("data/odp.json").json()
 pop = FileAttachment("data/population.csv").csv({typed: true})
+readings = FileAttachment("data/readings.json").json()
+lang = document.documentElement.lang.startsWith("ar") ? "ar" : "en"
+// links from the search box: regions.html?indicator=hospital_beds&region=Asir
+params = new URLSearchParams(location.search)
+askedInd = ometa.indicators[params.get("indicator")] ? params.get("indicator") : null
+askedRegion = params.get("region")
 popKey = new Map(pop.map(d => [`${d.region_en}|${d.year}`, d]))
 themeLabels = ({hospitals_beds: "Hospitals and beds", workforce: "Health workforce", primary_care: "Primary care", activity: "Hospital activity", births: "Births", insurance: "Health insurance", emergency_services: "Red Crescent", registered_practitioners: "Registered practitioners", communicable_disease: "Infectious diseases", prevention: "Prevention", finance: "Health spending", hajj: "Hajj health"})
 themeOrder = Object.keys(themeLabels)
 themes = [...new Set(Object.values(ometa.indicators).map(m => m.theme))].sort((a, b) => (themeOrder.indexOf(a) + 99) % 99 - (themeOrder.indexOf(b) + 99) % 99)
-viewof themeLabel = Inputs.select(themes.map(t => themeLabels[t] ?? t), {label: "Theme", value: themeLabels[themes[0]] ?? themes[0]})
+viewof themeLabel = Inputs.select(themes.map(t => themeLabels[t] ?? t), {label: "Theme", value: themeLabels[askedInd ? ometa.indicators[askedInd].theme : themes[0]] ?? themes[0]})
 theme = themes.find(t => (themeLabels[t] ?? t) === themeLabel)
 inds = Object.entries(ometa.indicators).filter(([k, m]) => m.theme === theme)
-viewof indName = Inputs.select(inds.map(([k, m]) => m.name), {label: "Indicator"})
+viewof indName = Inputs.select(inds.map(([k, m]) => m.name), {label: "Indicator", value: inds.some(([k]) => k === askedInd) ? ometa.indicators[askedInd].name : inds[0][1].name})
 ind = inds.find(([k, m]) => m.name === indName)[0]
 m = ometa.indicators[ind]
 sectorLabels = ({total: "All sectors", moh: "Ministry of Health", other_gov: "Other government", private: "Private"})
@@ -512,6 +520,10 @@ sideW = width >= 1200 ? Math.floor((width - 36) / 2.55) : width
 //| echo: false
 {
   const last = nat.at(-1), first = nat[0];
+  // the prepared readings cover both sexes and all nationalities; other choices get the plain figure
+  const mine = nationality === "all" ? readings.indicators[ind]?.readings ?? {} : {};
+  const here = [mine.SAU?.[sector], mine[region]?.[sector]].filter(Boolean);
+  if (here.length) return html`${here.map(r => html`<p class="mu-headline mu-reading">${r.text[lang]}</p>`)}${readings.indicators[ind].note ? html`<p class="mu-note">${readings.indicators[ind].note[lang]}</p>` : ""}`;
   return html`<p class="mu-headline">${last ? html`<b>${m.name}</b>${m.sectors.length > 1 ? ` (${(sectorLabels[sector] ?? sector).toLowerCase()})` : ""}, Saudi Arabia, ${last.year}: <b>${fmt(last.value, last.value < 100 ? 1 : 0)}</b>${unitText ? " " + unitText : ""}${first && first.year !== last.year ? html`, compared with ${fmt(first.value, first.value < 100 ? 1 : 0)} in ${first.year}` : ""}.` : html`<b>${m.name}</b>, ${m.years[0]}–${m.years[1]}.`}</p>`;
 }
 ```
@@ -553,7 +565,7 @@ html`<h3>${regYears.length ? `By region, ${regYear}` : "Over time, Saudi Arabia"
 ```{ojs}
 //| echo: false
 regions = [...new Set(reg.map(d => d.region_en))].sort()
-viewof region = regions.length ? Inputs.select([...(nat.length ? ["Saudi Arabia (national)"] : []), ...regions], {label: "Trend for"}) : Inputs.input("Saudi Arabia (national)")
+viewof region = regions.length ? Inputs.select([...(nat.length ? ["Saudi Arabia (national)"] : []), ...regions], {label: "Trend for", value: regions.includes(askedRegion) ? askedRegion : undefined}) : Inputs.input("Saudi Arabia (national)")
 trend = region === "Saudi Arabia (national)" ? nat : reg.filter(d => d.region_en === region).sort((a, b) => a.year - b.year)
 regYears.length ? html`<h3>${region}: trend</h3>` : html``
 ```

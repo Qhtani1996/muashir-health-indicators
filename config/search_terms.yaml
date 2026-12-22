@@ -1,0 +1,222 @@
+# Words people type into "Ask Mu'ashir", in English and Arabic.
+# Synonyms only: indicator, country and region names are searched already and must not be repeated here
+# (Arabic names live in config/i18n/ar.yaml). Spelling is normalised by the search: case, plurals, "ال",
+# hamza forms, ة/ه, ى/ي and Arabic digits need no extra entries.
+
+# Words that mean the same thing. The search treats every word in a row as one idea.
+concepts:
+  physician: [physician, doctor, medical doctor, gp, طبيب, أطباء, دكتور, دكاترة, الأطباء البشريين]
+  dentist: [dentist, dental, dentistry, طبيب أسنان, أطباء الأسنان, أسنان, طب الأسنان]
+  nurse: [nurse, nursing, ممرض, ممرضة, ممرضين, ممرضون, ممرضات, تمريض]
+  midwife: [midwife, midwives, midwifery, قابلة, قابلات, قبالة]
+  pharmacist: [pharmacist, pharmacy, pharmacies, صيدلي, صيادلة, صيدلية, صيدليات, صيدلة]
+  allied: [allied health, technician, الفئات الطبية المساعدة, فنيين, أخصائيين]
+  workforce: [workforce, health worker, staff, practitioner, كوادر, القوى العاملة, ممارس, ممارسين, ممارسون, عاملين صحيين]
+  hospital: [hospital, مستشفى, مستشفيات, مشفى]
+  bed: [bed, أسرة, أسرّة, سرير, سراير]
+  clinic: [polyclinic, medical complex, medical complexes, مجمع طبي, مجمعات طبية, المجمعات الطبية, مستوصف]
+  phc: [primary care, primary health care, primary care centre, primary care center, primary health care centre, primary health care center, health centre, health center, phc, مركز صحي, مراكز صحية, المراكز الصحية, الرعاية الأولية, الرعاية الصحية الأولية, مراكز الرعاية الأولية, مراكز الرعاية الصحية الأولية]
+  visit: [visit, outpatient, opd, encounter, appointment, زيارة, زيارات, مراجعة, مراجعات, مراجعين, العيادات الخارجية, عيادات]
+  admission: [admission, inpatient, hospitalisation, hospitalization, تنويم, منومين, المنومون, دخول]
+  life: [life expectancy, life expectancy at birth, lifespan, how long do people live, longevity, العمر المتوقع, متوسط العمر, متوسط العمر المتوقع, متوسط العمر المتوقع عند الولادة, متوسط الأعمار, مأمول الحياة, توقع الحياة]
+  healthy_life: [healthy life expectancy, healthy life expectancy hale at birth, hale, healthy years, العمر الصحي, متوسط العمر الصحي, متوسط العمر الصحي المتوقع, متوسط العمر الصحي المتوقع hale عند الولادة]
+  at60: [at 60, age 60, older people, elderly, عند الستين, عند سن الستين, كبار السن, المسنين]
+  death: [death, mortality, die, dying, died, killed, fatality, وفاة, وفيات, موت, موتى]
+  child: [child, children, kid, under 5, under five, under-5, أطفال, طفل, دون الخامسة, دون سن الخامسة]
+  infant: [infant, baby, babies, رضيع, رضع]
+  newborn: [newborn, neonatal, neonate, حديثي الولادة, مواليد جدد]
+  maternal: [maternal, mother, pregnancy, childbirth, أم, أمهات, أمومة, حمل, حامل]
+  adult: [adult, 15-60, بالغ, بالغين]
+  ncd: [ncd, noncommunicable, non-communicable, non-communicable disease, noncommunicable disease, chronic disease, chronic illness, الأمراض غير السارية, غير السارية, أمراض مزمنة, الأمراض المزمنة, الأمراض غير المعدية]
+  cause: [cause of death, burden of disease, daly, dalys, gbd, سبب الوفاة, أسباب الوفاة, عبء المرض, العبء العالمي للأمراض]
+  suicide: [suicide, انتحار]
+  road: [road, traffic, crash, car accident, road accident, road traffic, road traffic accident, collision, حوادث, حادث, مرور, مرورية, حوادث الطرق, حوادث السيارات, الحوادث المرورية]
+  injury: [injury, trauma, إصابات]
+  uhc: [uhc, universal health coverage, health coverage, service coverage, التغطية الصحية الشاملة, التغطية الصحية]
+  spending: [spending, expenditure, health cost, إنفاق, الإنفاق الصحي, مصروفات]
+  budget: [budget, ميزانية, موازنة]
+  insurance: [insurance, insured, cchi, chi, تأمين, التأمين الصحي, تأمين طبي, مؤمن لهم, الضمان الصحي]
+  vaccine: [vaccine, vaccination, vaccinated, immunisation, immunization, تطعيم, تطعيمات, لقاح, لقاحات, تحصين]
+  measles: [measles, حصبة]
+  mmr: [mmr, لقاح الحصبة والنكاف والحصبة الألمانية]
+  rubella: [rubella, german measles, الحصبة الألمانية]
+  polio: [polio, opv, oral polio, شلل الأطفال]
+  bcg: [bcg, لقاح الدرن]
+  pneumococcal_vaccine: [pcv, pneumococcal conjugate, المكورات الرئوية المقترن]
+  hexavalent: [hexavalent, اللقاح السداسي, سداسي]
+  birth: [birth, live birth, born, delivery, deliveries, ولادة, ولادات, مواليد, المواليد الأحياء]
+  caesarean: [caesarean, cesarean, c-section, c section, caesarean section, cesarean section, قيصرية, ولادة قيصرية, عملية قيصرية]
+  skilled: [skilled birth attendance, skilled health personnel, birth attendant, إشراف صحي ماهر, بإشراف كوادر صحية ماهرة]
+  tb: [tb, tuberculosis, t.b, سل, السل, درن, الدرن]
+  hepatitis: [hepatitis, liver infection, التهاب الكبد, الكبد الوبائي, التهاب الكبد الوبائي]
+  hep_a: [hepatitis a, hep a, التهاب الكبد أ]
+  hep_b: [hepatitis b, hep b, hbv, التهاب الكبد ب]
+  hep_c: [hepatitis c, hep c, hcv, التهاب الكبد ج, التهاب الكبد سي]
+  meningitis: [meningitis, السحايا, التهاب السحايا, حمى شوكية, الحمى الشوكية]
+  dengue: [dengue, حمى الضنك, ضنك]
+  brucellosis: [brucellosis, malta fever, الحمى المالطية, بروسيلا]
+  cholera: [cholera, كوليرا]
+  chickenpox: [chickenpox, chicken pox, varicella, الجديري المائي, عنقز]
+  whooping: [whooping cough, pertussis, السعال الديكي]
+  typhoid: [typhoid, paratyphoid, تيفوئيد, باراتيفوئيد, تيفود]
+  salmonella: [salmonella, salmonellosis, food poisoning, سالمونيلا, تسمم غذائي]
+  rabies: [rabies, داء الكلب, سعار]
+  tetanus: [tetanus, كزاز]
+  mumps: [mumps, نكاف]
+  leprosy: [leprosy, جذام]
+  bilharzia: [schistosomiasis, bilharzia, بلهارسيا]
+  leishmaniasis: [leishmaniasis, visceral leishmaniasis, لشمانيا, اللشمانيا الحشوية]
+  infectious: [infectious disease, communicable disease, communicable, outbreak, epidemic, أمراض معدية, الأمراض المعدية, الأمراض السارية, أوبئة]
+  hajj: [hajj, pilgrim, pilgrimage, حج, حجاج, حاج]
+  heat: [heat stroke, heatstroke, heat exhaustion, heat, ضربة شمس, ضربات الشمس, الإجهاد الحراري]
+  ambulance: [ambulance, emergency call, red crescent, "997", إسعاف, إسعافية, البلاغات الإسعافية, الهلال الأحمر, طوارئ]
+  blood: [blood, blood bank, transfusion, دم, بنك الدم, بنوك دم, نقل الدم]
+  saudization: [saudization, saudisation, saudi share, localisation, localization, سعودة, توطين, نسبة السعوديين]
+  rehab: [physiotherapy, physiotherapist, rehabilitation, علاج طبيعي, تأهيل]
+
+# Common questions Mu'ashir has no figures for. `near` is the closest indicator, and `why` says how it relates.
+missing:
+  diabetes:
+    terms: [diabetes, diabetic, blood sugar, سكري, السكر, مرض السكري]
+    name: {en: diabetes, ar: السكري}
+    near: &ncd [ncd_mortality, gbd_deaths_ncd]
+    why: &ncdwhy {en: "It counts deaths from heart disease, cancer, diabetes and chronic lung disease together.", ar: "وهو يجمع وفيات أمراض القلب والسرطان والسكري وأمراض الرئة المزمنة معًا."}
+  heart: {terms: [heart disease, heart attack, cardiovascular, cardiac, heart, أمراض القلب, قلب, جلطة, القلب والأوعية الدموية], name: {en: heart disease, ar: أمراض القلب}, near: *ncd, why: *ncdwhy}
+  cancer: {terms: [cancer, tumour, tumor, oncology, سرطان, أورام], name: {en: cancer, ar: السرطان}, near: *ncd, why: *ncdwhy}
+  lung: {terms: [copd, asthma, lung disease, respiratory disease, ربو, أمراض الرئة, أمراض تنفسية], name: {en: chronic lung disease, ar: أمراض الرئة المزمنة}, near: *ncd, why: *ncdwhy}
+  stroke: {terms: [stroke, سكتة دماغية, جلطة دماغية], name: {en: stroke, ar: السكتة الدماغية}, near: *ncd, why: *ncdwhy}
+  obesity: {terms: [obesity, obese, overweight, bmi, سمنة, بدانة, وزن زائد], name: {en: obesity, ar: السمنة}, near: *ncd}
+  smoking: {terms: [smoking, smoker, tobacco, cigarette, vaping, shisha, تدخين, مدخن, تبغ, شيشة], name: {en: smoking, ar: التدخين}, near: *ncd}
+  blood_pressure: {terms: [hypertension, blood pressure, ضغط الدم, الضغط], name: {en: blood pressure, ar: ضغط الدم}, near: *ncd}
+  covid: {terms: [covid, covid-19, coronavirus, corona, كورونا, كوفيد, كوفيد-19], name: {en: COVID-19, ar: كوفيد-19}, near: [gbd_deaths_communicable, life_expectancy]}
+  mental: {terms: [mental health, depression, anxiety, الصحة النفسية, اكتئاب, قلق, نفسية], name: {en: mental health, ar: الصحة النفسية}, near: [suicide_rate]}
+  hiv: {terms: [hiv, aids, إيدز, نقص المناعة], name: {en: HIV, ar: فيروس نقص المناعة البشري}, near: [gbd_deaths_communicable]}
+  malaria: {terms: [malaria, ملاريا], name: {en: malaria, ar: الملاريا}, near: [notifiable_dengue_fever_cases]}
+  influenza: {terms: [flu, influenza, إنفلونزا, انفلونزا], name: {en: influenza, ar: الإنفلونزا}, near: [gbd_deaths_communicable]}
+  kidney: {terms: [kidney, dialysis, renal, كلى, كلوي, غسيل كلوي], name: {en: kidney disease, ar: أمراض الكلى}, near: *ncd}
+  transplant: {terms: [transplant, organ donation, زراعة الأعضاء, تبرع بالأعضاء], name: {en: organ transplants, ar: زراعة الأعضاء}, near: []}
+  disability: {terms: [disability, disabled, إعاقة, ذوي الإعاقة], name: {en: disability, ar: الإعاقة}, near: [gbd_dalys_all_causes, hale]}
+  icu: {terms: [icu, intensive care, critical care, عناية مركزة, العناية المركزة], name: {en: intensive care, ar: العناية المركزة}, near: [hospital_beds_per_10k]}
+  waiting: {terms: [waiting time, waiting list, wait, وقت الانتظار, قوائم الانتظار, انتظار], name: {en: waiting times, ar: أوقات الانتظار}, near: []}
+  fertility: {terms: [fertility, birth rate, خصوبة, معدل المواليد], name: {en: fertility, ar: الخصوبة}, near: [live_births]}
+  population: {terms: [population, how many people, عدد السكان, السكان], name: {en: population on its own, ar: عدد السكان بمفرده}, near: []}
+  medicine: {terms: [medicine, drug, medication, أدوية, دواء], name: {en: medicines, ar: الأدوية}, near: []}
+
+# Extra ways to name a place
+places:
+  SAU: [saudi, ksa, kingdom, السعوديه, المملكة, المملكة العربية السعودية, سعودي, سعوديين]
+  ARE: [uae, emirates, emirati, الإمارات العربية المتحدة]
+  BHR: [bahraini]
+  KWT: [kuwaiti]
+  OMN: [omani, سلطنة عمان]
+  QAT: [qatari]
+  GBR: [uk, britain, england, بريطانيا, انجلترا]
+  USA: [us, usa, america, united states of america, أمريكا]
+  TUR: [turkey]
+  KOR: [korea, south korea, كوريا]
+  EGY: [egypt]
+  IRN: [iran]
+  YEM: [yemen]
+  RUS: [russia]
+  ZAF: [جنوب افريقيا]
+  WLD: [world, global, globally, worldwide, عالميا, العالمي]
+  Riyadh: [riyad]
+  Makkah: [mecca, makkah al mukarramah, مكة]
+  Madinah: [medina, al madinah, المدينة]
+  Eastern Province: [eastern region, eastern, sharqiyah, الشرقية]
+  Asir: [aseer]
+  Qassim: [al qassim]
+  Hail: [ha'il]
+  Jazan: [jizan, gizan, جيزان]
+  Northern Borders: [northern border]
+  Al Baha: [baha, bahah, al bahah]
+  Al Jawf: [jawf, jouf, al jouf]
+
+# Cities and governorates, answered with their region's figures. The first two spellings are shown (English, Arabic).
+cities:
+  Riyadh: [[Al Kharj, الخرج, kharj]]
+  Makkah: [[Jeddah, جدة, jiddah, jedda], [Taif, الطائف], [Al Qunfudhah, القنفذة, qunfudah]]
+  Madinah: [[Yanbu, ينبع]]
+  Eastern Province: [[Dammam, الدمام], [Khobar, الخبر, al khobar], [Dhahran, الظهران], [Al Ahsa, الأحساء, ahsa], [Hofuf, الهفوف], [Jubail, الجبيل], [Hafar Al Batin, حفر الباطن, hafr al batin]]
+  Asir: [[Abha, أبها], [Khamis Mushait, خميس مشيط], [Bisha, بيشة]]
+  Qassim: [[Buraydah, بريدة, buraidah], [Unaizah, عنيزة]]
+  Northern Borders: [[Arar, عرعر]]
+  Al Jawf: [[Sakaka, سكاكا], [Al Qurayyat, القريات, qurayyat]]
+
+# Words that change how the answer is read
+words:
+  private: [private, private sector, خاص, القطاع الخاص, أهلي, أهلية]
+  moh: [moh, ministry of health, ministry, وزارة الصحة, الوزارة]
+  government: [government, public, حكومي, حكومية]
+  female: [female, woman, women, girl, نساء, إناث, أنثى, امرأة, النساء, سيدات]
+  male: [male, man, men, boy, رجال, ذكور, ذكر, الرجال]
+  region: [region, regions, regional, province, area, city, منطقة, مناطق, المناطق, منطقتي, مدينة, مدينتي]
+  gcc: [gcc, gulf, gulf countries, خليج, الخليج, خليجيا, دول الخليج, مجلس التعاون, دول مجلس التعاون]
+  rate: [rate, per, per capita, per 10000, per 1000, per 100000, ratio, density, percent, percentage, share, average, معدل, نسبة, لكل, متوسط, نسمة, للفرد]
+
+# Words with no bearing on the answer
+stop: [a, an, the, in, of, for, to, at, on, by, with, and, or, vs, versus, compare, compared, comparison, between, is, are, was, were, do, does, did, has, have,
+  had, how, many, much, what, which, who, where, when, why, my, our, me, show, tell, give, about, number, total, count, latest, current, now, today, trend, over, time, since, from,
+  most, highest, lowest, best, worst, more, less, least, top, doing, health, healthy, data, statistics, stats, figure, figures, there, it, its, that, this, people, person, i, we, get, find, main, all, year, years, going, up, down, country, countries, centre, center, case, cases, reported, incidence, level, during, than, been, any, s, will, could, would, should, can, you, please, high, low, good, bad, long, live, per year, near,
+  في, من, عن, على, إلى, الى, ما, ماهو, ماهي, هو, هي, كم, هل, أين, متى, كيف, أي, و, أو, بين, مع, عدد, إجمالي, مقارنة, قارن, أكثر, أقل, أعلى, أدنى, أفضل, أسوأ, آخر, حالات, حالة, المبلغ, عنها, معدل الإصابة, الإصابة, صحة, صحي, صحية, الصحة, الصحية, بيانات, احصائيات, إحصاءات, أرقام, رقم, حال, وضع, سنة, عام, سنوات, السكان عام, دول, دولة, اتجاه, يوجد, لدينا, هناك, الآن, اليوم, خلال, منذ, عند, التي, الذي, لي, شخص, الناس, فيها, فيه, بها, مركز, مراكز, كل, أريد, أبغى, وش, ايش, شلون]
+
+# Preferred answers when several indicators fit equally well (higher wins)
+boost:
+  life_expectancy: 3
+  hospital_beds: 2
+  hospitals: 4
+  workforce_physicians: 4
+  workforce_dentists: 3
+  workforce_nurses: 3
+  workforce_midwives: 3
+  workforce_pharmacists: 3
+  workforce_allied_health: 1
+  physicians_density: 1
+  phc_centres: 3
+  phc_visits: 2
+  under5_mortality: 3
+  infant_mortality: 2
+  maternal_mortality: 2
+  gbd_deaths_all_causes: 5
+  gbd_deaths_ncd: 1
+  ncd_mortality: 4
+  crude_death_rate: 1
+  tb_incidence_all: 3
+  live_births_caesarean: 2
+  live_births: 2
+  health_spending: 2
+  moh_budget_bn_sar: 2
+  chi_insured_private: 3
+  chi_subscribers_private: 1
+  srca_cases_transported: 2
+  srca_emergency_calls: 1
+  hajj_pilgrim_deaths: 2
+  hajj_heat_stroke_cases: 1
+  road_traffic_deaths: 3
+  notifiable_dengue_fever_cases: 1
+  notifiable_hepatitis_b_cases: 1
+  scfhs_practitioners_by_field_snapshot: 2
+  measles_immunization: 1
+
+# Ideas an indicator covers that its name does not say
+tags:
+  notifiable_hepatitis_a_cases: [hepatitis]
+  notifiable_hepatitis_a_incidence: [hepatitis]
+  notifiable_hepatitis_b_cases: [hepatitis]
+  notifiable_hepatitis_b_incidence: [hepatitis]
+  notifiable_hepatitis_c_antibody_cases: [hepatitis]
+  notifiable_hepatitis_c_antibody_incidence: [hepatitis]
+  notifiable_hepatitis_c_pcr_cases: [hepatitis]
+  notifiable_hepatitis_c_pcr_incidence: [hepatitis]
+  gbd_deaths_all_causes: [cause, death]
+  gbd_dalys_all_causes: [cause]
+  gbd_deaths_ncd: [cause, ncd]
+  gbd_dalys_ncd: [cause, ncd]
+  gbd_deaths_communicable: [cause, infectious]
+  gbd_dalys_communicable: [cause, infectious]
+  gbd_deaths_injuries: [cause, injury]
+  gbd_dalys_injuries: [cause, injury]
+  scfhs_practitioners_by_field_snapshot: [workforce]
+  scfhs_practitioners_therapy_rehabilitation: [rehab]
+  under5_mortality: [child]
+  chi_insured_private: [insurance]

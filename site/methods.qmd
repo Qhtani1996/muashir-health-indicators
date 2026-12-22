@@ -17,7 +17,28 @@ Indicators where neither direction is simply better, such as hospital beds and h
 - **Latest value** is the most recent year in the indicator's primary source, both sexes.
 - **Change** compares the latest year with the first year available (2000 for most indicators).
   "Better" or "worse" follows the indicator's direction, for example lower is better for mortality.
-- **GCC rank** orders the six GCC countries in the latest year; rank 1 is best.
+- **GCC rank** orders the six GCC countries in the latest year; rank 1 is best. Countries whose figures are equal as displayed share a rank.
+  Crude death rate is not ranked, because it mostly reflects how young a population is.
+
+## Plain-language readings and Ask Mu'ashir
+
+The sentences on each indicator, and the answers in the search box, are written by fixed rules from the data. No AI writes them, and
+every number comes from the tables you can download here. The rules are:
+
+- **Level.** The latest year in the primary source, for both sexes.
+- **Change.** The latest year against the first year available, when they are at least three years apart. A difference under 3% (or a set
+  number of years or points for life expectancy and percentages) is called "little changed". If the last five years went the other way, the reading says so.
+- **Rare events.** For reported cases of disease, no percentage or rank is given below 20 cases, and a change is only called a change when
+  it is larger than about two standard errors of the counts.
+- **Rank and spread.** Countries are ranked within the GCC when at least three have data for the same year. Saudi regions are ranked by rate, not by
+  count, and "highest" describes the number, not quality. Regional rates after 2022 use estimated populations and say "about".
+- **Most unusual change.** The one-year change furthest from the typical one, shown only when it is more than 3.5 robust standard deviations away
+  (1.4826 times the median absolute deviation) and the series has at least seven one-year changes. It flags a year to look into; it can reflect a real event or
+  a change in how the source counts.
+- **World comparison.** For Global Burden of Disease rates, "similar to the world rate" means the two uncertainty intervals overlap.
+
+The search matches your words to our indicators in your browser, and your question is not sent anywhere. If we have no figure for a topic, place or year, it says so and
+shows the closest one.
 
 ## Sources
 

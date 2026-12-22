@@ -12,9 +12,12 @@ starting with life expectancy and mortality. Non-commercial: no ads, no sponsors
 3. Output goes to `data/` as `indicators.csv`, `indicators.parquet`, one CSV per indicator and `metadata.json`.
 4. `pipeline/site_data.py` writes the website's data (`site/data/`): one CSV per indicator and
    `site.json` with indicator metadata and GCC headline figures (latest value, change, rank).
-5. `tools/generate_pages.py` generates a page per indicator and per GCC country from the config.
-6. `site/` is a Quarto website; shared chart code lives in `site/assets/mu.js` (Observable Plot).
-7. `.github/workflows/update.yml` runs tests, rebuilds the data on the 1st of each month
+5. `pipeline/readings.py` writes `site/data/readings.json`: a plain-language reading of every indicator in English and
+   Arabic, from fixed rules (`config/readings.yaml`). The home page search, `site/assets/ask.js`, matches questions to these
+   readings in the browser using the synonyms in `config/search_terms.yaml`. Arabic names come from `config/i18n/ar.yaml`.
+6. `tools/generate_pages.py` generates a page per indicator and per GCC country from the config.
+7. `site/` is a Quarto website; shared chart code lives in `site/assets/mu.js` (Observable Plot).
+8. `.github/workflows/update.yml` runs tests, rebuilds the data on the 1st of each month
    (and on every push), commits the data snapshot and deploys the site to GitHub Pages.
 
 ## Run locally
@@ -25,6 +28,9 @@ pip install -r requirements.txt
 pytest -q
 python -m pipeline.build --out data
 python -m pipeline.site_data
+python -m pipeline.gbd
+python -m pipeline.odp
+python -m pipeline.readings
 python tools/generate_pages.py
 quarto preview site
 ```

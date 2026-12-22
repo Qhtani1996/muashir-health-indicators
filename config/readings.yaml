@@ -1,0 +1,216 @@
+# Wording and rules for the plain-language readings (pipeline/readings.py).
+# Names, units, countries and sources in Arabic come from config/i18n/ar.yaml, not from here.
+#
+# {place} is the country or region, {value} the latest figure, {year} its year.
+# Keys used per indicator (all optional):
+#   en, ar     first sentence; without one, "<name>, <place>: <value> <unit> in <year>" is used
+#   flat       changes smaller than this (in the indicator's own unit) are called "little changed"
+#   better     overrides the direction in config/indicators.yaml (neutral = no rank, no better or worse)
+#   per        10000 | 100000 | 1: show a count per this many people; 0 = never
+#   share_of   show the count as a percentage of this other count
+#   events     true: counts of rare events, so no ranks or percentages below 20 cases
+#   last_year  ignore later years (part-years and incomplete files)
+#   full       no rank at or above this value
+#   trend      false: years are not comparable, so say nothing about change
+#   note       a caution shown under the reading
+
+international:
+  life_expectancy:
+    en: "A baby born in {place} in {year} could expect to live {value} years."
+    ar: "متوسط العمر المتوقع عند الولادة في {place}: {value} سنة ({year})."
+    flat: 0.5
+  hale:
+    en: "A baby born in {place} in {year} could expect {value} years in full health."
+    ar: "متوسط سنوات العمر المتوقعة بصحة كاملة في {place}: {value} سنة ({year})."
+    flat: 0.5
+  life_expectancy_60:
+    en: "A person aged 60 in {place} in {year} could expect to live {value} more years."
+    ar: "السنوات الإضافية المتوقعة لمن بلغ الستين في {place}: {value} سنة ({year})."
+    flat: 0.5
+  under5_mortality:
+    en: "In {place}, {value} of every 1,000 babies born die before age 5 ({year})."
+    ar: "وفيات الأطفال قبل سن الخامسة في {place}: {value} لكل 1,000 مولود حي ({year})."
+  infant_mortality:
+    en: "In {place}, {value} of every 1,000 babies born die before their first birthday ({year})."
+    ar: "وفيات الرضع قبل إتمام عامهم الأول في {place}: {value} لكل 1,000 مولود حي ({year})."
+  neonatal_mortality:
+    en: "In {place}, {value} of every 1,000 babies born die in their first 28 days ({year})."
+    ar: "وفيات حديثي الولادة في أول 28 يومًا في {place}: {value} لكل 1,000 مولود حي ({year})."
+  maternal_mortality:
+    en: "In {place}, {value} women die from pregnancy-related causes for every 100,000 live births ({year})."
+    ar: "وفيات الأمهات لأسباب مرتبطة بالحمل والولادة في {place}: {value} لكل 100,000 مولود حي ({year})."
+  adult_mortality:
+    en: "At {year} death rates, {value} of every 1,000 people aged 15 in {place} would die before age 60."
+    ar: "احتمال وفاة من بلغ 15 عامًا قبل سن الستين في {place}: {value} لكل 1,000 شخص ({year})."
+  ncd_mortality:
+    en: "At {year} death rates, {value}% of 30-year-olds in {place} would die before 70 from heart disease, cancer, diabetes or chronic lung disease."
+    ar: "احتمال وفاة من بلغ 30 عامًا قبل سن السبعين بأمراض القلب أو السرطان أو السكري أو أمراض الرئة المزمنة في {place}: {value}% ({year})."
+    flat: 0.5
+  crude_death_rate:
+    en: "{Place} had {value} deaths per 1,000 people in {year}."
+    ar: "الوفيات في {place}: {value} لكل 1,000 نسمة ({year})."
+    note:
+      en: "This rate depends strongly on how young the population is, so it is not ranked. Life expectancy is a fairer comparison."
+      ar: "يتأثر هذا المعدل كثيرًا بصغر سن السكان، ولذلك لا نرتّب الدول بحسبه. متوسط العمر المتوقع أنسب للمقارنة."
+  suicide_rate:
+    en: "{Place} had {value} deaths from suicide per 100,000 people in {year}, adjusted for age."
+    ar: "وفيات الانتحار في {place}: {value} لكل 100,000 نسمة، بعد التعديل حسب العمر ({year})."
+  road_traffic_deaths:
+    en: "Road crashes killed {value} of every 100,000 people in {place} in {year}."
+    ar: "وفيات حوادث الطرق في {place}: {value} لكل 100,000 نسمة ({year})."
+  uhc_index:
+    en: "{Place} scored {value} out of 100 for coverage of essential health services in {year}."
+    ar: "مؤشر تغطية الخدمات الصحية الأساسية في {place}: {value} من 100 ({year})."
+    flat: 2
+  physicians_density:
+    en: "{Place} had {value} medical doctors for every 10,000 people in {year}."
+    ar: "الأطباء في {place}: {value} لكل 10,000 نسمة ({year})."
+  hospital_beds:
+    en: "{Place} had {value} hospital beds for every 1,000 people in {year}."
+    ar: "أسرّة المستشفيات في {place}: {value} لكل 1,000 نسمة ({year})."
+  health_spending:
+    en: "{Place} spent {value}% of its GDP on health in {year}."
+    ar: "الإنفاق الصحي في {place}: {value}% من الناتج المحلي الإجمالي ({year})."
+    flat: 0.3
+  measles_immunization:
+    en: "In {place}, {value}% of one-year-olds were vaccinated against measles in {year}."
+    ar: "نسبة الأطفال المحصّنين ضد الحصبة في عامهم الثاني في {place}: {value}% ({year})."
+    flat: 1
+  skilled_birth_attendance:
+    en: "In {place}, {value}% of births were attended by skilled health staff in {year}."
+    ar: "الولادات بإشراف كوادر صحية ماهرة في {place}: {value}% ({year})."
+    flat: 1
+    decimals: 1
+    full: 99      # nearly every birth: ranks would only separate tenths of a point
+
+# Saudi Open Data Platform series. `id` is a regular expression; the first match is used.
+# {who} is the text after the colon in the series name (a disease or vaccine), or its entry in `who` below.
+# {sector} becomes "", "private-sector " and so on, and goes before the noun.
+saudi:
+  - id: notifiable_.*_cases
+    en: "{Place} reported {value} {cases} of {who} in {year}."
+    per: 0
+    events: true
+  - id: notifiable_tetanus_neonatorum_incidence
+    en: "{Place} reported {value} cases of {who} per 1,000 live births in {year}."
+    events: true
+  - id: notifiable_.*_incidence
+    en: "{Place} reported {value} cases of {who} per 100,000 people in {year}."
+    events: true
+  - {id: leprosy_cases, en: "{Place} reported {value} {cases} of leprosy in {year}.", per: 100000, events: true}
+  - {id: schistosomiasis_cases, en: "{Place} reported {value} {cases} of schistosomiasis (bilharzia) in {year}.", per: 0, events: true}
+  - {id: schistosomiasis_prevalence, en: "Schistosomiasis (bilharzia) affected {value} of every 100,000 people in {place} in {year}.", events: true}
+  - {id: visceral_leishmaniasis_cases, en: "{Place} reported {value} {cases} of visceral leishmaniasis in {year}.", per: 100000, events: true}
+  - {id: tb_incidence_all, en: "{Place} had {value} new cases of tuberculosis per 100,000 people in {year}."}
+  - {id: tb_incidence_pulmonary, en: "{Place} had {value} new cases of lung tuberculosis per 100,000 people in {year}."}
+  - {id: tb_incidence_extrapulmonary, en: "{Place} had {value} new cases of tuberculosis outside the lungs per 100,000 people in {year}."}
+  - {id: workforce_physicians_saudi_pct, en: "{value}% of {sector}physicians in {place} were Saudi in {year}.", flat: 2}
+  - {id: workforce_dentists_saudi_pct, en: "{value}% of {sector}dentists in {place} were Saudi in {year}.", flat: 2}
+  - {id: workforce_nurses_saudi_pct, en: "{value}% of {sector}nurses in {place} were Saudi in {year}.", flat: 2}
+  - {id: workforce_midwives_saudi_pct, en: "{value}% of {sector}midwives in {place} were Saudi in {year}.", flat: 2}
+  - {id: workforce_pharmacists_saudi_pct, en: "{value}% of {sector}pharmacists in {place} were Saudi in {year}.", flat: 2}
+  - id: workforce_allied_health_saudi_pct
+    en: "{value}% of {sector}allied health staff in {place} were Saudi in {year}."
+    trend: false
+    note: &allied
+      en: "Private-sector allied health numbers more than doubled between 2023 and 2024 in the source, probably because of a change in who is counted, so no trend is given."
+      ar: "تضاعفت أعداد الفئات الطبية المساعدة في القطاع الخاص بين 2023 و2024 في المصدر، وربما يعود ذلك إلى تغيّر في طريقة العد، ولذلك لا نذكر اتجاهًا."
+  - id: workforce_allied_health
+    en: "{Place} had {value} {sector}allied health staff in {year}."
+    trend: false
+    note: *allied
+  - {id: workforce_physicians, en: "{Place} had {value} {sector}physicians in {year}."}
+  - {id: workforce_dentists, en: "{Place} had {value} {sector}dentists in {year}."}
+  - {id: workforce_nurses, en: "{Place} had {value} {sector}nurses in {year}."}
+  - {id: workforce_midwives, en: "{Place} had {value} {sector}midwives in {year}."}
+  - {id: workforce_pharmacists, en: "{Place} had {value} {sector}pharmacists in {year}."}
+  - {id: hospital_beds, en: "{Place} had {value} {sector}hospital beds in {year}."}
+  - {id: hospital_beds_per_10k, en: "{Place} had {value} {sector}hospital beds for every 10,000 people in {year}."}
+  - {id: hospitals, en: "{Place} had {value} {sector}{hospitals} in {year}.", per: 100000}
+  - {id: private_medical_complexes, en: "{Place} had {value} private medical complexes in {year}."}
+  - {id: phc_centres, en: "{Place} had {value} Ministry of Health primary care centres in {year}."}
+  - {id: phc_centres_per_10k, en: "{Place} had {value} primary care centres for every 10,000 people in {year}."}
+  - {id: phc_visits, en: "People in {place} made {value} visits to Ministry of Health primary care centres in {year}.", per: 1}
+  - {id: moh_hospital_outpatient_visits, en: "Ministry of Health hospitals in {place} had {value} outpatient visits in {year}.", per: 1}
+  - {id: outpatient_encounters, en: "{sector}health facilities in {place} had {value} outpatient visits in {year}.", per: 0}
+  - {id: outpatient_encounters_per_person, en: "People in {place} saw a health service {value} times each on average in {year}."}
+  - {id: inpatient_admissions, en: "{sector}hospitals in {place} admitted {value} patients in {year}.", per: 0}
+  - {id: inpatient_admissions_per_100, en: "Hospitals in {place} had {value} admissions for every 100 people in {year}."}
+  - {id: physicians_per_10k, en: "{Place} had {value} physicians for every 10,000 people in {year}."}
+  - {id: physicians_dentists_per_10k, en: "{Place} had {value} physicians and dentists for every 10,000 people in {year}."}
+  - {id: dentists_per_10k, en: "{Place} had {value} dentists for every 10,000 people in {year}."}
+  - {id: nurses_per_10k, en: "{Place} had {value} nurses for every 10,000 people in {year}."}
+  - {id: nurses_midwives_per_10k, en: "{Place} had {value} nurses and midwives for every 10,000 people in {year}."}
+  - {id: midwives_per_10k, en: "{Place} had {value} midwives for every 10,000 people in {year}."}
+  - {id: pharmacists_per_10k, en: "{Place} had {value} pharmacists for every 10,000 people in {year}."}
+  - {id: live_births, en: "{sector}hospitals in {place} recorded {value} live births in {year}.", per: 0}
+  - {id: live_births_caesarean, en: "{sector}hospitals in {place} recorded {value} live births by caesarean in {year}.", share_of: live_births, share_en: "of live births", share_ar: "من المواليد الأحياء"}
+  - {id: moh_deliveries, en: "Ministry of Health hospitals in {place} handled {value} deliveries in {year}.", per: 0}
+  - {id: moh_caesarean_deliveries, en: "Ministry of Health hospitals in {place} performed {value} caesarean deliveries in {year}.", share_of: moh_deliveries, share_en: "of deliveries", share_ar: "من الولادات"}
+  - {id: immunization_coverage_.*, en: "{value}% of children in {place} had the {who} in {year}.", better: higher, flat: 1}
+  - {id: moh_budget_bn_sar, en: "The Ministry of Health budget was SAR {value} billion in {year}."}
+  - {id: government_budget_bn_sar, en: "The Saudi government budget was SAR {value} billion in {year}."}
+  - {id: moh_budget_share_pct, en: "The Ministry of Health received {value}% of the government budget in {year}.", flat: 0.5}
+  - {id: chi_active_policies, en: "{Place} had {value} active private health insurance policies in {year}.", per: 0, note: &chi {en: "The 2026 figure is for the second quarter, not the end of the year.", ar: "رقم 2026 للربع الثاني وليس لنهاية السنة."}}
+  - {id: chi_insured_private, en: "Private health insurance covered {value} people in {place} in {year}.", per: 0, note: *chi}
+  - id: chi_subscribers_private
+    en: "Private health insurance policies in {place} had {value} members in {year}."
+    per: 100
+    note: {en: "Regional figures are from the first quarter of 2024; the national 2026 figure is for the second quarter.", ar: "أرقام المناطق للربع الأول من 2024، ورقم 2026 الوطني للربع الثاني."}
+  - id: srca_cases_transported
+    en: "Red Crescent ambulances treated and transported {value} people in {place} in {year}."
+    note: {en: "The source gives two different totals for 2023 (580,957 and 840,312); the newer one is used.", ar: "يذكر المصدر رقمين مختلفين لعام 2023 (580,957 و840,312)، واعتمدنا الأحدث."}
+  - {id: srca_emergency_calls, en: "The Red Crescent received {value} emergency reports in {place} in {year}."}
+  - id: srca_road_traffic_reports
+    en: "The Red Crescent received {value} road crash reports in {place} in {year}."
+    last_year: 2024
+    note: {en: "The 2025 file leaves out Riyadh and Makkah, so 2024 is the latest complete year.", ar: "لا يشمل ملف 2025 الرياض ومكة المكرمة، ولذلك فإن 2024 هو آخر عام مكتمل."}
+  - id: hajj_heat_.*
+    per: 0
+    trend: false
+    en: "{value} {who_heat} were recorded among Hajj pilgrims in {year}."
+    note:
+      en: "Use with caution: the source publishes the same figures for heat stroke and heat exhaustion, and earlier editions gave much lower numbers."
+      ar: "يُستخدم بحذر: ينشر المصدر الأرقام نفسها لضربات الشمس والإجهاد الحراري، وكانت الإصدارات السابقة أقل بكثير."
+  - {id: hajj_pilgrim_deaths, per: 0, en: "{value} pilgrims died during the {year} Hajj season.", trend: false, note: {en: "Pilgrim numbers were cut sharply in 2020 and 2021, so years are not directly comparable.", ar: "انخفض عدد الحجاج كثيرًا في 2020 و2021، ولذلك لا تصح المقارنة المباشرة بين السنوات."}}
+  - {id: scfhs_practitioners_by_field_snapshot, en: "{value} health practitioners were registered with the Saudi Commission for Health Specialties in {year}.", per: 0}
+  - {id: scfhs_practitioners_.*, en: "{value} practitioners in {who} were registered with the Saudi Commission for Health Specialties in {year}.", per: 0, last_year: 2025}
+  - {id: blood_bank_investigations_moh, en: "Ministry of Health blood banks carried out {value} tests in {year}.", per: 0}
+  - {id: blood_units_transfused_moh, en: "Ministry of Health blood banks supplied {value} units for transfusion in {year}.", per: 0}
+  - {id: moh_hospital_workforce_.*, en: "Ministry of Health hospitals in {place} employed {value} {job} in {year}.", per: 0}
+  - {id: phc_workforce_.*, en: "Ministry of Health primary care centres in {place} employed {value} {job} in {year}.", per: 0}
+
+# Plainer names for {who}
+who:
+  Bacillary dysentery (Shigellosis): bacillary dysentery (shigellosis)
+  Hepatitis C ( HCV-AB): hepatitis C (antibody test)
+  Hepatitis C (PCR): hepatitis C (PCR test)
+  Khurma fever: Khurma fever
+  Meningitis, haemophilus: haemophilus meningitis
+  Meningitis pneumococcal: pneumococcal meningitis
+  Pulmonary T.B.: lung tuberculosis
+  Tetanus neonatorum: tetanus in newborns
+  Typhoid & Paratyphoid: typhoid and paratyphoid
+  Pharmacists and pharmacy technicians: pharmacy
+  BCG vaccine: BCG vaccine (against tuberculosis)
+  MMR vaccine: MMR vaccine (measles, mumps and rubella)
+  Pneumococcal conjugate vaccine (PCV): pneumococcal vaccine (PCV)
+
+# Global Burden of Disease rates (data/gbd.csv), age-standardised, Saudi Arabia against the world
+gbd:
+  All causes:
+    slug: all_causes
+    en: all causes
+    ar: جميع الأسباب
+  Non-communicable diseases:
+    slug: ncd
+    en: non-communicable diseases
+    ar: الأمراض غير السارية
+  Communicable, maternal, neonatal, and nutritional diseases:
+    slug: communicable
+    en: communicable, maternal, newborn and nutritional conditions
+    ar: الأمراض السارية وأمراض الأمومة وحديثي الولادة والتغذية
+  Injuries:
+    slug: injuries
+    en: injuries
+    ar: الإصابات

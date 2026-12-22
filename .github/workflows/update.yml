@@ -42,6 +42,7 @@ jobs:
           python -m pipeline.site_data --data data --out site/data
           python -m pipeline.gbd --raw data/raw/gbd --out data --site site/data --api site/api
           python -m pipeline.odp --raw data/raw/odp --out data --site site/data --api site/api
+          python -m pipeline.readings --data data --site site/data
           python -m pipeline.share --data data --site site/data
           python tools/generate_pages.py
       - uses: quarto-dev/quarto-actions/setup@v2
