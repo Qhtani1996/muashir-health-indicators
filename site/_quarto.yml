@@ -97,6 +97,9 @@ website:
       text: About
     logo: assets/logo.svg
     logo-alt: Mu'ashir logo
+    right:
+    - text: العربية
+      href: https://muashir.org/ar/
   page-footer:
     left: 'Mu''ashir · Data: WHO Global Health Observatory, World Bank WDI, UN SDG
       Global Database, IHME Global Burden of Disease (non-commercial), and the [Saudi

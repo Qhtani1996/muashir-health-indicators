@@ -1,0 +1,140 @@
+EN: title: "Insights"
+AR: title: "رؤى"
+
+EN: subtitle: "Six ways of looking at Saudi health data: rank shifts, Saudization, regions and outbreaks."
+AR: subtitle: "ست زوايا للنظر في بيانات الصحة السعودية: تغيّر الترتيب والتوطين والمناطق وتفشي الأمراض."
+
+EN: ## 1. Saudi Arabia's GCC rank, year by year
+AR: ## 1. ترتيب السعودية خليجيًا، سنة بسنة
+
+EN: Each cell is Saudi Arabia's rank among the six GCC countries that year (1 = best). Green is near the top, sand and clay near the bottom. Years where fewer than four GCC countries report are left blank.
+AR: تمثل كل خلية مرتبة السعودية بين دول الخليج الست في تلك السنة (1 = الأفضل). الأخضر قريب من الصدارة، والرملي والطيني قريبان من المؤخرة. وتُترك السنوات التي تتوفر فيها بيانات أقل من أربع دول خليجية فارغة.
+
+EN: label: "Saudi GCC rank"
+AR: label: "مرتبة السعودية خليجيًا"
+
+EN: `${d.ind}, ${d.year}\nSaudi Arabia: ${fmt(d.value, d.decimals)} ${d.unit}\nRank ${d.rank} of ${d.of} in the GCC`
+AR: `${d.ind}، ${d.year}\nالسعودية: ${fmt(d.value, d.decimals)} ${d.unit}\nالمرتبة ${d.rank} من ${d.of} خليجيًا`
+
+EN: ## 2. The race since 2000
+AR: ## 2. السباق منذ عام 2000
+
+EN: label: "Indicator", value: "Life expectancy"
+AR: label: "المؤشر", value: "متوسط العمر المتوقع"
+
+EN: .replace("United Arab Emirates", "UAE")
+AR: 
+
+EN: Each line joins a country's first value (from 2000) with its latest. ${slopeMeta.better === "lower" ? "Lower is better." : "Higher is better."} Saudi Arabia is in green.
+AR: يربط كل خط أول قيمة للدولة (منذ 2000) بأحدث قيمة لها. ${slopeMeta.better === "lower" ? "الأقل هو الأفضل." : "الأعلى هو الأفضل."} والسعودية باللون الأخضر.
+
+EN: "2000" : "Latest"
+AR: "2000" : "الأحدث"
+
+EN: text: d => `${d.name} ${fmt(d.value, slopeMeta.decimals)}`, dx: -10
+AR: text: d => `${fmt(d.value, slopeMeta.decimals)} ${d.name}`, dx: -10
+
+EN: text: d => `${fmt(d.value, slopeMeta.decimals)} ${d.name}`, dx: 10
+AR: text: d => `${d.name} ${fmt(d.value, slopeMeta.decimals)}`, dx: 10
+
+EN: ## 3. Saudization of the health workforce
+AR: ## 3. توطين القوى العاملة الصحية
+
+EN: workforce_physicians_saudi_pct: "Physicians", workforce_nurses_saudi_pct: "Nurses", workforce_pharmacists_saudi_pct: "Pharmacists",
+AR: workforce_physicians_saudi_pct: "الأطباء", workforce_nurses_saudi_pct: "التمريض", workforce_pharmacists_saudi_pct: "الصيادلة",
+
+EN: workforce_dentists_saudi_pct: "Dentists", workforce_allied_health_saudi_pct: "Allied health", workforce_midwives_saudi_pct: "Midwives"
+AR: workforce_dentists_saudi_pct: "أطباء الأسنان", workforce_allied_health_saudi_pct: "الفئات الطبية المساعدة", workforce_midwives_saudi_pct: "القابلات"
+
+EN: Inputs.radio(["All sectors", "Ministry of Health", "Private"], {label: "Sector", value: "All sectors"})
+AR: Inputs.radio(["جميع القطاعات", "وزارة الصحة", "القطاع الخاص"], {label: "القطاع", value: "جميع القطاعات"})
+
+EN: ({"All sectors": "total", "Ministry of Health": "moh", "Private": "private"})
+AR: ({"جميع القطاعات": "total", "وزارة الصحة": "moh", "القطاع الخاص": "private"})
+
+EN: Share of each profession who are Saudi nationals, ${wfSectorLabel.toLowerCase()}. Source: Ministry of Health statistical yearbooks via the Saudi Open Data Platform.
+AR: نسبة السعوديين في كل مهنة، ${wfSectorLabel}. المصدر: الكتب الإحصائية السنوية لوزارة الصحة عبر منصة البيانات المفتوحة السعودية.
+
+EN: label: "% Saudi"
+AR: label: "نسبة السعوديين (%)"
+
+EN: d.prof === "Physicians"
+AR: d.prof === "الأطباء"
+
+EN: `${d.prof}, ${d.year}: ${fmt(d.value, 1)}% Saudi`
+AR: `${d.prof}، ${d.year}: ${fmt(d.value, 1)}% سعوديون`
+
+EN: ## 4. The Kingdom as a grid
+AR: ## 4. المملكة في شبكة
+
+EN: {r: "Al Jawf", x: 1, y: 0}, {r: "Northern Borders", x: 2, y: 0},
+AR: {r: "الجوف", x: 1, y: 0}, {r: "الحدود الشمالية", x: 2, y: 0},
+
+EN: {r: "Tabuk", x: 0, y: 1}, {r: "Hail", x: 1, y: 1}, {r: "Qassim", x: 2, y: 1}, {r: "Eastern Province", x: 3, y: 1},
+AR: {r: "تبوك", x: 0, y: 1}, {r: "حائل", x: 1, y: 1}, {r: "القصيم", x: 2, y: 1}, {r: "المنطقة الشرقية", x: 3, y: 1},
+
+EN: {r: "Madinah", x: 0, y: 2}, {r: "Riyadh", x: 2, y: 2},
+AR: {r: "المدينة المنورة", x: 0, y: 2}, {r: "الرياض", x: 2, y: 2},
+
+EN: {r: "Makkah", x: 0, y: 3}, {r: "Al Baha", x: 1, y: 3},
+AR: {r: "مكة المكرمة", x: 0, y: 3}, {r: "الباحة", x: 1, y: 3},
+
+EN: {r: "Jazan", x: 0, y: 4}, {r: "Asir", x: 1, y: 4}, {r: "Najran", x: 2, y: 4}
+AR: {r: "جازان", x: 0, y: 4}, {r: "عسير", x: 1, y: 4}, {r: "نجران", x: 2, y: 4}
+
+EN: viewof mapName = Inputs.select(regInds.map(d => d.name), {label: "Indicator"
+AR: viewof mapName = Inputs.select(regInds.map(d => d.name), {label: "المؤشر"
+
+EN: Inputs.radio(["Number", "Per 10,000 people"], {label: "Show", value: "Per 10,000 people"}) : Inputs.input("Number")
+AR: Inputs.radio(["العدد", "لكل 10,000 نسمة"], {label: "العرض", value: "لكل 10,000 نسمة"}) : Inputs.input("العدد")
+
+EN: mapAs !== "Number"
+AR: mapAs !== "العدد"
+
+EN: mapPer ? "per 10,000 people" : mapInd.unit === "count" ? "number" : mapInd.unit
+AR: mapPer ? "لكل 10,000 نسمة" : mapInd.unit === "count" ? "العدد" : mapInd.unit === "persons" ? "شخص" : mapInd.unit
+
+EN: ${mapName}, ${mapRows[0]?.year} (${mapRows[0]?.sector === "total" ? "all sectors" : mapRows[0]?.sector === "moh" ? "Ministry of Health" : mapRows[0]?.sector}). A schematic grid: each square is a region, placed roughly where it sits on the map. Darker green means a higher value.${mapPer ? ` Rates use GASTAT population${mapRows.some(d => d.approx) ? "; regional population after 2022 is estimated from each region's 2022 share" : ""}.` : ""}
+AR: ${mapName}، ${mapRows[0]?.year} (${({total: "جميع القطاعات", moh: "وزارة الصحة", private: "القطاع الخاص", other_gov: "جهات حكومية أخرى"})[mapRows[0]?.sector] ?? ""}). شبكة تخطيطية: كل مربع منطقة، في موضع قريب من موقعها على الخريطة. وكلما كان الأخضر أغمق كانت القيمة أعلى.${mapPer ? ` تستند المعدلات إلى أعداد السكان من الهيئة العامة للإحصاء${mapRows.some(d => d.approx) ? "؛ وأعداد سكان المناطق بعد 2022 مقدّرة من حصة كل منطقة في 2022" : ""}.` : ""}
+
+EN: d.r.replace("Northern Borders", "N. Borders").replace("Eastern Province", "Eastern")
+AR: d.r.replace("المنطقة الشرقية", "الشرقية").replace(" المنورة", "").replace(" المكرمة", "")
+
+EN: "no data"
+AR: "لا توجد بيانات"
+
+EN: ## 5. Thirteen regions, thirteen trends
+AR: ## 5. ثلاث عشرة منطقة، ثلاثة عشر اتجاهًا
+
+EN: ${mapName}${mapPer ? " per 10,000 people" : ""} in each region over time, ordered from largest to smallest. Each panel has its own scale, so the shape of the trend is easy to compare.
+AR: ${mapName}${mapPer ? " لكل 10,000 نسمة" : ""} في كل منطقة عبر الزمن، من الأكبر إلى الأصغر. لكل لوحة مقياسها الخاص لتسهل مقارنة شكل الاتجاه.
+
+EN: One year only
+AR: سنة واحدة فقط
+
+EN: ## 6. Outbreak radar: which infections surged, and when
+AR: ## 6. رادار التفشي: أي الأمراض المعدية ارتفع، ومتى؟
+
+EN: Reported cases of notifiable diseases in Saudi Arabia, each compared with that disease's own typical (median) year. Darker clay means a bigger surge above normal; pale means a normal or quiet year. Hover for case counts.
+AR: الحالات المبلغ عنها من الأمراض الواجب التبليغ عنها في السعودية، مقارنةً بالسنة المعتادة (الوسيط) لكل مرض. كلما كان اللون الطيني أغمق كان الارتفاع أكبر، واللون الفاتح يعني سنة معتادة أو هادئة. مرّر المؤشر فوق الخلية لرؤية عدد الحالات.
+
+EN: .replace(/^.*cases:\s*/i, "").replace(/^cases:\s*/i, "").replace(/^Reported /, "").replace(/ cases$/i, "").replace(/\(.*\)/, "").trim()
+AR: .replace(/^.*المبلغ عنها:\s*/, "").replace(/^حالات\s+/, "").replace(/\s+المبلغ عنها$/, "").trim()
+
+EN: label: "Cases vs the disease's median year"
+AR: label: "الحالات مقارنةً بالسنة الوسيطة للمرض"
+
+EN: `${d.name}, ${d.year}\n${fmt(d.value, 0)} cases\n${fmt(d.ratio, 1)}× its median year`
+AR: `${d.name}، ${d.year}\nعدد الحالات: ${fmt(d.value, 0)}\n${fmt(d.ratio, 1)} ضعف السنة الوسيطة`
+
+EN: Sources: WHO Global Health Observatory, World Bank WDI, UN SDG Global Database (charts 1–2); Saudi Open Data Platform, Ministry of Health statistical yearbooks, under the Saudi Open Data License (charts 3–6). Analysis by Meshal Al-Qahtani.
+AR: المصادر: المرصد الصحي العالمي لمنظمة الصحة العالمية، ومؤشرات التنمية العالمية للبنك الدولي، وقاعدة بيانات أهداف التنمية المستدامة (الرسمان 1 و2)؛ ومنصة البيانات المفتوحة السعودية، الكتب الإحصائية السنوية لوزارة الصحة، بموجب رخصة البيانات المفتوحة السعودية (الرسوم من 3 إلى 6). تحليل: مشعل القحطاني.
+
+EN: >Need the data?</span><b>Use these numbers in your own work</b><span>Every series behind these charts is available as a clean file or a live link, with the quickest way to use it in your tools.</span>
+AR: >هل تحتاج إلى البيانات؟</span><b>استخدم هذه الأرقام في عملك</b><span>كل سلسلة وراء هذه الرسوم متاحة في ملف منظّم أو رابط يتحدّث آليًا، مع أسرع طريقة لاستخدامها في أدواتك.</span>
+
+EN: >Get the data</a>
+AR: >احصل على البيانات</a>
+
+EN: >WhatsApp</a>
+AR: >واتساب</a>

@@ -1,0 +1,89 @@
+EN: title: "Saudi Arabia in the G20"
+AR: title: "السعودية في مجموعة العشرين"
+
+EN: subtitle: "How the Kingdom's health compares with the world's 19 largest economies."
+AR: subtitle: "كيف تُقارن صحة المملكة بدول مجموعة العشرين التسع عشرة؟"
+
+EN: Across <b>${board.length}</b> health indicators, Saudi Arabia sits in the <b>top third of the G20 on ${top}</b> and in the <b>bottom third on ${bottom}</b>. Each comparison uses the latest year that most G20 members report.
+AR: من بين <b>${board.length}</b> مؤشرًا صحيًا، تقع السعودية في <b>الثلث الأعلى من مجموعة العشرين في ${top}</b> وفي <b>الثلث الأدنى في ${bottom}</b>. تعتمد كل مقارنة على أحدث سنة تتوفر فيها بيانات معظم الأعضاء.
+
+EN: ## 1. Where Saudi Arabia stands
+AR: ## 1. أين تقف السعودية؟
+
+EN: Each row is one indicator, and each dot is a G20 country. Dots run from worst on the left to best on the right, so "better" always means further right, whether the indicator should be high (life expectancy) or low (mortality). Saudi Arabia is the large green dot. Hover any dot for the country and value.
+AR: كل صف مؤشر واحد، وكل نقطة دولة من مجموعة العشرين. تتدرج النقاط من الأضعف في اليمين إلى الأفضل في اليسار، فالاتجاه نحو اليسار يعني دائمًا أداءً أفضل، سواء كان المطلوب ارتفاع المؤشر (مثل متوسط العمر) أو انخفاضه (مثل الوفيات). والسعودية هي النقطة الخضراء الكبيرة. مرّر المؤشر فوق أي نقطة لرؤية الدولة والقيمة.
+
+EN: `${ordinal(b.sau.rank)} of ${b.n}`
+AR: `${b.sau.rank} من ${b.n}`
+
+EN: "Worst in G20" : t === 1 ? "Best" : "Middle"
+AR: "الأضعف" : t === 1 ? "الأفضل" : "الوسط"
+
+EN: `${d.country}\n${d.row}, ${d.year}\n${fmt(d.value, d.dec)} ${d.unit}\nRank ${d.rank} of ${d.n}`
+AR: `${d.country}\n${d.row}، ${d.year}\n${fmt(d.value, d.dec)} ${d.unit}\nالمرتبة ${d.rank} من ${d.n}`
+
+EN: ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ({1: "st", 2: "nd", 3: "rd"})[n % 10] ?? "th")
+AR: ordinal = n => String(n)
+
+EN: ## 2. The full G20 ranking
+AR: ## 2. الترتيب الكامل لمجموعة العشرين
+
+EN: {label: "Indicator"
+AR: {label: "المؤشر"
+
+EN: ${sel.m.name}, ${sel.y}, ${sel.m.unit}. ${sel.m.better === "lower" ? "Lower is better" : "Higher is better"}, best at the top. The dashed line is the G20 median${g20raw.some(d => d.indicator === sel.k && d.iso3 === "WLD" && d.year === sel.y) ? "; the dark line is the world average" : ""}.
+AR: ${sel.m.name}، ${sel.y}، ${sel.m.unit}. ${sel.m.better === "lower" ? "الأقل هو الأفضل" : "الأعلى هو الأفضل"}، والأفضل في الأعلى. الخط المتقطع هو وسيط مجموعة العشرين${g20raw.some(d => d.indicator === sel.k && d.iso3 === "WLD" && d.year === sel.y) ? "، والخط الداكن هو المتوسط العالمي" : ""}.
+
+EN: ## 3. Saudi Arabia against the G20 spread
+AR: ## 3. السعودية مقارنةً بنطاق مجموعة العشرين
+
+EN: ${sel.m.name} over time. The band covers the middle half of G20 countries (25th to 75th percentile) and the dashed line is the G20 median. Years where fewer than ${MIN_N} members report are left out.
+AR: ${sel.m.name} عبر الزمن. يغطي الشريط النصف الأوسط من دول المجموعة (من المئين 25 إلى المئين 75)، والخط المتقطع هو الوسيط. ولا تظهر السنوات التي تتوفر فيها بيانات أقل من ${MIN_N} دول.
+
+EN: `Saudi Arabia ${fmt(d.value, sel.m.decimals)}`
+AR: `السعودية ${fmt(d.value, sel.m.decimals)}`
+
+EN: `G20 median ${fmt(d.med, sel.m.decimals)}`
+AR: `وسيط المجموعة ${fmt(d.med, sel.m.decimals)}`
+
+EN: `${d.year}\nSaudi Arabia: ${fmt(d.value, sel.m.decimals)}\nG20 median: ${fmt(b?.med, sel.m.decimals)}\nMiddle half: ${fmt(b?.q1, sel.m.decimals)} to ${fmt(b?.q3, sel.m.decimals)}`
+AR: `${d.year}\nالسعودية: ${fmt(d.value, sel.m.decimals)}\nوسيط المجموعة: ${fmt(b?.med, sel.m.decimals)}\nالنصف الأوسط: من ${fmt(b?.q1, sel.m.decimals)} إلى ${fmt(b?.q3, sel.m.decimals)}`
+
+EN: ## 4. Climbing or slipping?
+AR: ## 4. تقدّم أم تراجع؟
+
+EN: Saudi Arabia's G20 rank in the first year with enough data (from 2000) and in the latest year, for each indicator. A green arrow means the Kingdom moved up the table; clay means it slipped.
+AR: مرتبة السعودية في مجموعة العشرين في أول سنة تتوفر فيها بيانات كافية (منذ 2000) وفي أحدث سنة، لكل مؤشر. السهم الأخضر يعني تقدّم المملكة في الترتيب، والطيني يعني تراجعها.
+
+EN: label: "G20 rank (1 = best)"
+AR: label: "المرتبة في مجموعة العشرين (1 = الأفضل)"
+
+EN: `no change (${ordinal(d.r1)})` : `${d.delta > 0 ? "up" : "down"} ${Math.abs(d.delta)}: ${ordinal(d.r0)} → ${ordinal(d.r1)}`
+AR: `دون تغيير (${d.r1})` : `${d.delta > 0 ? "تقدّم" : "تراجع"} ${Math.abs(d.delta)}: من ${d.r0} إلى ${d.r1}`
+
+EN: `${d.name}\n${d.y0}: rank ${d.r0}\n${d.y1}: rank ${d.r1} of ${d.n}`
+AR: `${d.name}\n${d.y0}: المرتبة ${d.r0}\n${d.y1}: المرتبة ${d.r1} من ${d.n}`
+
+EN: </i>First year</span>
+AR: </i>أول سنة</span>
+
+EN: </i>Latest year, moved up</span>
+AR: </i>أحدث سنة، تقدّم</span>
+
+EN: </i>Latest year, slipped</span>
+AR: </i>أحدث سنة، تراجع</span>
+
+EN: G20 members compared: Argentina, Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Mexico, Russia, Saudi Arabia, South Africa, South Korea, Türkiye, the United Kingdom and the United States. The European Union and the African Union are G20 members too, but as blocs rather than countries they are left out. Crude death rate is not ranked, because it mostly reflects how young a population is. Suicide rates are modelled estimates and can be under-reported, so a low rank there should be read with care. Sources: WHO Global Health Observatory, World Bank WDI and UN SDG Global Database, using each indicator's primary source. Analysis by Meshal Al-Qahtani.
+AR: الدول المشمولة: الأرجنتين وأستراليا والبرازيل وكندا والصين وفرنسا وألمانيا والهند وإندونيسيا وإيطاليا واليابان والمكسيك وروسيا والسعودية وجنوب أفريقيا وكوريا الجنوبية وتركيا والمملكة المتحدة والولايات المتحدة. والاتحاد الأوروبي والاتحاد الأفريقي عضوان أيضًا، لكنهما تكتلان لا دولتان فلم يُدرجا. ولا يُرتَّب معدل الوفيات الخام لأنه يعكس غالبًا مدى شباب السكان. أما معدلات الانتحار فهي تقديرات نموذجية وقد يقل الإبلاغ عنها، فينبغي قراءة الترتيب فيها بحذر. المصادر: المرصد الصحي العالمي لمنظمة الصحة العالمية، ومؤشرات التنمية العالمية للبنك الدولي، وقاعدة بيانات أهداف التنمية المستدامة، بحسب المصدر الأساسي لكل مؤشر. تحليل: مشعل القحطاني.
+
+EN: >Need the data?</span><b>G20 benchmarking for your report</b><span>All of these comparisons are available as a clean file, for any indicator and year, with guidance on the quickest way to use them.</span>
+AR: >هل تحتاج إلى البيانات؟</span><b>مقارنات مجموعة العشرين لتقريرك</b><span>جميع هذه المقارنات متاحة في ملف منظّم، لأي مؤشر وأي سنة، مع إرشاد إلى أسرع طريقة لاستخدامها.</span>
+
+EN: >Email</a>
+AR: >البريد الإلكتروني</a>
+
+EN: >WhatsApp</a>
+AR: >واتساب</a>
+
+EN: >LinkedIn</a>
+AR: >لينكدإن</a>

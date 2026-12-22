@@ -1,0 +1,71 @@
+EN: pagetitle: "Dashboard | Mu'ashir"
+AR: pagetitle: "لوحة المؤشرات | مؤشر"
+
+EN: <h1>Open health indicators for Saudi Arabia and the GCC</h1>
+AR: <h1>مؤشرات صحية مفتوحة عن السعودية ودول الخليج</h1>
+
+EN: <p>Life expectancy, mortality, burden of disease and health system indicators from WHO, the World Bank, the UN and IHME, compared across the Gulf, the Arab region and global benchmarks. Free, citable and updated every month.</p>
+AR: <p>مؤشرات العمر المتوقع والوفيات وعبء المرض والنظام الصحي من منظمة الصحة العالمية والبنك الدولي والأمم المتحدة ومعهد IHME، مع مقارنات بين دول الخليج والمنطقة العربية ودول مرجعية. مجانية وقابلة للاستشهاد بها وتُحدّث كل شهر.</p>
+
+EN: >Explore indicators</a>
+AR: >استكشف المؤشرات</a>
+
+EN: >Get the data</a>
+AR: >احصل على البيانات</a>
+
+EN: <span>indicators</span>
+AR: <span>مؤشرًا</span>
+
+EN: <span>countries and regions</span>
+AR: <span>دولة ومجموعة دول</span>
+
+EN: <span>international sources</span>
+AR: <span>مصادر دولية</span>
+
+EN: <b>${site.built_at.slice(0, 10)}</b><span>last update</span>
+AR: <b><bdi dir="ltr">${site.built_at.slice(0, 10)}</bdi></b><span>آخر تحديث</span>
+
+EN: >Saudi Arabia at a glance</h2>
+AR: >السعودية في لمحة</h2>
+
+EN: >GCC scoreboard</h2>
+AR: >لوحة المقارنة الخليجية</h2>
+
+EN: Latest value for each country, with its rank among the six GCC countries (1 is best). Green cells rank in the top two, sand cells in the bottom two. Indicators where higher or lower is not simply better are not ranked.
+AR: أحدث قيمة لكل دولة مع مرتبتها بين دول الخليج الست (1 هي الأفضل). الخلايا الخضراء للمرتبتين الأوليين، والرملية للمرتبتين الأخيرتين. ولا تُرتَّب المؤشرات التي لا يعني ارتفاعها أو انخفاضها أداءً أفضل بالضرورة.
+
+EN: <span class="mu-sc-r">#${r}</span>
+AR: <span class="mu-sc-r"><bdi dir="ltr">#${r}</bdi></span>
+
+EN: <th>Indicator</th>
+AR: <th>المؤشر</th>
+
+EN: >Countries</h2>
+AR: >الدول</h2>
+
+EN: `Life expectancy ${fmt(site.headlines[c].life_expectancy.value, 1)} →` : "→"
+AR: `متوسط العمر ${fmt(site.headlines[c].life_expectancy.value, 1)} ←` : "←"
+
+EN: >New</span>
+AR: >جديد</span>
+
+EN: <b>Burden of disease</b>
+AR: <b>عبء المرض</b>
+
+EN: Deaths and healthy years lost in Saudi Arabia since 1980, by age, from the Global Burden of Disease study.
+AR: الوفيات وسنوات الصحة المفقودة في السعودية منذ 1980 حسب العمر، من دراسة العبء العالمي للمرض.
+
+EN: >For analysts</span>
+AR: >للمحللين</span>
+
+EN: <b>Get the data for your work</b>
+AR: <b>احصل على البيانات لعملك</b>
+
+EN: Any series as a clean file or a live link for Excel, Power BI, R or Python, plus embeddable charts. Get in touch.
+AR: أي سلسلة بيانات في ملف منظّم أو رابط يتحدّث آليًا لبرامج Excel وPower BI وR وPython، مع رسوم يمكن تضمينها في موقعك. تواصل معنا.
+
+EN: >Explore by indicator</h2>
+AR: >استكشف حسب المؤشر</h2>
+
+EN: Want any of this data for your own work? [Get in touch](contact.html). See [methods and sources](methods.html) for definitions, licences and why sources differ.
+AR: هل تحتاج إلى شيء من هذه البيانات في عملك؟ [تواصل معنا](contact.html). وراجع [المنهجية والمصادر](methods.html) لمعرفة التعريفات والرخص وأسباب اختلاف المصادر.

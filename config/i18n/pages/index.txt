@@ -1,0 +1,217 @@
+# Landing page. Each EN line is an exact piece of site/index.qmd; AR replaces it.
+
+EN: pagetitle: "Mu'ashir | Open health indicators for Saudi Arabia"
+AR: pagetitle: "مؤشر | مؤشرات صحية مفتوحة عن السعودية"
+
+EN: <h1>Saudi Arabia's open health data, in one place</h1>
+AR: <h1>بيانات الصحة المفتوحة في السعودية، في مكان واحد</h1>
+
+EN: <p>Mu'ashir brings together health indicators from WHO, the World Bank, the United Nations, the Global Burden of Disease study and the Saudi Open Data Platform. It cleans and joins them, then shows how the Kingdom compares with the Gulf, the G20 and the world, and how its 13 regions compare with each other. Free and non-commercial, built for researchers, students and decision makers.</p>
+AR: <p>يجمع «مؤشر» المؤشرات الصحية من منظمة الصحة العالمية والبنك الدولي والأمم المتحدة ودراسة العبء العالمي للمرض ومنصة البيانات المفتوحة السعودية. ينقّيها ويربط بينها، ثم يوضح موقع المملكة مقارنةً بدول الخليج ومجموعة العشرين والعالم، ويقارن مناطقها الثلاث عشرة بعضها ببعض. موقع مجاني غير تجاري للباحثين والطلاب وصنّاع القرار.</p>
+
+EN: >Read the story</a>
+AR: >اقرأ القصة</a>
+
+EN: >Open the dashboard</a>
+AR: >افتح لوحة المؤشرات</a>
+
+EN: >Get the data</a>
+AR: >احصل على البيانات</a>
+
+EN: <span>Explore</span>
+AR: <span>استكشف</span>
+
+EN: <b>Insights</b><i>Six charts on ranks, Saudization, regions and outbreaks</i>
+AR: <b>رؤى</b><i>ستة رسوم عن الترتيب والتوطين والمناطق وتفشي الأمراض</i>
+
+EN: <b>G20</b><i>Saudi Arabia against the world's largest economies</i>
+AR: <b>مجموعة العشرين</b><i>السعودية بين أكبر اقتصادات العالم</i>
+
+EN: <b>Saudi regions</b><i>130 indicators across 13 regions</i>
+AR: <b>مناطق المملكة</b><i>130 مؤشرًا في 13 منطقة</i>
+
+EN: <b>Burden of disease</b><i>Deaths and healthy years lost since 1980</i>
+AR: <b>عبء المرض</b><i>الوفيات وسنوات الصحة المفقودة منذ 1980</i>
+
+EN: label: "health indicators", sub: `${intl} international, ${odpN} Saudi national and regional`
+AR: label: "مؤشرًا صحيًا", sub: `${intl} دوليًا، و${odpN} سعوديًا على مستوى المملكة والمناطق`
+
+EN: label: "countries compared", sub: "the GCC, the G20, the Arab region and global benchmarks"
+AR: label: "دولة للمقارنة", sub: "دول الخليج ومجموعة العشرين والمنطقة العربية ودول مرجعية"
+
+EN: label: "Saudi regions", sub: "from Riyadh to Al Jawf, with per-10,000 rates"
+AR: label: "منطقة سعودية", sub: "من الرياض إلى الجوف، بمعدلات لكل 10,000 نسمة"
+
+EN: n: `${Math.min(gbdYears[0], 2000)}–${Math.max(d3.max(odpYears), gbdYears[1])}`, label: "years covered", sub: "GBD back to 1980, most series from 2000"
+AR: n: html`<bdi dir="ltr">${Math.min(gbdYears[0], 2000)}–${Math.max(d3.max(odpYears), gbdYears[1])}</bdi>`, label: "السنوات المشمولة", sub: "بيانات عبء المرض منذ 1980، ومعظم السلاسل منذ 2000"
+
+EN: label: "data points", sub: `checked and refreshed monthly, last built ${manifest.built}`
+AR: label: "قيمة", sub: html`تُراجع وتُحدّث شهريًا، آخر تحديث <bdi dir="ltr">${manifest.built}</bdi>`
+
+EN: >The open data at a glance</h2>
+AR: >البيانات المفتوحة في لمحة</h2>
+
+EN: alt="${abbr} logo"
+AR: alt="شعار ${abbr}"
+
+EN: ["MOH", "Ministry of Health", 1377], ["SFDA", "Saudi Food and Drug Authority", 265], ["SRCA", "Saudi Red Crescent Authority", 168],
+AR: ["MOH", "وزارة الصحة", 1377], ["SFDA", "الهيئة العامة للغذاء والدواء", 265], ["SRCA", "هيئة الهلال الأحمر السعودي", 168],
+
+EN: ["KFSHRC", "King Faisal Specialist Hospital and Research Centre", 104], ["CHI", "Council of Health Insurance", 92],
+AR: ["KFSHRC", "مستشفى الملك فيصل التخصصي ومركز الأبحاث", 104], ["CHI", "مجلس الضمان الصحي", 92],
+
+EN: ["SCFHS", "Saudi Commission for Health Specialties", 73], ["SHC", "Saudi Health Council", 32], ["NCCAM", "National Center for Complementary and Alternative Medicine", 23],
+AR: ["SCFHS", "الهيئة السعودية للتخصصات الصحية", 73], ["SHC", "المجلس الصحي السعودي", 32], ["NCCAM", "المركز الوطني للطب البديل والتكميلي", 23],
+
+EN: ["CBAHI", "Saudi Central Board for Accreditation of Healthcare Institutions", 17], ["SCOT", "Saudi Center for Organ Transplantation", 16],
+AR: ["CBAHI", "المركز السعودي لاعتماد المنشآت الصحية", 17], ["SCOT", "المركز السعودي لزراعة الأعضاء", 16],
+
+EN: ["KKESH", "King Khaled Eye Specialist Hospital", 16], ["MNGHA", "Ministry of National Guard Health Affairs", 15],
+AR: ["KKESH", "مستشفى الملك خالد التخصصي للعيون", 16], ["MNGHA", "الشؤون الصحية بوزارة الحرس الوطني", 15],
+
+EN: ["NCMH", "National Center for Mental Health Promotion", 13], ["CNHI", "Center for National Health Insurance", 12],
+AR: ["NCMH", "المركز الوطني لتعزيز الصحة النفسية", 13], ["CNHI", "مركز التأمين الصحي الوطني", 12],
+
+EN: ["SPSC", "Saudi Patient Safety Center", 9], ["PHA", "Public Health Authority (Weqaya)", 8], ["SNIH", "Saudi National Institute of Health", 4],
+AR: ["SPSC", "المركز السعودي لسلامة المرضى", 9], ["PHA", "هيئة الصحة العامة (وقاية)", 8], ["SNIH", "المعهد الوطني لأبحاث الصحة", 4],
+
+EN: ["HC", "Health clusters (Jazan, Riyadh First and Second, Al Baha)", 97]
+AR: ["HC", "التجمعات الصحية (جازان، الرياض الأول والثاني، الباحة)", 97]
+
+EN: name: "World Health Organization", what: "Global Health Observatory", n: `${intlBy("who_gho")} indicators`
+AR: name: "منظمة الصحة العالمية", what: "المرصد الصحي العالمي", n: `عدد المؤشرات: ${intlBy("who_gho")}`
+
+EN: name: "World Bank", what: "World Development Indicators", n: `${intlBy("world_bank")} indicators`
+AR: name: "البنك الدولي", what: "مؤشرات التنمية العالمية", n: `عدد المؤشرات: ${intlBy("world_bank")}`
+
+EN: name: "United Nations", what: "SDG Global Database", n: `${intlBy("un_sdg")} indicators`, lic: "Free with attribution"
+AR: name: "الأمم المتحدة", what: "قاعدة بيانات أهداف التنمية المستدامة", n: `عدد المؤشرات: ${intlBy("un_sdg")}`, lic: "مجانية مع ذكر المصدر"
+
+EN: name: "IHME", what: "Global Burden of Disease 2023", n: "deaths and DALYs, 1980–2023", lic: "Non-commercial"
+AR: name: "معهد القياسات والتقييم الصحي (IHME)", what: "دراسة العبء العالمي للمرض 2023", n: "الوفيات وسنوات DALY من 1980 إلى 2023", lic: "للاستخدام غير التجاري"
+
+EN: name: "Saudi Open Data Platform", what: "open.data.gov.sa", n: `${Object.keys(ometa.indicators).length} indicators`, lic: "Saudi Open Data License"
+AR: name: "منصة البيانات المفتوحة السعودية", what: "open.data.gov.sa", n: `عدد المؤشرات: ${Object.keys(ometa.indicators).length}`, lic: "رخصة البيانات المفتوحة السعودية"
+
+EN: name: "General Authority for Statistics", what: "Census 2022 population series", n: "population by region, 2010–2024", lic: "Saudi Open Data License"
+AR: name: "الهيئة العامة للإحصاء", what: "سلسلة السكان وفق تعداد 2022", n: "السكان حسب المنطقة من 2010 إلى 2024", lic: "رخصة البيانات المفتوحة السعودية"
+
+EN: >Where the data comes from</h2>
+AR: >من أين تأتي البيانات؟</h2>
+
+EN: Every number on Mu'ashir is credited to the organisation that published it. Mu'ashir is independent and is not endorsed by any of them.
+AR: يُنسب كل رقم في «مؤشر» إلى الجهة التي نشرته. و«مؤشر» موقع مستقل، ولا يعني ذكر أي جهة أنها تعتمده.
+
+EN: >Health entities on the Saudi Open Data Platform</h3>
+AR: >الجهات الصحية في منصة البيانات المفتوحة السعودية</h3>
+
+EN: Mu'ashir has collected the health datasets these entities publish on open.data.gov.sa. The regional pages draw mainly on the Ministry of Health, SCFHS, CHI and the Red Crescent; more are being added.
+AR: جمع «مؤشر» مجموعات البيانات الصحية التي تنشرها هذه الجهات في open.data.gov.sa. وتعتمد صفحات المناطق أساسًا على وزارة الصحة وهيئة التخصصات الصحية ومجلس الضمان الصحي والهلال الأحمر، وتُضاف جهات أخرى تباعًا.
+
+EN: <i>${d3.format(",")(n)} datasets</i>
+AR: <i>مجموعات البيانات: ${d3.format(",")(n)}</i>
+
+EN: >Saudi health in five charts</h2>
+AR: >الصحة في السعودية في خمسة رسوم</h2>
+
+EN: Saudis are living longer and far fewer children die than a generation ago. But chronic disease and road injuries keep the Kingdom behind its Gulf neighbours. Here is the story the open data tells.
+AR: يعيش السعوديون أعمارًا أطول، وتراجعت وفيات الأطفال كثيرًا عمّا كانت عليه قبل جيل. لكن الأمراض المزمنة وإصابات الطرق تُبقي المملكة خلف جيرانها في الخليج. هذه هي القصة كما ترويها البيانات المفتوحة.
+
+EN: <span class="mu-avatar">M</span><div><b>Analysis by Meshal Al-Qahtani</b><span>Healthcare biostatistician and data scientist · <a href="about.html">About</a></span></div>
+AR: <span class="mu-avatar">م</span><div><b>تحليل: مشعل القحطاني</b><span>الإحصاء الحيوي الصحي وعلم البيانات · <a href="about.html">عن الموقع</a></span></div>
+
+EN: <h2>Saudis live ${fmt(b.value - a.value, 1)} years longer than in ${a.year}, but still the shortest lives in the GCC</h2>
+AR: <h2>زاد متوسط العمر في السعودية ${fmt(b.value - a.value, 1)} سنة منذ عام ${a.year}، لكنه ما زال الأدنى خليجيًا</h2>
+
+EN: </b> years</p>
+AR: </b> سنة</p>
+
+EN: <p>Life expectancy at birth rose from ${fmt(a.value, 1)} in ${a.year} to ${fmt(b.value, 1)} in ${b.year}. The other Gulf states rose faster, so Saudi Arabia now ranks <b>${rankOf(LE, "higher")} of 6</b>. Vision 2030 aims for a life expectancy of 80 years by 2030.</p>
+AR: <p>ارتفع متوسط العمر المتوقع عند الولادة من ${fmt(a.value, 1)} سنة في ${a.year} إلى ${fmt(b.value, 1)} سنة في ${b.year}. وكان الارتفاع أسرع في بقية دول الخليج، فأصبحت السعودية في المرتبة <b>${rankOf(LE, "higher")} من 6</b>. وتستهدف رؤية 2030 بلوغ متوسط عمر قدره 80 سنة بحلول عام 2030.</p>
+
+EN: Source: WHO Global Health Observatory. <a
+AR: المصدر: المرصد الصحي العالمي، منظمة الصحة العالمية. <a
+
+EN: >Explore the data</a>
+AR: >استكشف البيانات</a>
+
+EN: unit: "years", width
+AR: unit: "سنة", width
+
+EN: <h2>Child deaths fell by ${fmt((1 - b.value / a.value) * 100, 0)}%</h2>
+AR: <h2>انخفضت وفيات الأطفال بنسبة ${fmt((1 - b.value / a.value) * 100, 0)}%</h2>
+
+EN: </b> per 1,000 births</p>
+AR: </b> لكل 1,000 مولود</p>
+
+EN: <p>In ${a.year}, ${fmt(a.value, 0)} of every 1,000 Saudi children died before their fifth birthday. By ${b.year} it was ${fmt(b.value, 0)}. That puts the Kingdom among the best in the Gulf (rank <b>${rankOf(U5, "lower")} of 6</b>) and far below the world average.</p>
+AR: <p>في عام ${a.year} كان ${fmt(a.value, 0)} من كل 1,000 طفل في السعودية يتوفون قبل بلوغ الخامسة، وانخفض العدد إلى ${fmt(b.value, 0)} في ${b.year}. وبذلك تأتي المملكة بين الأفضل خليجيًا (المرتبة <b>${rankOf(U5, "lower")} من 6</b>)، وبمعدل أقل كثيرًا من المتوسط العالمي.</p>
+
+EN: Source: World Bank WDI (UN IGME estimates).
+AR: المصدر: البنك الدولي (تقديرات UN IGME).
+
+EN: unit: "deaths per 1,000 live births"
+AR: unit: "وفاة لكل 1,000 مولود حي"
+
+EN: <h2>Chronic disease is the stubborn problem</h2>
+AR: <h2>الأمراض المزمنة هي التحدي الأصعب</h2>
+
+EN: </b> chance of dying aged 30 to 70</p>
+AR: </b> احتمال الوفاة بين سن 30 و70</p>
+
+EN: <p>The risk of dying early from heart disease, cancer, diabetes or chronic lung disease was ${fmt(a.value, 1)}% in ${a.year} and ${fmt(b.value, 1)}% in ${b.year}: no real progress. It is the highest in the GCC, about twice the level in the UAE or Qatar. This is where most of the remaining life-expectancy gap comes from.</p>
+AR: <p>بلغ احتمال الوفاة المبكرة بسبب أمراض القلب أو السرطان أو السكري أو أمراض الرئة المزمنة ${fmt(a.value, 1)}% في ${a.year} و${fmt(b.value, 1)}% في ${b.year}، أي دون تقدم يُذكر. وهو الأعلى خليجيًا، ويقارب ضعف مستواه في الإمارات أو قطر. ومن هنا يأتي معظم الفارق المتبقي في متوسط العمر المتوقع.</p>
+
+EN: Source: WHO Global Health Observatory (SDG 3.4.1).
+AR: المصدر: المرصد الصحي العالمي، منظمة الصحة العالمية (SDG 3.4.1).
+
+EN: unit: "% probability of dying aged 30–70"
+AR: unit: "احتمال الوفاة بين سن 30 و70 (%)"
+
+EN: <h2>Road deaths more than halved, yet remain the Gulf's highest</h2>
+AR: <h2>وفيات الطرق انخفضت إلى أقل من النصف، لكنها ما زالت الأعلى خليجيًا</h2>
+
+EN: </b> per 100,000 people</p>
+AR: </b> لكل 100,000 نسمة</p>
+
+EN: <p>Road traffic deaths fell from ${fmt(a.value, 1)} to ${fmt(b.value, 1)} per 100,000 between ${a.year} and ${b.year}, a period of much stricter traffic enforcement. Even so, the rate is about twice that of most neighbours, ranking <b>${rankOf(RTD, "lower")} of 6</b>.</p>
+AR: <p>انخفضت وفيات حوادث الطرق من ${fmt(a.value, 1)} إلى ${fmt(b.value, 1)} لكل 100,000 نسمة بين عامي ${a.year} و${b.year}، وهي فترة شهدت تشديدًا كبيرًا في الضبط المروري. ومع ذلك يقارب المعدل ضعف مستواه لدى معظم دول الجوار، وتأتي المملكة في المرتبة <b>${rankOf(RTD, "lower")} من 6</b>.</p>
+
+EN: Source: WHO Global Health Observatory (SDG 3.6.1).
+AR: المصدر: المرصد الصحي العالمي، منظمة الصحة العالمية (SDG 3.6.1).
+
+EN: unit: "deaths per 100,000"
+AR: unit: "وفاة لكل 100,000 نسمة"
+
+EN: <h2>The long view: the death rate is down ${fmt((1 - b.value / a.value) * 100, 0)}% since ${a.year}</h2>
+AR: <h2>على المدى الطويل: انخفض معدل الوفيات بنسبة ${fmt((1 - b.value / a.value) * 100, 0)}% منذ ${a.year}</h2>
+
+EN: </b> deaths per 100,000 (age-standardised)</p>
+AR: </b> وفاة لكل 100,000 نسمة (معدل معياري حسب العمر)</p>
+
+EN: <p>Taking out the effect of a changing age structure, Saudis today die at a little over half the rate of ${a.year}. Progress stalled in the 2000s, and COVID-19 caused a sharp spike in 2020${covid ? ` (${fmt(covid.value, 0)})` : ""}, but the long-run trend is clearly down.</p>
+AR: <p>بعد استبعاد أثر تغيّر التركيب العمري، يزيد معدل الوفيات اليوم قليلًا على نصف مستواه في ${a.year}. وقد تباطأ التقدم في العقد الأول من الألفية، وتسببت جائحة كوفيد-19 في ارتفاع حاد عام 2020${covid ? ` (${fmt(covid.value, 0)})` : ""}، لكن الاتجاه على المدى الطويل هبوطي بوضوح.</p>
+
+EN: Source: IHME Global Burden of Disease 2023 (non-commercial use).
+AR: المصدر: دراسة العبء العالمي للمرض 2023، معهد IHME (للاستخدام غير التجاري).
+
+EN: text: "COVID-19"
+AR: text: "كوفيد-19"
+
+EN: ## What it adds up to
+AR: ## الخلاصة
+
+EN: Saudi Arabia has won the battles of the last generation, like child survival and infectious disease. The next gains depend on preventing and managing chronic disease and making roads safer. These are the two areas where the Kingdom is furthest behind its neighbours.
+AR: كسبت السعودية معارك الجيل الماضي، مثل بقاء الأطفال على قيد الحياة ومكافحة الأمراض المعدية. أما المكاسب المقبلة فتعتمد على الوقاية من الأمراض المزمنة وإدارتها وعلى طرق أكثر أمانًا، وهما المجالان اللذان تتأخر فيهما المملكة أكثر من غيرهما عن جيرانها.
+
+EN: >Open the full dashboard</a>
+AR: >افتح لوحة المؤشرات الكاملة</a>
+
+EN: >Insights</a>
+AR: >رؤى</a>
+
+EN: >All indicators</a>
+AR: >جميع المؤشرات</a>
+
+EN: Figures update automatically each month from WHO, the World Bank, the UN SDG database and IHME. Numbers in the text are calculated from the latest data. See <a href="methods.html">methods and sources</a>.
+AR: تُحدّث الأرقام آليًا كل شهر من منظمة الصحة العالمية والبنك الدولي وقاعدة بيانات أهداف التنمية المستدامة ومعهد IHME. والأرقام الواردة في النص محسوبة من أحدث البيانات. راجع <a href="methods.html">المنهجية والمصادر</a>.

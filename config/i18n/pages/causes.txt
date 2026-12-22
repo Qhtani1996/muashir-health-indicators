@@ -1,0 +1,138 @@
+EN: title: "Burden of disease"
+AR: title: "عبء المرض"
+
+EN: subtitle: "Deaths and healthy years lost (DALYs) in Saudi Arabia, compared with the world, from the Global Burden of Disease study."
+AR: subtitle: "الوفيات وسنوات الصحة المفقودة (DALYs) في السعودية مقارنةً بالعالم، من دراسة العبء العالمي للمرض."
+
+EN: measureLabels = ({deaths: "Deaths", dalys: "DALYs (healthy years lost)"})
+AR: measureLabels = ({deaths: "الوفيات", dalys: "سنوات الصحة المفقودة (DALYs)"})
+ageAr = a => a.replace(/^<(\d+) years$/, "أقل من $1").replace(/^95\+ years$/, "95 فأكثر").replace(/ years$/, "")
+
+EN: sexLabels = ({both: "Both sexes", female: "Female", male: "Male"})
+AR: sexLabels = ({both: "الجنسان", female: "إناث", male: "ذكور"})
+
+EN: label: "Country", value
+AR: label: "الدولة", value
+
+EN: label: "Measure", value
+AR: label: "المقياس", value
+
+EN: label: "Sex", value
+AR: label: "الجنس", value
+
+EN: <h3>All causes, age-standardised rate</h3>
+AR: <h3>جميع الأسباب، معدل معياري حسب العمر</h3>
+
+EN: In <b>${last.year}</b>, ${countryName} had <b>${fmt(last.value, 0)}</b> ${measure === "deaths" ? "deaths" : "DALYs"} per 100,000 people (age-standardised), <b>${fmt(Math.abs(change), 0)}% ${change < 0 ? "lower" : "higher"}</b> than in ${first.year} (${fmt(first.value, 0)}).
+AR: في عام <b>${last.year}</b> سجّلت ${countryName} <b>${fmt(last.value, 0)}</b> ${measure === "deaths" ? "وفاة" : "سنة صحية مفقودة"} لكل 100,000 نسمة (معدل معياري حسب العمر)، أي <b>${change < 0 ? "أقل" : "أعلى"} بنسبة ${fmt(Math.abs(change), 0)}%</b> من عام ${first.year} (${fmt(first.value, 0)}).
+
+EN: unit: "per 100,000", decimals
+AR: unit: "لكل 100,000 نسمة", decimals
+
+EN: </i>Other GCC</span>
+AR: </i>بقية دول الخليج</span>
+
+EN: </i>Other countries</span>
+AR: </i>دول أخرى</span>
+
+EN: </i>Global</span>
+AR: </i>العالم</span>
+
+EN: </i>95% uncertainty interval</span>
+AR: </i>فترة عدم اليقين 95%</span>
+
+EN: The rise in 2020 and 2021 reflects deaths from the COVID-19 pandemic.
+AR: يعكس الارتفاع في 2020 و2021 وفيات جائحة كوفيد-19.
+
+EN: label: "Year", step
+AR: label: "السنة", step
+
+EN: <h3>By age, ${ageYear}</h3><p class="mu-note">All-cause ${measure === "deaths" ? "death" : "DALY"} rate per 100,000 people in each age group (log scale). Bars show ${ageYear}; the dark ticks show ${baseYear} for comparison.</p>
+AR: <h3>حسب العمر، ${ageYear}</h3><p class="mu-note">معدل ${measure === "deaths" ? "الوفيات" : "سنوات الصحة المفقودة"} من جميع الأسباب لكل 100,000 نسمة في كل فئة عمرية (مقياس لوغاريتمي). تمثل الأعمدة عام ${ageYear}، والعلامات الداكنة عام ${baseYear} للمقارنة.</p>
+
+EN: x: {domain: ages, label: null, tickRotate: -35},
+AR: x: {domain: ages, label: null, tickRotate: -35, tickFormat: ageAr},
+
+EN: label: "per 100,000 (log scale)"
+AR: label: "لكل 100,000 نسمة (مقياس لوغاريتمي)"
+
+EN: `${d.age}\n${ageYear}: ${fmt(d.value, 1)} per 100,000\n95% UI ${fmt(d.lower, 1)} to ${fmt(d.upper, 1)}`
+AR: `العمر ${ageAr(d.age)}\n${ageYear}: ${fmt(d.value, 1)} لكل 100,000 نسمة\nفترة عدم اليقين: ${fmt(d.lower, 1)} إلى ${fmt(d.upper, 1)}`
+
+EN: </i>Selected year</span>
+AR: </i>السنة المختارة</span>
+
+EN: </i>Comparison year</span>
+AR: </i>سنة المقارنة</span>
+
+EN: groupShort = ({"Non-communicable diseases": "Non-communicable", "Communicable, maternal, neonatal, and nutritional diseases": "Communicable, maternal and nutritional", "Injuries": "Injuries"})
+AR: groupShort = ({"Non-communicable diseases": "الأمراض غير السارية", "Communicable, maternal, neonatal, and nutritional diseases": "الأمراض السارية وأمراض الأمومة والتغذية", "Injuries": "الإصابات"})
+
+EN: <h2>Saudi Arabia and the world, by cause group</h2>
+AR: <h2>السعودية والعالم حسب مجموعة الأسباب</h2>
+
+EN: GBD sorts every cause into three groups: non-communicable diseases (heart disease, cancers, diabetes and others), communicable, maternal, neonatal and nutritional conditions, and injuries. ${measure === "deaths" ? "Deaths" : "DALYs"} per 100,000 people, age-standardised, ${grpLast}. Lines show the 95% uncertainty interval.
+AR: تصنّف الدراسة الأسباب في ثلاث مجموعات: الأمراض غير السارية (أمراض القلب والسرطانات والسكري وغيرها)، والأمراض السارية وأمراض الأمومة وحديثي الولادة والتغذية، والإصابات. ${measure === "deaths" ? "الوفيات" : "سنوات الصحة المفقودة"} لكل 100,000 نسمة، معدل معياري حسب العمر، ${grpLast}. تمثل الخطوط فترة عدم اليقين 95%.
+
+EN: <b>Coming next: leading causes.</b> A breakdown by cause will appear here when a cause-level export is added.
+AR: <b>قريبًا: الأسباب الرئيسة.</b> سيظهر هنا التفصيل حسب السبب عند إضافة بياناته.
+
+EN: label: "per 100,000 (age-standardised)"
+AR: label: "لكل 100,000 نسمة (معدل معياري حسب العمر)"
+
+EN: `${c === "SAU" ? "Saudi Arabia" : "Global"} ${fmt(d.value, 0)}`
+AR: `${c === "SAU" ? "السعودية" : "العالم"} ${fmt(d.value, 0)}`
+
+EN: `${d.country}, ${groupShort[d.cause]}\n${fmt(d.value, 1)} per 100,000\n95% UI ${fmt(d.lower, 1)} to ${fmt(d.upper, 1)}`
+AR: `${d.country}، ${groupShort[d.cause]}\n${fmt(d.value, 1)} لكل 100,000 نسمة\nفترة عدم اليقين: ${fmt(d.lower, 1)} إلى ${fmt(d.upper, 1)}`
+
+EN: After adjusting for age, Saudi Arabia's ${measure === "deaths" ? "death" : "DALY"} rate from non-communicable diseases is <b>${fmt(Math.abs(ncd - 1) * 100, 0)}% ${ncd > 1 ? "above" : "below"}</b> the global rate, while communicable, maternal and nutritional conditions are <b>${fmt(Math.abs(cmn - 1) * 100, 0)}% ${cmn > 1 ? "above" : "below"}</b> it.
+AR: بعد ضبط أثر العمر، معدل ${measure === "deaths" ? "الوفيات" : "سنوات الصحة المفقودة"} بسبب الأمراض غير السارية في السعودية <b>${ncd > 1 ? "أعلى" : "أقل"} بنسبة ${fmt(Math.abs(ncd - 1) * 100, 0)}%</b> من المعدل العالمي، أما الأمراض السارية وأمراض الأمومة والتغذية فمعدلها <b>${cmn > 1 ? "أعلى" : "أقل"} بنسبة ${fmt(Math.abs(cmn - 1) * 100, 0)}%</b> منه.
+
+EN: <h3>Change since 2020</h3><p class="mu-note">Age-standardised ${measure === "deaths" ? "death" : "DALY"} rate per 100,000. Each panel has its own scale. The 2020 and 2021 peaks in communicable conditions reflect COVID-19, which GBD counts in this group.</p>
+AR: <h3>التغيّر منذ عام 2020</h3><p class="mu-note">معدل ${measure === "deaths" ? "الوفيات" : "سنوات الصحة المفقودة"} المعياري حسب العمر لكل 100,000 نسمة. لكل لوحة مقياسها الخاص. وتعكس ذروة 2020 و2021 في الأمراض السارية جائحة كوفيد-19 التي تحتسبها الدراسة ضمن هذه المجموعة.</p>
+
+EN: d.iso3 === "SAU" ? "Saudi" : "Global"
+AR: d.iso3 === "SAU" ? "السعودية" : "العالم"
+
+EN: `${d.country}, ${d.year}\n${fmt(d.value, 1)} per 100,000`
+AR: `${d.country}، ${d.year}\n${fmt(d.value, 1)} لكل 100,000 نسمة`
+
+EN: <h3>What drives ${measure === "deaths" ? "deaths" : "healthy years lost"} at each age, ${grpLast}</h3><p class="mu-note">Share of ${measure === "deaths" ? "deaths" : "DALYs"} in each age group by cause group. Injuries dominate from late childhood to the mid-30s; non-communicable diseases take over from middle age.</p>
+AR: <h3>أسباب ${measure === "deaths" ? "الوفيات" : "سنوات الصحة المفقودة"} في كل عمر، ${grpLast}</h3><p class="mu-note">توزيع ${measure === "deaths" ? "الوفيات" : "سنوات الصحة المفقودة"} في كل فئة عمرية حسب مجموعة الأسباب. تتصدر الإصابات من أواخر الطفولة حتى منتصف الثلاثينيات، ثم تتقدم الأمراض غير السارية منذ منتصف العمر.</p>
+
+EN: Inputs.input("Saudi Arabia") : Inputs.radio(["Saudi Arabia", "Global"].filter(p => grpNum.some(d => d.country === p)), {label: "Show", value: "Saudi Arabia"})
+AR: Inputs.input("السعودية") : Inputs.radio(["السعودية", "العالم"].filter(p => grpNum.some(d => d.country === p)), {label: "العرض", value: "السعودية"})
+
+EN: label: "share", percent
+AR: label: "النسبة (%)", percent
+
+EN: `${d.age}, ${groupShort[d.cause]}\n${fmt(d.share * 100, 0)}% of ${measure === "deaths" ? "deaths" : "DALYs"}\n${fmt(d.value, 0)} ${measure === "deaths" ? "deaths" : "DALYs"}`
+AR: `العمر ${ageAr(d.age)}، ${groupShort[d.cause]}\nالنسبة: ${fmt(d.share * 100, 0)}%\n${measure === "deaths" ? "الوفيات" : "سنوات الصحة المفقودة"}: ${fmt(d.value, 0)}`
+
+EN: ## Use this data
+AR: ## استخدم هذه البيانات
+
+EN: >Need this data?</span><b>Burden of disease data for your work</b><span>Deaths and DALYs by age, cause and year, prepared for your analysis or report. Get in touch and I will send it with guidance on using it.</span>
+AR: >هل تحتاج إلى هذه البيانات؟</span><b>بيانات عبء المرض لعملك</b><span>الوفيات وسنوات الصحة المفقودة حسب العمر والسبب والسنة، مُعدّة لتحليلك أو تقريرك. تواصل معي وسأرسلها مع إرشادات الاستخدام.</span>
+
+EN: >Email</a>
+AR: >البريد الإلكتروني</a>
+
+EN: >WhatsApp</a>
+AR: >واتساب</a>
+
+EN: >LinkedIn</a>
+AR: >لينكدإن</a>
+
+EN: ## About these estimates
+AR: ## عن هذه التقديرات
+
+EN: GBD figures are **modelled estimates**, not counts from death registration. IHME combines vital registration, surveys and other sources with statistical models, so every value has an uncertainty interval and figures can change when a new GBD round is released. Age-standardised rates remove the effect of different age structures, so they are the fair way to compare years and countries. DALYs add years of life lost to early death and years lived with disability.
+AR: أرقام دراسة العبء العالمي للمرض **تقديرات نموذجية** وليست أعدادًا مأخوذة من سجلات الوفيات. يجمع معهد IHME بين السجلات الحيوية والمسوح ومصادر أخرى باستخدام نماذج إحصائية، ولذلك لكل قيمة فترة عدم يقين، وقد تتغير الأرقام عند صدور نسخة جديدة من الدراسة. وتستبعد المعدلات المعيارية حسب العمر أثر اختلاف التركيب العمري، فهي الطريقة العادلة لمقارنة السنوات والدول. أما سنوات DALYs (سنوات العمر المصححة باحتساب العجز) فهي مجموع السنوات المفقودة بسبب الوفاة المبكرة والسنوات التي تُعاش مع العجز.
+
+EN: **Source and licence.** Global Burden
+AR: **المصدر والرخصة.** <bdi dir="ltr">Global Burden
+
+EN: Used under the IHME Free-of-Charge Non-commercial User Agreement. Mu'ashir is a free, non-commercial site; reuse of these data is limited to non-commercial purposes.
+AR: </bdi> تُستخدم البيانات بموجب اتفاقية IHME للاستخدام المجاني غير التجاري. و«مؤشر» موقع مجاني غير تجاري، وتقتصر إعادة استخدام هذه البيانات على الأغراض غير التجارية.

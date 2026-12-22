@@ -44,9 +44,13 @@ jobs:
           python -m pipeline.odp --raw data/raw/odp --out data --site site/data --api site/api
           python -m pipeline.share --data data --site site/data
           python tools/generate_pages.py
+          python tools/build_ar.py
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Render site
-        run: quarto render site
+        run: |
+          quarto render site
+          quarto render site-ar
+          python tools/link_languages.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/_site

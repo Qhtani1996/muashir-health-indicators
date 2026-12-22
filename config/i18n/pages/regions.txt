@@ -1,0 +1,116 @@
+EN: title: "Saudi Arabia by region"
+AR: title: "السعودية حسب المنطقة"
+
+EN: subtitle: "Hospitals, beds, health workforce and services across the Kingdom's 13 regions, from the Saudi Open Data Platform."
+AR: subtitle: "المستشفيات والأسرّة والقوى العاملة والخدمات الصحية في مناطق المملكة الثلاث عشرة، من منصة البيانات المفتوحة السعودية."
+
+EN: >Need this data?</span><b>Regional health data for your project</b><span>All 130 Saudi Open Data series, cleaned and joined by region and year. Contact me and I will send what you need.</span>
+AR: >هل تحتاج إلى هذه البيانات؟</span><b>بيانات صحة المناطق لمشروعك</b><span>جميع السلاسل الـ130 من البيانات المفتوحة السعودية، منقّحة ومترابطة حسب المنطقة والسنة. تواصل معي وسأرسل ما تحتاج إليه.</span>
+
+EN: >Email</a>
+AR: >البريد الإلكتروني</a>
+
+EN: >WhatsApp</a>
+AR: >واتساب</a>
+
+EN: >LinkedIn</a>
+AR: >لينكدإن</a>
+
+EN: themeLabels = ({hospitals_beds: "Hospitals and beds", workforce: "Health workforce", primary_care: "Primary care", activity: "Hospital activity", births: "Births", insurance: "Health insurance", emergency_services: "Red Crescent", registered_practitioners: "Registered practitioners", communicable_disease: "Infectious diseases", prevention: "Prevention", finance: "Health spending", hajj: "Hajj health"})
+AR: themeLabels = ({hospitals_beds: "المستشفيات والأسرّة", workforce: "القوى العاملة الصحية", primary_care: "الرعاية الأولية", activity: "نشاط المستشفيات", births: "الولادات", insurance: "التأمين الصحي", emergency_services: "الهلال الأحمر", registered_practitioners: "الممارسون المسجلون", communicable_disease: "الأمراض المعدية", prevention: "الوقاية", finance: "الإنفاق الصحي", hajj: "صحة الحج"})
+
+EN: label: "Theme", value
+AR: label: "الموضوع", value
+
+EN: {label: "Indicator"}
+AR: {label: "المؤشر"}
+
+EN: sectorLabels = ({total: "All sectors", moh: "Ministry of Health", other_gov: "Other government", private: "Private"})
+AR: sectorLabels = ({total: "جميع القطاعات", moh: "وزارة الصحة", other_gov: "جهات حكومية أخرى", private: "القطاع الخاص"})
+
+EN: label: "Sector", value
+AR: label: "القطاع", value
+
+EN: natLabels = ({all: "All", saudi: "Saudi", non_saudi: "Non-Saudi"})
+AR: natLabels = ({all: "الجميع", saudi: "سعوديون", non_saudi: "غير سعوديين"})
+
+EN: label: "Nationality", value
+AR: label: "الجنسية", value
+
+EN: Inputs.radio(["Number", "Per 10,000 people"], {label: "Show", value: "Per 10,000 people"}) : Inputs.input("Number")
+AR: Inputs.radio(["العدد", "لكل 10,000 نسمة"], {label: "العرض", value: "لكل 10,000 نسمة"}) : Inputs.input("العدد")
+
+EN: showAs !== "Number"
+AR: showAs !== "العدد"
+
+EN: "national" ? "Saudi Arabia" : d.region_en
+AR: "national" ? "السعودية" : d.region_en
+
+EN: u = perPop ? "per 10,000 people" : m.unit
+AR: u = perPop ? "لكل 10,000 نسمة" : m.unit
+
+EN: ({count: "", persons: "people"})
+AR: ({count: "", persons: "شخص"})
+
+EN: yLabel = u === "count" ? "number" : u
+AR: yLabel = u === "count" ? "العدد" : unitText
+
+EN: ` (${(sectorLabels[sector] ?? sector).toLowerCase()})` : ""}, Saudi Arabia, ${last.year}:
+AR: ` (${sectorLabels[sector] ?? sector})` : ""}، السعودية، ${last.year}:
+
+EN: , compared with ${fmt(first.value, first.value < 100 ? 1 : 0)} in ${first.year}
+AR: ، مقارنةً بـ ${fmt(first.value, first.value < 100 ? 1 : 0)} في ${first.year}
+
+EN: , ${m.years[0]}–${m.years[1]}.
+AR: ، من ${m.years[0]} إلى ${m.years[1]}.
+
+EN: label: "Year", step
+AR: label: "السنة", step
+
+EN: `By region, ${regYear}` : "Over time, Saudi Arabia"
+AR: `حسب المنطقة، ${regYear}` : "عبر الزمن، السعودية"
+
+EN: Rates use GASTAT population figures (Census 2022 series).${reg.some(d => d.year === regYear && d.approx) ? ` GASTAT has not published regional population for ${regYear}, so each region's population is estimated from its 2022 share of the national total.` : ""}
+AR: تستند المعدلات إلى أعداد السكان من الهيئة العامة للإحصاء (سلسلة تعداد 2022).${reg.some(d => d.year === regYear && d.approx) ? ` لم تنشر الهيئة أعداد سكان المناطق لعام ${regYear}، ولذلك قُدّر عدد سكان كل منطقة من حصتها في عام 2022 من إجمالي المملكة.` : ""}
+
+EN: Regional figures exist for: ${regSectors.map(sc => sectorLabels[sc] ?? sc).join(", ")}. Choose one above to see them.
+AR: تتوفر أرقام المناطق لـ: ${regSectors.map(sc => sectorLabels[sc] ?? sc).join("، ")}. اختر أحدها أعلاه لعرضها.
+
+EN: `${d.year}: ${fmt(d.value, 1)} ${u}`
+AR: `${d.year}: ${fmt(d.value, 1)} ${unitText}`
+
+EN: /per|%|rate/i.test(u)
+AR: /لكل|%/.test(u)
+
+EN: `Saudi Arabia ${fmt(d.value, 1)}`
+AR: `السعودية ${fmt(d.value, 1)}`
+
+EN: `${d.region_en} (${d.region_ar}), ${d.year}\n${fmt(d.value, 1)} ${u}` + (perPop ? `\n${fmt(d.count, 0)} in a population of ${fmt(d.population, 0)}${d.approx ? " (estimated)" : ""}` : "")
+AR: `${d.region_en}، ${d.year}\n${fmt(d.value, 1)} ${unitText}` + (perPop ? `\nالعدد ${fmt(d.count, 0)} من ${fmt(d.population, 0)} نسمة${d.approx ? " (تقديري)" : ""}` : "")
+
+EN: "Saudi Arabia (national)"
+AR: "السعودية (المملكة)"
+
+EN: {label: "Trend for"}
+AR: {label: "الاتجاه في"}
+
+EN: <h3>${region}: trend</h3>
+AR: <h3>${region}: الاتجاه عبر الزمن</h3>
+
+EN: Only one year is available for this selection.
+AR: لا تتوفر لهذا الاختيار إلا سنة واحدة.
+
+EN: <b>Source.</b> Saudi Open Data Platform (open.data.gov.sa), ${m.publishers.join(", ")}. Licensed under the <a href="https://open.data.gov.sa/en/pages/policies/license">Saudi Open Data License</a>. Curated by Mu'ashir from these datasets:
+AR: <b>المصدر.</b> منصة البيانات المفتوحة السعودية (open.data.gov.sa)، ${m.publishers.join("، ")}. بموجب <a href="https://open.data.gov.sa/ar/pages/policies/license">رخصة البيانات المفتوحة السعودية</a>. أعدّها «مؤشر» من مجموعات البيانات التالية (العناوين كما وردت بالإنجليزية في المنصة):
+
+EN: html`<li><a href="${u}">${t}</a> <span class="mu-src">(${id})</span></li>`
+AR: html`<li><bdi dir="ltr"><a href="${u}">${t}</a></bdi> <span class="mu-src">(<bdi dir="ltr">${id}</bdi>)</span></li>`
+
+EN: <summary>Data table</summary>
+AR: <summary>جدول البيانات</summary>
+
+EN: {columns: ["region_en", "year", "value", "unit", "sector", "publisher", "notes"], sort: "year", reverse: true}
+AR: {columns: ["region_en", "year", "value", "unit", "sector", "publisher", "notes"], header: {region_en: "المنطقة", year: "السنة", value: "القيمة", unit: "الوحدة", sector: "القطاع", publisher: "الناشر", notes: "ملاحظات"}, format: {year: d => String(d), sector: s => sectorLabels[s] ?? s, unit: s => ({count: "عدد", persons: "شخص"})[s] ?? s}, sort: "year", reverse: true}
+
+EN: unit: "per 10,000 people", value:
+AR: unit: "لكل 10,000 نسمة", value:

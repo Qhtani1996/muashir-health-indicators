@@ -1,0 +1,34 @@
+# Shared chart code, site/assets/mu.js
+
+EN: `${d.country}, ${d.year}\n${fmt(d.value, decimals)} ${unit}`
+AR: `${d.country}، ${d.year}\n${fmt(d.value, decimals)} ${unit}`
+
+EN: `\n(${fmt(d.lower, decimals)} to ${fmt(d.upper, decimals)})`
+AR: `\n(من ${fmt(d.lower, decimals)} إلى ${fmt(d.upper, decimals)})`
+
+EN: `World ${fmt(d.value, decimals)}`
+AR: `العالم ${fmt(d.value, decimals)}`
+
+EN: <div>No data</div>
+AR: <div>لا توجد بيانات</div>
+
+EN: "✓ better" : "✕ worse"
+AR: "✓ أفضل" : "✕ أسوأ"
+
+EN: ${arrow} ${fmt(Math.abs(h.change), meta.decimals)} since ${h.base_year}
+AR: ${arrow} ${fmt(Math.abs(h.change), meta.decimals)} منذ ${h.base_year}
+
+EN: `GCC rank ${h.rank} of ${h.rank_of} · `
+AR: `خليجيًا: ${h.rank} من ${h.rank_of} · `
+
+EN: `Other GCC (median) ${fmt(d.value, decimals)}`
+AR: `وسيط بقية الخليج ${fmt(d.value, decimals)}`
+
+EN: `Saudi Arabia ${fmt(d.value, decimals)}`
+AR: `السعودية ${fmt(d.value, decimals)}`
+
+EN: `Saudi Arabia, ${d.year}: ${fmt(d.value, decimals)} ${unit}`
+AR: `السعودية، ${d.year}: ${fmt(d.value, decimals)} ${unit}`
+
+EN: .replace("United Arab Emirates", "UAE")
+AR: 

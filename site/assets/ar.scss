@@ -1,0 +1,65 @@
+/*-- scss:defaults --*/
+// Arabic site only (muashir.org/ar): font and right-to-left adjustments. Loaded after theme.scss.
+//
+// THE FONT IS SET HERE AND NOWHERE ELSE.
+// Cairo is a free stand-in for DIN Next Arabic, which needs a paid Monotype web licence.
+// To switch once a licence is in place: put the licensed web font behind an @font-face (or the
+// provider's @import) in place of the Google Fonts line below, and change the name in $mu-ar-font.
+$mu-ar-font: "Cairo", "IBM Plex Sans Arabic", system-ui, "Segoe UI", Tahoma, sans-serif;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400..800&display=swap");
+
+:root { --mu-font-text: #{$mu-ar-font}; --mu-font-head: #{$mu-ar-font}; --mu-font-label: #{$mu-ar-font}; }
+
+body, button, input, select, textarea, .btn, .tooltip { font-family: var(--mu-font-text); }
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .mu-section { font-family: var(--mu-font-head); font-weight: 700; }
+
+/* Arabic is cursive: letter-spacing breaks the joins, and it needs taller lines */
+body, body * { letter-spacing: 0 !important; }
+body { line-height: 1.75; }
+h1, h2, h3, .h1, .h2, .h3, .mu-intro h1, .mu-hero-wide h1, .mu-story-title, .mu-chapter h2 { line-height: 1.4 !important; }
+h1.title { line-height: 1.4; }
+.mu-tile-name, .mu-intro-nav > span, .mu-promo-kicker, .mu-sc-cat td { font-size: .84rem; }
+.mu-src { font-size: .85rem !important; }
+code, pre { direction: ltr; text-align: left; }
+
+/* Bootstrap and Quarto pieces that are written for left-to-right pages */
+.navbar-nav { padding-right: 0; }
+.navbar .navbar-nav.me-auto { margin-right: 0 !important; margin-left: auto !important; }
+.navbar .navbar-nav.ms-auto { margin-left: 0 !important; margin-right: auto !important; }
+.navbar-brand-container { margin-right: 0 !important; margin-left: 1em; }
+.navbar .navbar-brand { margin-right: 0; margin-left: 1rem; }
+.navbar-brand-logo { padding-right: 0 !important; padding-left: .5em; }
+@media (min-width: 992px) { .navbar .nav-link { white-space: nowrap; padding-left: .55rem; padding-right: .55rem; font-size: .95rem; } }
+.dropdown-menu { text-align: right; }
+.navbar .dropdown-menu:not(.dropdown-menu-end) { right: 0; left: auto; }
+.navbar .dropdown-toggle::after { margin-left: 0; margin-right: .3em; }
+ul, ol { padding-left: 0; padding-right: 2rem; }
+ul.navbar-nav, ul.dropdown-menu, .nav-footer ul { padding-right: 0; }
+blockquote { border-left: 0; border-right: .25rem solid var(--mu-line); padding-left: 0; padding-right: 1rem; }
+.callout { border-left: 1px solid var(--mu-line) !important; border-right: 5px solid var(--mu-green) !important; }
+.nav-footer-left { text-align: right !important; }
+.nav-footer-right { text-align: left !important; }
+table, th, td { text-align: right; }
+
+/* Form controls from Observable Inputs */
+.observablehq form { direction: rtl; }
+.observablehq form > label:first-child { text-align: right; padding: 5px 0 4px 6px; }
+.observablehq input[type="range"] { direction: ltr; }
+.observablehq label > input[type="radio"], .observablehq label > input[type="checkbox"] { margin: 0 0 0 .4em; }
+.observablehq table th, .observablehq table td { text-align: right !important; }
+
+/* Charts draw left to right; each label works out its own direction */
+svg[class^="plot-"] { direction: ltr; }
+svg[class^="plot-"] text, svg[class^="plot-"] tspan { unicode-bidi: plaintext; }
+svg[class*="-ramp"] { margin-right: 14px; }
+[class$="-swatch"] { margin-right: 0 !important; margin-left: 1em; }
+[class$="-swatch"] > svg { margin-right: 0 !important; margin-left: .5em; }
+.observablehq table th > span:first-child { margin-left: 0; margin-right: -1em; }
+
+/* Keep dates and codes on one line, and stop the hidden heading link from splitting "عام 2000" */
+bdi { white-space: nowrap; }
+.callout bdi, .mu-use bdi { white-space: normal; }
+.anchorjs-link { unicode-bidi: isolate; }
+@media (min-width: 992px) { .navbar-brand-container { flex-shrink: 0; } .navbar-title { overflow: visible; } .navbar .navbar-brand { flex-shrink: 0; } }
