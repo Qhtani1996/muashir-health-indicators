@@ -155,6 +155,7 @@ def quarto_config(ar, have, problems):
         web[k] = tr(web[k])
     web["site-url"] = web["site-url"].rstrip("/") + "/ar"
     nav = web["navbar"]
+    nav["collapse-below"] = "lg"  # the Arabic menu is shorter and fits from 992px
     nav["logo-alt"] = tr(nav["logo-alt"])
     nav["left"] = [i for i in nav["left"] if "href" not in i or i["href"] in have]
     for item in nav["left"]:
