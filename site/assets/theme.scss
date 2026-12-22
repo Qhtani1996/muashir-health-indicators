@@ -44,6 +44,13 @@ body { font-feature-settings: "tnum" 1; }
 .navbar-title { font-family: var(--mu-font-head); font-weight: 700; letter-spacing: .01em; }
 .navbar-brand img { max-height: 30px; }
 .navbar .nav-link { font-weight: 500; }
+/* English menu: one line from 1200px up (the phone menu below that), and never cut the Arabic half of the site name (ar.scss sizes the Arabic menu) */
+@media (min-width: 1200px) {
+  html[lang="en"] .navbar-brand-container, html[lang="en"] .navbar .navbar-brand { flex-shrink: 0; }
+  html[lang="en"] .navbar-title { overflow: visible; }
+  html[lang="en"] .navbar .nav-link { white-space: nowrap; font-size: .82rem; padding-left: .36rem; padding-right: .36rem; }
+}
+@media (min-width: 1420px) { html[lang="en"] .navbar .nav-link { font-size: .92rem; padding-left: .5rem; padding-right: .5rem; } }
 .navbar .nav-link.active, .navbar .nav-link:hover { color: $mu-sand !important; }
 h1, h2, h3, .h1, .h2, .h3 { letter-spacing: -.005em; }
 h1.title { font-size: 2.3rem; }

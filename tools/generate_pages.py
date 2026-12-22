@@ -657,6 +657,7 @@ def main():
         menu += [{"text": "---"}, {"text": cat}]
         menu += [{"href": f"indicators/{slug(k)}.qmd", "text": v["short"]}
                  for k, v in indicators.items() if v.get("category", "Other") == cat]
+    cfg["website"]["navbar"]["collapse-below"] = "xl"  # the English menu needs 1200px for one line
     cfg["website"]["navbar"]["left"] = [
         {"href": "index.qmd", "text": "Home"},
         {"href": "dashboard.qmd", "text": "Dashboard"},
