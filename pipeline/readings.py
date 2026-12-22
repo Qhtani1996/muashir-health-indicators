@@ -108,7 +108,7 @@ def change_part(series, *, kind, decimals, flat, better="neutral", suffix="", ca
     else:
         up = b > a
         verb = "ارتفع" if up else "انخفض"
-        if kind == "abs" or (decimals == 0 and max(a, b) < 20):   # a percentage of a small whole number misleads
+        if kind == "abs" or b == 0 or (decimals == 0 and max(a, b) < 20):   # a percentage of a small whole number misleads
             en, ar = f"{'up' if up else 'down'} from {av} in {y0}", f"وقد {verb} الرقم من {av} عام {y0}"
         elif b / a >= 2:
             en = f"{num(b / a, 1)} times the {y0} figure of {av}"
@@ -353,9 +353,12 @@ def saudi(site_dir, ar, rules, words):
                     parts["unusual"] = unusual_part(series, decimals=d, suffix=suffix, events=events, covid=m["theme"] in COVID_THEMES,
                                                     min_abs=2 * rule.get("flat", 0), min_rel=0.25)
                 parts = {k: v for k, v in parts.items() if v}
+                rated = "rate" in parts
+                if value == 0:   # a rate and a rank add nothing to a zero
+                    parts.pop("rate", None)
                 rec = {"value": round(value, d), "year": year, "source": m["publishers"][0],
                        "series": [[y, round(v, 3)] for y, v in series], "text": join(parts)}
-                if "rate" in parts:
+                if rated:
                     rec["rate"] = round(r[0], 3)
                     rec["approx"] = r[1]
                 readings.setdefault("SAU" if national else p, {})[sector] = rec
