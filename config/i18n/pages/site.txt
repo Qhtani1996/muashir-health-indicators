@@ -1,0 +1,52 @@
+# Menu, footer and site-wide labels (site/_quarto.yml)
+
+EN: Mu'ashir | مؤشر
+AR: مؤشر
+
+EN: Open, citable health indicators for Saudi Arabia, the GCC and global benchmarks.
+AR: مؤشرات صحية مفتوحة وقابلة للاستشهاد بها عن السعودية ودول الخليج ودول مرجعية حول العالم.
+
+EN: Home
+AR: الرئيسية
+
+EN: Dashboard
+AR: لوحة المؤشرات
+
+EN: Insights
+AR: رؤى
+
+EN: G20
+AR: مجموعة العشرين
+
+EN: Indicators
+AR: المؤشرات
+
+EN: All indicators
+AR: جميع المؤشرات
+
+EN: Countries
+AR: الدول
+
+EN: Saudi regions
+AR: مناطق المملكة
+
+EN: Burden of disease
+AR: عبء المرض
+
+EN: Get the data
+AR: احصل على البيانات
+
+EN: Methods
+AR: المنهجية
+
+EN: About
+AR: عن الموقع
+
+EN: Mu'ashir logo
+AR: شعار مؤشر
+
+EN: Mu'ashir · Data: WHO Global Health Observatory, World Bank WDI, UN SDG Global Database, IHME Global Burden of Disease (non-commercial), and the [Saudi Open Data Platform](https://open.data.gov.sa) under the [Saudi Open Data License](https://open.data.gov.sa/en/pages/policies/license). Not endorsed by any data provider.
+AR: مؤشر · البيانات: المرصد الصحي العالمي لمنظمة الصحة العالمية، والبنك الدولي، وقاعدة بيانات أهداف التنمية المستدامة، ودراسة العبء العالمي للمرض من معهد IHME (غير تجاري)، و[منصة البيانات المفتوحة السعودية](https://open.data.gov.sa) بموجب [رخصة البيانات المفتوحة السعودية](https://open.data.gov.sa/ar/pages/policies/license). لا يعني ذكر أي جهة أنها تعتمد الموقع.
+
+EN: Free and non-commercial · [Get the data](/contact.html) · [LinkedIn](https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3)
+AR: مجاني وغير تجاري · [احصل على البيانات](/ar/contact.html) · [لينكدإن](https://www.linkedin.com/in/meshal-al-qahtani-mph-1946b71a3)

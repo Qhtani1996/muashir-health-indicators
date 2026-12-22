@@ -11,6 +11,12 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 
 
+GCC_NAMES = {"SAU": "Saudi Arabia", "ARE": "United Arab Emirates", "BHR": "Bahrain",
+             "KWT": "Kuwait", "OMN": "Oman", "QAT": "Qatar"}
+# Menu links to the other language. tools/link_languages.py points each one at the matching page after rendering.
+OTHER_LANGUAGE = {"en": "https://muashir.org/ar/", "ar": "https://muashir.org/"}
+
+
 def slug(ind):
     return ind.replace("_", "-")
 
@@ -492,7 +498,7 @@ perPop = canRate && showAs !== "Number"
 rowsRaw = odp.filter(d => d.indicator_id === ind && d.sector === sector && d.sex === (m.sexes.includes("both") ? "both" : m.sexes[0]) && d.nationality === nationality)
 rows = !perPop ? rowsRaw : rowsRaw.flatMap(d => {
   const p = popKey.get(`${d.geography_level === "national" ? "Saudi Arabia" : d.region_en}|${d.year}`);
-  return p ? [{...d, count: d.value, population: p.population, approx: p.approx, value: d.value / p.population * 10000}] : [];
+  return p ? [{...d, count: d.value, population: p.population, approx: p.approx, unit: "per 10,000 people", value: d.value / p.population * 10000}] : [];
 })
 anyApprox = perPop && rows.some(d => d.approx)
 u = perPop ? "per 10,000 people" : m.unit
@@ -598,8 +604,7 @@ def main():
     else:
         indicators = all_ind
     countries = yaml.safe_load((ROOT / "config/countries.yaml").read_text())
-    names = {"SAU": "Saudi Arabia", "ARE": "United Arab Emirates", "BHR": "Bahrain",
-             "KWT": "Kuwait", "OMN": "Oman", "QAT": "Qatar"}
+    names = GCC_NAMES
     labels = {"who_gho": "World Health Organization, Global Health Observatory",
               "world_bank": "World Bank, World Development Indicators",
               "un_sdg": "United Nations Statistics Division, SDG Global Database"}
@@ -654,6 +659,7 @@ def main():
         {"href": "methods.qmd", "text": "Methods"},
         {"href": "about.qmd", "text": "About"},
     ]
+    cfg["website"]["navbar"]["right"] = [{"text": "العربية", "href": OTHER_LANGUAGE["en"]}]
     (SITE / "_quarto.yml").write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True))
     print(f"generated {len(indicators)} indicator and embed pages and {len(countries['groups']['gcc'])} country pages")
 

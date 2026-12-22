@@ -29,11 +29,29 @@ python tools/generate_pages.py
 quarto preview site
 ```
 
+## Arabic site (muashir.org/ar)
+
+`tools/build_ar.py` generates the Arabic pages in `site-ar/` from the English ones, so charts and
+page code exist once. After changing English text, update the Arabic beside it:
+
+- `config/i18n/ar.yaml`: names of indicators, countries, regions, sources and units (also used by the search)
+- `config/i18n/pages/*.txt`: phrases on each page, as `EN:` / `AR:` pairs
+- `config/i18n/pages/*.qmd`: About, Get the data and Methods, translated whole
+- `site/assets/ar.scss`: the Arabic font (one variable) and right-to-left styles
+
+`python tools/build_ar.py --check` lists anything out of step; the tests run it too. To preview both:
+
+```bash
+python tools/build_ar.py
+quarto render site && quarto render site-ar && python tools/link_languages.py
+python -m http.server -d site/_site
+```
+
 ## Add an indicator
 
 Add an entry to `config/indicators.yaml` with its WHO GHO and/or World Bank codes, set
 `enabled: true`, a definition and direction, and a plausible range in `pipeline/schema.py`.
-Pages are generated automatically.
+Pages are generated automatically. Add its Arabic name to `config/i18n/ar.yaml`.
 
 ## Data licences
 

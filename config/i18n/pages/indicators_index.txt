@@ -1,0 +1,8 @@
+EN: title: "Indicators"
+AR: title: "المؤشرات"
+
+EN: subtitle: "Life expectancy, mortality and health system indicators, 2000 to latest year"
+AR: subtitle: "مؤشرات العمر المتوقع والوفيات والنظام الصحي، من عام 2000 إلى أحدث سنة"
+
+EN: .join(", ")}</span>
+AR: .join("، ")}</span>

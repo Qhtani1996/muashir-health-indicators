@@ -1,0 +1,20 @@
+EN: title: "{name}"
+AR: title: "{name_ar}"
+
+EN: subtitle: "Every indicator at a glance, with GCC ranks"
+AR: subtitle: "جميع المؤشرات في لمحة، مع الترتيب الخليجي"
+
+EN: Rank 1 is best in the GCC for that indicator. Change compares the latest year with the first year available, usually 2000.
+AR: المرتبة 1 هي الأفضل خليجيًا في ذلك المؤشر. ويقارن التغيّر أحدث سنة بأول سنة متاحة، وهي غالبًا 2000.
+
+EN: ## Why WHO and the World Bank differ
+AR: ## لماذا تختلف أرقام منظمة الصحة العالمية والبنك الدولي؟
+
+EN: label: "years", grid
+AR: label: "سنة", grid
+
+EN: `${site.sources[d.source]}, ${d.year}\n${fmt(d.value, 1)} years`
+AR: `${site.sources[d.source]}، ${d.year}\n${fmt(d.value, 1)} سنة`
+
+EN: Life expectancy at birth, both sexes. WHO builds its own life tables; the World Bank republishes UN World Population Prospects estimates. Different inputs and models give different values for the same year.
+AR: متوسط العمر المتوقع عند الولادة، للجنسين. تُعدّ منظمة الصحة العالمية جداول الحياة الخاصة بها، بينما يعيد البنك الدولي نشر تقديرات الأمم المتحدة في «التوقعات السكانية في العالم». واختلاف المدخلات والنماذج يعطي قيمًا مختلفة للسنة نفسها.

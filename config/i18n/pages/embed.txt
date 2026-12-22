@@ -1,0 +1,14 @@
+EN: title: "{name}"
+AR: title: "{name_ar}"
+
+EN: ${meta.short}: ${focusName} compared
+AR: ${meta.short}: ${focusName} مقارنةً بغيرها
+
+EN: ${sex === "both" ? "both sexes" : sex}
+AR: ${({both: "الجنسان", female: "إناث", male: "ذكور"})[sex] ?? sex}
+
+EN: Source: ${site.sources[source]}, compiled by <a href="https://muashir.org/indicators/
+AR: المصدر: ${site.sources[source]}، إعداد <a href="https://muashir.org/ar/indicators/
+
+EN: >Mu'ashir (muashir.org)</a> · updated ${site.built_at.slice(0, 10)}
+AR: >مؤشر (muashir.org)</a> · آخر تحديث <bdi dir="ltr">${site.built_at.slice(0, 10)}</bdi>
