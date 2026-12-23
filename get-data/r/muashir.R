@@ -78,7 +78,7 @@ muashir_bar <- function(indicator, group = "gcc", year = NULL, sex = "both") {
     if (nrow(d) <= 12) text(at, d$value, label, pos = 3, cex = 0.8, xpd = NA)
     title(paste0(d$short[1], people, ", ", d$country[1]), adj = 0)
   } else {
-    old <- par(mar = c(6, 10, 3, 2)); on.exit(par(old))
+    old <- par(mar = c(7, 10, 3, 2)); on.exit(par(old))
     r <- d[rev(seq_len(nrow(d))), ]
     at <- barplot(r$value, names.arg = r$country, horiz = TRUE, las = 1, border = NA, cex.names = 0.85,
                   col = ifelse(r$iso3 == "SAU", "#0b7a55", "#c9c9c9"),
@@ -87,8 +87,8 @@ muashir_bar <- function(indicator, group = "gcc", year = NULL, sex = "both") {
     title(paste0(d$short[1], people, ", ", .muashir$groups[[tolower(group)]], ", ", d$year[1]), adj = 0)
   }
   mtext(paste0("Source: ", d$source[1], ", via Mu'ashir (muashir.org)"),
-        side = 1, line = if (single) 4 else 4.5, adj = 0, cex = 0.7, col = "#555555")
+        side = 1, line = if (single) 4 else 5.5, adj = 0, cex = 0.7, col = "#555555")
   gone <- .muashir_missing(d, group)
-  if (nzchar(gone)) mtext(gone, side = 1, line = 3.6, adj = 0, cex = 0.7, col = "#555555")
+  if (nzchar(gone)) mtext(gone, side = 1, line = 4.5, adj = 0, cex = 0.7, col = "#555555")
   invisible(d)
 }
