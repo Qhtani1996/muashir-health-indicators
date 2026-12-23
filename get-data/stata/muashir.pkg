@@ -1,0 +1,6 @@
+v 3
+d muashir. Health indicators for Saudi Arabia, the GCC and the G20
+d Data tables and bar charts from Mu'ashir, https://muashir.org
+d Requires Stata 14 or later and an internet connection
+f muashir.ado
+f muashir.sthlp

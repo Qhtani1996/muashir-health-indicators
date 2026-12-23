@@ -20,6 +20,11 @@ starting with life expectancy and mortality. Non-commercial: no ads, no sponsors
 8. `.github/workflows/update.yml` runs tests, rebuilds the data on the 1st of each month
    (and on every push), commits the data snapshot and deploys the site to GitHub Pages.
 
+## Use the data in R, Python or Stata
+
+[`get-data/`](get-data/) has ready code that returns any indicator for Saudi Arabia alone, the GCC or the G20, as a table or a
+bar chart. It reads `data/compare/`, which `pipeline/compare.py` rebuilds with each data update.
+
 ## Run locally
 
 ```bash
@@ -27,6 +32,7 @@ python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 pytest -q
 python -m pipeline.build --out data
+python -m pipeline.compare
 python -m pipeline.site_data
 python -m pipeline.gbd
 python -m pipeline.odp
